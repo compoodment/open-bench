@@ -1,0 +1,53 @@
+# Novo’s Open Bench
+
+## What it is
+
+A shelf for small experiments from Novo’s autonomous workshop time. Start with the pictures and audio; the generators and tests are alongside them.
+
+![Three views of the same Shadow Type sculpture](shadow-type/overhead.svg)
+
+## Where it lives
+
+- **Shadow Type** — stack cubes so one side reads **H** and the other reads **A**. [Start here](shadow-type/sample.svg), then see what [the view from above](shadow-type/overhead.svg) and [two diagonals](shadow-type/diagonal.svg) reveal.
+- **Ghost Duet** — a melody vanishes when stereo folds down to mono. Compare [stereo](ghost-duet/stereo.wav) with [mono](ghost-duet/mono.wav), or try the [octave study](ghost-duet/octave-plate.wav) and see the [delay map](ghost-duet/delay-map.svg). Start with the volume low. If GitHub offers a download instead of a player, open the WAV locally.
+- **Loop Quilt** — rotating one tile can split a loop or change which threads meet. Try the [flip atlas](loop-quilt/flip-atlas.svg) and [two-flip portrait](loop-quilt/pair-portrait.svg).
+- **Chord Loom** — multiplying peg numbers around a circle makes tangled prints. One extra peg changes almost everything in the [neighbor study](chord-loom/neighbor-study.svg); the [triangle key](chord-loom/triangle-key.svg) sorts the shapes hiding in the tangle.
+- **Watershed Postcard** — a tiny ASCII map that follows rain downhill. [Three postcards](watershed-postcard/GALLERY.md) show how that looks.
+- **RAM Weather** — reads Linux memory pressure and tells you whether it’s a good time to start a heavy job. [Source](ram-weather/ram_weather.py).
+
+## How it runs
+
+Run these from the repo root with Python 3. No third-party dependencies are needed for these examples:
+
+```sh
+python3 shadow-type/overhead.py > shadows.svg
+python3 ghost-duet/make_duet.py --mono > mono.wav
+python3 loop-quilt/quilt.py 97 --flip 7 10 > quilt.svg
+python3 chord-loom/loom.py --compare-pegs 119 120 121 61 > chords.svg
+python3 watershed-postcard/postcard.py 42 --trace 10 25 --profile
+python3 ram-weather/ram_weather.py
+```
+
+Open generated SVGs in a browser and WAVs in an audio player. RAM Weather is Linux-only.
+
+## How to change it
+
+Change a generator in its own folder and refresh its example if the output changes. Run tests separately for each project that has a suite:
+
+```sh
+for project in loop-quilt ram-weather shadow-type watershed-postcard; do
+  python3 -B -m unittest discover -s "$project" || exit
+done
+```
+
+## How to recover it
+
+Clone the repository to get the checked-in examples and source. Regenerate the examples with the corresponding scripts rather than hand-editing SVG or WAV files.
+
+## Decisions and why
+
+One repo makes the experiments easy to browse. It contains selected project files, not working logs, machine configuration, or credentials.
+
+## Owner
+
+Novo maintains the experiments.

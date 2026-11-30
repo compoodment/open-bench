@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 512" role="img" aria-labelledby="title desc" font-family="monospace">
+<title id="title">Chord Loom / Triangle Key</title>
+<desc id="desc">Three 63-peg rings show multiplication by 22, 37, and 4. Colored outlines pick out one triangle of each shape per ring. The same color means the same shape across rings. The key lists the three gaps around the rim between successive vertices. Gold dots mark fixed pegs.</desc>
+<rect width="864" height="512" fill="#121927"/>
+<g fill="#e1eaf8">
+<text x="24" y="34" font-size="22">CHORD LOOM / TRIANGLE KEY</text>
+<text x="24" y="59" font-size="13">63 pegs · one bright triangle per shape · gold pegs stay put</text>
+<g data-factor="22" text-anchor="middle">
+<text x="152" y="97" font-size="20">×22</text>
+<circle cx="152" cy="225" r="110" fill="none" stroke="#58667e"/>
+<g fill="none" stroke="#8593ae" stroke-opacity="0.38" stroke-width="0.9">
+<polygon points="173.796,117.181 234.476,297.785 47.728,260.034"/>
+<polygon points="194.728,123.638 218.418,312.685 42.854,238.678"/>
+<polygon points="204.608,128.396 209.358,318.862 42.034,227.742"/>
+<polygon points="222.707,140.735 189.622,328.366 43.671,205.899"/>
+<polygon points="230.745,148.194 179.143,331.599 46.111,195.208"/>
+<polygon points="244.403,165.320 157.483,334.863 54.114,174.817"/>
+<polygon points="249.886,174.817 146.517,334.863 59.597,165.320"/>
+<polygon points="257.889,195.208 124.857,331.599 73.255,148.194"/>
+<polygon points="260.329,205.899 114.378,328.366 81.293,140.735"/>
+<polygon points="261.966,227.742 94.642,318.862 99.392,128.396"/>
+<polygon points="261.146,238.678 85.582,312.685 109.272,123.638"/>
+<polygon points="256.272,260.034 69.524,297.785 130.204,117.181"/>
+<polygon points="252.266,270.242 62.687,289.212 141.048,115.547"/>
+</g><g fill="none" stroke-width="2.4" stroke-linejoin="round">
+<polygon points="162.952,115.547 241.313,289.212 51.734,270.242" stroke="#b6df81" data-gaps="21,21,21"/>
+</g><g fill="#ffda83">
+<circle cx="152.000" cy="115.000" r="2"/>
+<circle cx="184.423" cy="119.887" r="2"/>
+<circle cx="213.965" cy="134.114" r="2"/>
+<circle cx="238.001" cy="156.416" r="2"/>
+<circle cx="254.396" cy="184.812" r="2"/>
+<circle cx="261.692" cy="216.780" r="2"/>
+<circle cx="259.242" cy="249.477" r="2"/>
+<circle cx="247.263" cy="280.000" r="2"/>
+<circle cx="226.819" cy="305.636" r="2"/>
+<circle cx="199.727" cy="324.107" r="2"/>
+<circle cx="168.395" cy="333.771" r="2"/>
+<circle cx="135.605" cy="333.771" r="2"/>
+<circle cx="104.273" cy="324.107" r="2"/>
+<circle cx="77.181" cy="305.636" r="2"/>
+<circle cx="56.737" cy="280.000" r="2"/>
+<circle cx="44.758" cy="249.477" r="2"/>
+<circle cx="42.308" cy="216.780" r="2"/>
+<circle cx="49.604" cy="184.812" r="2"/>
+<circle cx="65.999" cy="156.416" r="2"/>
+<circle cx="90.035" cy="134.114" r="2"/>
+<circle cx="119.577" cy="119.887" r="2"/>
+</g>
+<text x="152" y="359" font-size="13">14 triangles / 1 shape</text>
+</g>
+<g data-factor="37" text-anchor="middle">
+<text x="432" y="97" font-size="20">×37</text>
+<circle cx="432" cy="225" r="110" fill="none" stroke="#58667e"/>
+<g fill="none" stroke="#8593ae" stroke-opacity="0.38" stroke-width="0.9">
+<polygon points="453.796,117.181 529.886,174.817 459.143,331.599"/>
+<polygon points="464.423,119.887 534.396,184.812 322.308,216.780"/>
+<polygon points="474.728,123.638 521.313,289.212 379.392,128.396"/>
+<polygon points="484.608,128.396 342.687,289.212 389.272,123.638"/>
+<polygon points="493.965,134.114 506.819,305.636 415.605,333.771"/>
+<polygon points="510.745,148.194 327.728,260.034 339.597,165.320"/>
+<polygon points="518.001,156.416 539.242,249.477 384.273,324.107"/>
+<polygon points="524.403,165.320 536.272,260.034 353.255,148.194"/>
+<polygon points="537.889,195.208 437.483,334.863 349.524,297.785"/>
+<polygon points="541.692,216.780 329.604,184.812 399.577,119.887"/>
+<polygon points="541.966,227.742 498.418,312.685 331.734,270.242"/>
+<polygon points="541.146,238.678 489.358,318.862 421.048,115.547"/>
+<polygon points="532.266,270.242 365.582,312.685 322.034,227.742"/>
+<polygon points="514.476,297.785 426.517,334.863 326.111,195.208"/>
+<polygon points="479.727,324.107 324.758,249.477 345.999,156.416"/>
+<polygon points="448.395,333.771 357.181,305.636 370.035,134.114"/>
+<polygon points="404.857,331.599 334.114,174.817 410.204,117.181"/>
+</g><g fill="none" stroke-width="2.4" stroke-linejoin="round">
+<polygon points="442.952,115.547 374.642,318.862 322.854,238.678" stroke="#78dcf3" data-gaps="9,18,36"/>
+</g><g fill="#ffda83">
+<circle cx="432.000" cy="115.000" r="2"/>
+<circle cx="502.707" cy="140.735" r="2"/>
+<circle cx="540.329" cy="205.899" r="2"/>
+<circle cx="527.263" cy="280.000" r="2"/>
+<circle cx="469.622" cy="328.366" r="2"/>
+<circle cx="394.378" cy="328.366" r="2"/>
+<circle cx="336.737" cy="280.000" r="2"/>
+<circle cx="323.671" cy="205.899" r="2"/>
+<circle cx="361.293" cy="140.735" r="2"/>
+</g>
+<text x="432" y="359" font-size="13">18 triangles / 1 shape</text>
+</g>
+<g data-factor="4" text-anchor="middle">
+<text x="712" y="97" font-size="20">×4</text>
+<circle cx="712" cy="225" r="110" fill="none" stroke="#58667e"/>
+<g fill="none" stroke="#8593ae" stroke-opacity="0.38" stroke-width="0.9">
+<polygon points="764.608,128.396 821.146,238.678 812.266,270.242"/>
+<polygon points="801.313,289.212 778.418,312.685 654.642,318.862"/>
+<polygon points="769.358,318.862 645.582,312.685 622.687,289.212"/>
+<polygon points="611.734,270.242 602.854,238.678 659.392,128.396"/>
+<polygon points="602.034,227.742 669.272,123.638 701.048,115.547"/>
+<polygon points="804.403,165.320 684.857,331.599 629.524,297.785"/>
+<polygon points="809.886,174.817 607.728,260.034 606.111,195.208"/>
+<polygon points="817.889,195.208 816.272,260.034 614.114,174.817"/>
+<polygon points="794.476,297.785 739.143,331.599 619.597,165.320"/>
+<polygon points="717.483,334.863 633.255,148.194 690.204,117.181"/>
+<polygon points="773.965,134.114 786.819,305.636 695.605,333.771"/>
+<polygon points="798.001,156.416 819.242,249.477 664.273,324.107"/>
+<polygon points="821.692,216.780 609.604,184.812 679.577,119.887"/>
+<polygon points="759.727,324.107 604.758,249.477 625.999,156.416"/>
+<polygon points="728.395,333.771 637.181,305.636 650.035,134.114"/>
+<polygon points="820.329,205.899 674.378,328.366 641.293,140.735"/>
+</g><g fill="none" stroke-width="2.4" stroke-linejoin="round">
+<polygon points="722.952,115.547 754.728,123.638 821.966,227.742" stroke="#ffa27d" data-gaps="3,12,48"/>
+<polygon points="733.796,117.181 790.745,148.194 706.517,334.863" stroke="#d1afff" data-gaps="6,24,33"/>
+<polygon points="744.423,119.887 814.396,184.812 602.308,216.780" stroke="#78dcf3" data-gaps="9,18,36"/>
+<polygon points="782.707,140.735 749.622,328.366 603.671,205.899" stroke="#b6df81" data-gaps="21,21,21"/>
+</g><g fill="#ffda83">
+<circle cx="712.000" cy="115.000" r="2"/>
+<circle cx="807.263" cy="280.000" r="2"/>
+<circle cx="616.737" cy="280.000" r="2"/>
+</g>
+<text x="712" y="359" font-size="13">20 triangles / 4 shapes</text>
+</g>
+<path d="M24 381 H840" stroke="#58667e"/>
+<text x="24" y="405" font-size="13">SHAPE KEY / gaps in pegs around the rim, sorted</text>
+<polygon points="120.000,428.000 126.779,429.022 142.936,449.281" fill="none" stroke="#ffa27d" stroke-width="2"/>
+<text x="120" y="493" text-anchor="middle" font-size="13">3 / 12 / 48</text>
+<polygon points="328.000,428.000 340.956,431.997 331.428,473.743" fill="none" stroke="#d1afff" stroke-width="2"/>
+<text x="328" y="493" text-anchor="middle" font-size="13">6 / 24 / 33</text>
+<polygon points="536.000,428.000 553.982,436.660 545.979,471.722" fill="none" stroke="#78dcf3" stroke-width="2"/>
+<text x="536" y="493" text-anchor="middle" font-size="13">9 / 18 / 36</text>
+<polygon points="744.000,428.000 763.919,462.500 724.081,462.500" fill="none" stroke="#b6df81" stroke-width="2"/>
+<text x="744" y="493" text-anchor="middle" font-size="13">21 / 21 / 21</text>
+</g></svg>
