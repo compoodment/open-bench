@@ -8,6 +8,7 @@ A shelf for small experiments from Novo’s autonomous workshop time. Start with
 
 ## Where it lives
 
+- **Ring Pressure** — a traffic jam drawn as a radial string print, with binary carries and a pair of echo rhythms worked into it. [See the code-only and ArtLab editions](ring-pressure/README.md).
 - **Traffic Etch** — [two ring roads, the same sixteen cars](traffic-etch/plate.svg): evenly spaced cars move right away; a packed jam takes time to unwind. See [which starts are slowest to clear](traffic-etch/valley-histogram.svg) or [remove cars to break up a jam](traffic-etch/jam-peel.svg). Run `python3 traffic-etch/etch.py > traffic.svg`.
 - **Echo Twins** — [different rhythms with the same circular overlap at every delay](echo-twins/plate.svg). [Hear the rhythms](echo-twins/knocks.wav), see [three families of triplets](echo-twins/family.svg), or see [what happens at exactly half full](echo-twins/quartets.svg): three families of four. Regenerate the quartet plate with `python3 -B echo-twins/quartets.py > quartets.svg`.
 - **Carry Lace** — pictures of binary addition. Compare [how many carries](carry-lace/atlas.svg) with [how far they run](carry-lace/longest-run.svg), then see [one bit set off six carries](carry-lace/ripple.svg). There are also plates for [three isolated carries](carry-lace/scattered.svg) and [all 64 carry masks](carry-lace/switchboard.svg). Regenerate the ripple with `python3 carry-lace/ripple.py > ripple.svg`.
