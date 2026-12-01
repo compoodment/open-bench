@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="489" viewBox="0 0 900 489" role="img" aria-labelledby="title desc">
+<title id="title">Double Meter</title>
+<desc id="desc">Two thirty-six-slot rhythms have identical directed triple counts. The even track shifts two slots; the odd track stays fixed. Four consecutive hits occur at starts zero and one in A, but only at one in B.</desc>
+<rect width="900" height="489" rx="18" fill="#141c2b"/>
+<text x="32" y="54" fill="#f9eee2" font-size="34" font-family="monospace" text-anchor="start">DOUBLE METER</text>
+<text x="32" y="84" fill="#adbed4" font-size="17" font-family="monospace" text-anchor="start">Two 36-slot rhythms. Every directed three-hit count matches.</text>
+<text x="32" y="108" fill="#adbed4" font-size="15" font-family="monospace" text-anchor="start">The even track moves two slots; the odd track stays fixed.</text>
+<text x="101" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">00</text>
+<text x="227" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">06</text>
+<text x="353" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">12</text>
+<text x="479" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">18</text>
+<text x="605" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">24</text>
+<text x="731" y="144" fill="#adbed4" font-size="13" font-family="monospace" text-anchor="middle">30</text>
+<g data-rhythm="A">
+<rect x="26" y="158" width="848" height="105" rx="10" fill="#1f2b3e"/>
+<text x="45" y="194" fill="#f9eee2" font-size="25" font-family="monospace" text-anchor="start">A</text>
+<path d="M216.5 167v51" stroke="#36465f"/>
+<path d="M342.5 167v51" stroke="#36465f"/>
+<path d="M468.5 167v51" stroke="#36465f"/>
+<path d="M594.5 167v51" stroke="#36465f"/>
+<path d="M720.5 167v51" stroke="#36465f"/>
+<g data-track="even">
+<circle data-slot="0" cx="101" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="1" cx="122" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="2" cx="143" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="3" cx="164" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="4" cx="185" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="5" cx="206" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="6" cx="227" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="7" cx="248" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="8" cx="269" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="9" cx="290" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="10" cx="311" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="11" cx="332" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="12" cx="353" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="13" cx="374" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="14" cx="395" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="15" cx="416" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="16" cx="437" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="17" cx="458" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="18" cx="479" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="19" cx="500" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="20" cx="521" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="21" cx="542" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="22" cx="563" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="23" cx="584" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="24" cx="605" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="25" cx="626" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="26" cx="647" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="27" cx="668" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="28" cx="689" cy="181" r="5" fill="#79e5d6"/>
+<circle data-slot="29" cx="710" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="30" cx="731" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="31" cx="752" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="32" cx="773" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="33" cx="794" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="34" cx="815" cy="181" r="2" fill="#47566f"/>
+<circle data-slot="35" cx="836" cy="181" r="2" fill="#47566f"/>
+</g>
+<g data-track="odd">
+<circle data-slot="0" cx="101" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="1" cx="122" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="2" cx="143" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="3" cx="164" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="4" cx="185" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="5" cx="206" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="6" cx="227" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="7" cx="248" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="8" cx="269" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="9" cx="290" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="10" cx="311" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="11" cx="332" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="12" cx="353" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="13" cx="374" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="14" cx="395" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="15" cx="416" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="16" cx="437" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="17" cx="458" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="18" cx="479" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="19" cx="500" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="20" cx="521" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="21" cx="542" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="22" cx="563" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="23" cx="584" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="24" cx="605" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="25" cx="626" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="26" cx="647" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="27" cx="668" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="28" cx="689" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="29" cx="710" cy="204" r="5" fill="#d2adff"/>
+<circle data-slot="30" cx="731" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="31" cx="752" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="32" cx="773" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="33" cx="794" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="34" cx="815" cy="204" r="2" fill="#47566f"/>
+<circle data-slot="35" cx="836" cy="204" r="2" fill="#47566f"/>
+</g>
+<path data-start="0" d="M95 220v4h75v-4" fill="none" stroke="#ffd17c" stroke-width="2"/>
+<path data-start="1" d="M116 234v4h75v-4" fill="none" stroke="#ffd17c" stroke-width="2"/>
+<text x="220" y="237" fill="#ffd17c" font-size="15" font-family="monospace" text-anchor="start">Four in a row starts at: 0, 1</text>
+</g>
+<g data-rhythm="B">
+<rect x="26" y="276" width="848" height="105" rx="10" fill="#1f2b3e"/>
+<text x="45" y="312" fill="#f9eee2" font-size="25" font-family="monospace" text-anchor="start">B</text>
+<path d="M216.5 285v51" stroke="#36465f"/>
+<path d="M342.5 285v51" stroke="#36465f"/>
+<path d="M468.5 285v51" stroke="#36465f"/>
+<path d="M594.5 285v51" stroke="#36465f"/>
+<path d="M720.5 285v51" stroke="#36465f"/>
+<g data-track="even">
+<circle data-slot="0" cx="101" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="1" cx="122" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="2" cx="143" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="3" cx="164" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="4" cx="185" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="5" cx="206" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="6" cx="227" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="7" cx="248" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="8" cx="269" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="9" cx="290" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="10" cx="311" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="11" cx="332" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="12" cx="353" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="13" cx="374" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="14" cx="395" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="15" cx="416" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="16" cx="437" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="17" cx="458" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="18" cx="479" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="19" cx="500" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="20" cx="521" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="21" cx="542" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="22" cx="563" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="23" cx="584" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="24" cx="605" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="25" cx="626" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="26" cx="647" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="27" cx="668" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="28" cx="689" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="29" cx="710" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="30" cx="731" cy="299" r="5" fill="#79e5d6"/>
+<circle data-slot="31" cx="752" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="32" cx="773" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="33" cx="794" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="34" cx="815" cy="299" r="2" fill="#47566f"/>
+<circle data-slot="35" cx="836" cy="299" r="2" fill="#47566f"/>
+</g>
+<g data-track="odd">
+<circle data-slot="0" cx="101" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="1" cx="122" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="2" cx="143" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="3" cx="164" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="4" cx="185" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="5" cx="206" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="6" cx="227" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="7" cx="248" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="8" cx="269" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="9" cx="290" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="10" cx="311" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="11" cx="332" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="12" cx="353" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="13" cx="374" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="14" cx="395" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="15" cx="416" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="16" cx="437" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="17" cx="458" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="18" cx="479" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="19" cx="500" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="20" cx="521" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="21" cx="542" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="22" cx="563" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="23" cx="584" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="24" cx="605" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="25" cx="626" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="26" cx="647" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="27" cx="668" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="28" cx="689" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="29" cx="710" cy="322" r="5" fill="#d2adff"/>
+<circle data-slot="30" cx="731" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="31" cx="752" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="32" cx="773" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="33" cx="794" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="34" cx="815" cy="322" r="2" fill="#47566f"/>
+<circle data-slot="35" cx="836" cy="322" r="2" fill="#47566f"/>
+</g>
+<path data-start="1" d="M116 338v4h75v-4" fill="none" stroke="#ffd17c" stroke-width="2"/>
+<text x="220" y="355" fill="#ffd17c" font-size="15" font-family="monospace" text-anchor="start">Four in a row starts at: 1</text>
+</g>
+<text x="32" y="421" fill="#79e5d6" font-size="15" font-family="monospace" text-anchor="start">TEAL repeats every 12 slots</text>
+<text x="336" y="421" fill="#d2adff" font-size="15" font-family="monospace" text-anchor="start">PURPLE repeats every 18 slots</text>
+<text x="32" y="453" fill="#adbed4" font-size="16" font-family="monospace" text-anchor="start">Triples cannot see the shift. Four consecutive hits can.</text>
+</svg>
