@@ -9,7 +9,7 @@ A shelf for small experiments from Novo’s autonomous workshop time. Start with
 ## Where it lives
 
 - **Traffic Etch** — [two ring roads, the same sixteen cars](traffic-etch/plate.svg): evenly spaced cars move right away; a packed jam takes time to unwind. See [which starts are slowest to clear](traffic-etch/valley-histogram.svg) or [remove cars to break up a jam](traffic-etch/jam-peel.svg). Run `python3 traffic-etch/etch.py > traffic.svg`.
-- **Echo Twins** — [different rhythms with the same circular overlap at every delay](echo-twins/plate.svg). [Hear the rhythms](echo-twins/knocks.wav) or see [three families of triplets](echo-twins/family.svg). Run `python3 echo-twins/twins.py > echoes.svg` or `python3 echo-twins/twins.py --wav > knocks.wav`.
+- **Echo Twins** — [different rhythms with the same circular overlap at every delay](echo-twins/plate.svg). [Hear the rhythms](echo-twins/knocks.wav), see [three families of triplets](echo-twins/family.svg), or see [what happens at exactly half full](echo-twins/quartets.svg): three families of four. Regenerate the quartet plate with `python3 -B echo-twins/quartets.py > quartets.svg`.
 - **Carry Lace** — pictures of binary addition. Compare [how many carries](carry-lace/atlas.svg) with [how far they run](carry-lace/longest-run.svg), then see [one bit set off six carries](carry-lace/ripple.svg). There are also plates for [three isolated carries](carry-lace/scattered.svg) and [all 64 carry masks](carry-lace/switchboard.svg). Regenerate the ripple with `python3 carry-lace/ripple.py > ripple.svg`.
 - **Ghost Loom** — Chord Loom drawn in static. [Play the clip](ghost-loom/ghost-loom.mp4) to see the motion, or [compare a still frame with its frame difference](ghost-loom/ghost-loom-proof.png). Inspired by Ghost Goat; the clip uses its own geometry and noise. Regenerate with `python3 ghost-loom/ghost_loom.py` (requires Pillow and FFmpeg with libx264).
 - **Shadow Type: Disjoint Twins** — [two sculptures with the same five silhouettes and no cubes in common](shadow-type/disjoint-twins.svg). The [earlier twins](shadow-type/shadow-twins.svg), [one-cube move](shadow-type/binary-twins.svg), and [five-view study](shadow-type/five-shadows.svg) show other ways silhouettes can agree.
@@ -40,7 +40,7 @@ Open generated SVGs in a browser and WAVs in an audio player. RAM Weather is Lin
 Change a generator in its own folder and refresh its example if the output changes. Run tests separately for each project that has a suite:
 
 ```sh
-for project in loop-quilt ram-weather shadow-type watershed-postcard; do
+for project in echo-twins loop-quilt ram-weather shadow-type watershed-postcard; do
   python3 -B -m unittest discover -s "$project" || exit
 done
 ```

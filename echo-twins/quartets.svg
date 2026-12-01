@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="785" viewBox="0 0 880 785" role="img" aria-labelledby="title desc">
+<title id="title">Echo Quartets</title>
+<desc id="desc">The three families of four distinct rhythms with matching circular overlap on sixteen slots. In each family, swapping hits and rests trades the two rows of each color, up to rotation or reflection.</desc>
+<rect width="880" height="785" rx="18" fill="#141c2b"/>
+<text x="32" y="54" fill="#f7ecda" font-size="34" font-family="monospace" text-anchor="start">ECHO QUARTETS</text>
+<text x="32" y="82" fill="#a8b8cd" font-size="16" font-family="monospace" text-anchor="start">Sixteen slots. Three ways to have four rhythms share one echo.</text>
+<text x="32" y="106" fill="#a8b8cd" font-size="15" font-family="monospace" text-anchor="start">Rows of the same color swap hits and rests, then rotate or reflect to fit.</text>
+<text x="110" y="142" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">HIT GRID</text>
+<text x="548" y="142" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">OVERLAPS BY DELAY</text>
+<text x="116" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">0</text>
+<text x="140" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">1</text>
+<text x="164" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">2</text>
+<text x="188" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<text x="212" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<text x="236" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">5</text>
+<text x="260" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">6</text>
+<text x="284" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">7</text>
+<text x="308" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">8</text>
+<text x="332" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">9</text>
+<text x="356" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">10</text>
+<text x="380" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">11</text>
+<text x="404" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">12</text>
+<text x="428" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">13</text>
+<text x="452" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">14</text>
+<text x="476" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">15</text>
+<text x="561" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">0</text>
+<text x="594" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">1</text>
+<text x="627" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">2</text>
+<text x="660" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<text x="693" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<text x="726" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">5</text>
+<text x="759" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">6</text>
+<text x="792" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">7</text>
+<text x="825" y="164" fill="#a8b8cd" font-size="11" font-family="monospace" text-anchor="middle">8</text>
+<rect x="26" y="174" width="828" height="120" rx="10" fill="#1f2b3e"/>
+<text x="47" y="240" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">01</text>
+<g data-family="1" data-pair="1" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="193" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="193" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="193" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="193" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="193" r="6" fill="#f4af65"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="193" r="6" fill="#f4af65"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="193" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="193" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="193" r="6" fill="#f4af65"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="0" cx="332" cy="193" r="3" fill="#52637b"><title>Slot 9: rest</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="193" r="6" fill="#f4af65"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="193" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="193" r="6" fill="#f4af65"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="193" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="193" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="193" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="1" data-pair="1" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="215" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="215" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="215" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="215" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="215" r="6" fill="#f4af65"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="0" cx="236" cy="215" r="3" fill="#52637b"><title>Slot 5: rest</title></circle>
+<circle data-slot="6" data-hit="1" cx="260" cy="215" r="6" fill="#f4af65"><title>Slot 6: hit</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="215" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="215" r="6" fill="#f4af65"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="215" r="6" fill="#f4af65"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="215" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="215" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="215" r="6" fill="#f4af65"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="215" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="215" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="215" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="1" data-pair="2" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="252" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="252" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="252" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="252" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="252" r="6" fill="#73d9cf"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="0" cx="236" cy="252" r="3" fill="#52637b"><title>Slot 5: rest</title></circle>
+<circle data-slot="6" data-hit="1" cx="260" cy="252" r="6" fill="#73d9cf"><title>Slot 6: hit</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="252" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="0" cx="308" cy="252" r="3" fill="#52637b"><title>Slot 8: rest</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="252" r="6" fill="#73d9cf"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="252" r="6" fill="#73d9cf"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="252" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="252" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="252" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="1" cx="452" cy="252" r="6" fill="#73d9cf"><title>Slot 14: hit</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="252" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="1" data-pair="2" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="274" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="274" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="274" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="274" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="274" r="6" fill="#73d9cf"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="0" cx="236" cy="274" r="3" fill="#52637b"><title>Slot 5: rest</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="274" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="274" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="274" r="6" fill="#73d9cf"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="0" cx="332" cy="274" r="3" fill="#52637b"><title>Slot 9: rest</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="274" r="6" fill="#73d9cf"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="274" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="274" r="6" fill="#73d9cf"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="1" cx="428" cy="274" r="6" fill="#73d9cf"><title>Slot 13: hit</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="274" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="274" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<rect data-delay="0" data-family="1" data-count="8" x="552" y="209" width="18" height="64" rx="2" fill="#c4a6ff"><title>Delay 0: 8 overlaps</title></rect>
+<text x="561" y="204" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">8</text>
+<rect data-delay="1" data-family="1" data-count="3" x="585" y="249" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 1: 3 overlaps</title></rect>
+<text x="594" y="244" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="2" data-family="1" data-count="4" x="618" y="241" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 2: 4 overlaps</title></rect>
+<text x="627" y="236" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="3" data-family="1" data-count="3" x="651" y="249" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 3: 3 overlaps</title></rect>
+<text x="660" y="244" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="4" data-family="1" data-count="5" x="684" y="233" width="18" height="40" rx="2" fill="#c4a6ff"><title>Delay 4: 5 overlaps</title></rect>
+<text x="693" y="228" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">5</text>
+<rect data-delay="5" data-family="1" data-count="3" x="717" y="249" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 5: 3 overlaps</title></rect>
+<text x="726" y="244" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="6" data-family="1" data-count="4" x="750" y="241" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 6: 4 overlaps</title></rect>
+<text x="759" y="236" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="7" data-family="1" data-count="3" x="783" y="249" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 7: 3 overlaps</title></rect>
+<text x="792" y="244" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="8" data-family="1" data-count="6" x="816" y="225" width="18" height="48" rx="2" fill="#c4a6ff"><title>Delay 8: 6 overlaps</title></rect>
+<text x="825" y="220" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">6</text>
+<rect x="26" y="305" width="828" height="120" rx="10" fill="#1f2b3e"/>
+<text x="47" y="371" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">02</text>
+<g data-family="2" data-pair="1" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="324" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="324" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="324" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="1" cx="188" cy="324" r="6" fill="#f4af65"><title>Slot 3: hit</title></circle>
+<circle data-slot="4" data-hit="0" cx="212" cy="324" r="3" fill="#52637b"><title>Slot 4: rest</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="324" r="6" fill="#f4af65"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="324" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="324" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="324" r="6" fill="#f4af65"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="0" cx="332" cy="324" r="3" fill="#52637b"><title>Slot 9: rest</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="324" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="1" cx="380" cy="324" r="6" fill="#f4af65"><title>Slot 11: hit</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="324" r="6" fill="#f4af65"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="324" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="324" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="324" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="2" data-pair="1" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="346" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="346" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="346" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="346" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="0" cx="212" cy="346" r="3" fill="#52637b"><title>Slot 4: rest</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="346" r="6" fill="#f4af65"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="1" cx="260" cy="346" r="6" fill="#f4af65"><title>Slot 6: hit</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="346" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="346" r="6" fill="#f4af65"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="346" r="6" fill="#f4af65"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="346" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="1" cx="380" cy="346" r="6" fill="#f4af65"><title>Slot 11: hit</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="346" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="346" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="346" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="346" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="2" data-pair="2" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="383" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="383" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="383" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="1" cx="188" cy="383" r="6" fill="#73d9cf"><title>Slot 3: hit</title></circle>
+<circle data-slot="4" data-hit="0" cx="212" cy="383" r="3" fill="#52637b"><title>Slot 4: rest</title></circle>
+<circle data-slot="5" data-hit="0" cx="236" cy="383" r="3" fill="#52637b"><title>Slot 5: rest</title></circle>
+<circle data-slot="6" data-hit="1" cx="260" cy="383" r="6" fill="#73d9cf"><title>Slot 6: hit</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="383" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="383" r="6" fill="#73d9cf"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="383" r="6" fill="#73d9cf"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="383" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="383" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="383" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="1" cx="428" cy="383" r="6" fill="#73d9cf"><title>Slot 13: hit</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="383" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="383" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="2" data-pair="2" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="405" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="405" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="405" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="405" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="405" r="6" fill="#73d9cf"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="405" r="6" fill="#73d9cf"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="405" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="405" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="0" cx="308" cy="405" r="3" fill="#52637b"><title>Slot 8: rest</title></circle>
+<circle data-slot="9" data-hit="0" cx="332" cy="405" r="3" fill="#52637b"><title>Slot 9: rest</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="405" r="6" fill="#73d9cf"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="1" cx="380" cy="405" r="6" fill="#73d9cf"><title>Slot 11: hit</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="405" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="1" cx="428" cy="405" r="6" fill="#73d9cf"><title>Slot 13: hit</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="405" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="405" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<rect data-delay="0" data-family="2" data-count="8" x="552" y="340" width="18" height="64" rx="2" fill="#c4a6ff"><title>Delay 0: 8 overlaps</title></rect>
+<text x="561" y="335" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">8</text>
+<rect data-delay="1" data-family="2" data-count="4" x="585" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 1: 4 overlaps</title></rect>
+<text x="594" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="2" data-family="2" data-count="3" x="618" y="380" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 2: 3 overlaps</title></rect>
+<text x="627" y="375" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="3" data-family="2" data-count="4" x="651" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 3: 4 overlaps</title></rect>
+<text x="660" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="4" data-family="2" data-count="3" x="684" y="380" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 4: 3 overlaps</title></rect>
+<text x="693" y="375" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="5" data-family="2" data-count="4" x="717" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 5: 4 overlaps</title></rect>
+<text x="726" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="6" data-family="2" data-count="4" x="750" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 6: 4 overlaps</title></rect>
+<text x="759" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="7" data-family="2" data-count="4" x="783" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 7: 4 overlaps</title></rect>
+<text x="792" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="8" data-family="2" data-count="4" x="816" y="372" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 8: 4 overlaps</title></rect>
+<text x="825" y="367" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect x="26" y="436" width="828" height="120" rx="10" fill="#1f2b3e"/>
+<text x="47" y="502" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">03</text>
+<g data-family="3" data-pair="1" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="455" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="455" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="455" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="1" cx="188" cy="455" r="6" fill="#f4af65"><title>Slot 3: hit</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="455" r="6" fill="#f4af65"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="0" cx="236" cy="455" r="3" fill="#52637b"><title>Slot 5: rest</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="455" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="1" cx="284" cy="455" r="6" fill="#f4af65"><title>Slot 7: hit</title></circle>
+<circle data-slot="8" data-hit="0" cx="308" cy="455" r="3" fill="#52637b"><title>Slot 8: rest</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="455" r="6" fill="#f4af65"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="455" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="455" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="455" r="6" fill="#f4af65"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="455" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="455" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="455" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="3" data-pair="1" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="477" r="6" fill="#f4af65"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="477" r="6" fill="#f4af65"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="477" r="6" fill="#f4af65"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="0" cx="188" cy="477" r="3" fill="#52637b"><title>Slot 3: rest</title></circle>
+<circle data-slot="4" data-hit="1" cx="212" cy="477" r="6" fill="#f4af65"><title>Slot 4: hit</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="477" r="6" fill="#f4af65"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="477" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="1" cx="284" cy="477" r="6" fill="#f4af65"><title>Slot 7: hit</title></circle>
+<circle data-slot="8" data-hit="0" cx="308" cy="477" r="3" fill="#52637b"><title>Slot 8: rest</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="477" r="6" fill="#f4af65"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="477" r="6" fill="#f4af65"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="477" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="477" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="477" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="477" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="477" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="3" data-pair="2" data-row="1">
+<circle data-slot="0" data-hit="1" cx="116" cy="514" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="514" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="514" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="1" cx="188" cy="514" r="6" fill="#73d9cf"><title>Slot 3: hit</title></circle>
+<circle data-slot="4" data-hit="0" cx="212" cy="514" r="3" fill="#52637b"><title>Slot 4: rest</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="514" r="6" fill="#73d9cf"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="514" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="514" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="1" cx="308" cy="514" r="6" fill="#73d9cf"><title>Slot 8: hit</title></circle>
+<circle data-slot="9" data-hit="1" cx="332" cy="514" r="6" fill="#73d9cf"><title>Slot 9: hit</title></circle>
+<circle data-slot="10" data-hit="0" cx="356" cy="514" r="3" fill="#52637b"><title>Slot 10: rest</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="514" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="0" cx="404" cy="514" r="3" fill="#52637b"><title>Slot 12: rest</title></circle>
+<circle data-slot="13" data-hit="0" cx="428" cy="514" r="3" fill="#52637b"><title>Slot 13: rest</title></circle>
+<circle data-slot="14" data-hit="1" cx="452" cy="514" r="6" fill="#73d9cf"><title>Slot 14: hit</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="514" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<g data-family="3" data-pair="2" data-row="2">
+<circle data-slot="0" data-hit="1" cx="116" cy="536" r="6" fill="#73d9cf"><title>Slot 0: hit</title></circle>
+<circle data-slot="1" data-hit="1" cx="140" cy="536" r="6" fill="#73d9cf"><title>Slot 1: hit</title></circle>
+<circle data-slot="2" data-hit="1" cx="164" cy="536" r="6" fill="#73d9cf"><title>Slot 2: hit</title></circle>
+<circle data-slot="3" data-hit="1" cx="188" cy="536" r="6" fill="#73d9cf"><title>Slot 3: hit</title></circle>
+<circle data-slot="4" data-hit="0" cx="212" cy="536" r="3" fill="#52637b"><title>Slot 4: rest</title></circle>
+<circle data-slot="5" data-hit="1" cx="236" cy="536" r="6" fill="#73d9cf"><title>Slot 5: hit</title></circle>
+<circle data-slot="6" data-hit="0" cx="260" cy="536" r="3" fill="#52637b"><title>Slot 6: rest</title></circle>
+<circle data-slot="7" data-hit="0" cx="284" cy="536" r="3" fill="#52637b"><title>Slot 7: rest</title></circle>
+<circle data-slot="8" data-hit="0" cx="308" cy="536" r="3" fill="#52637b"><title>Slot 8: rest</title></circle>
+<circle data-slot="9" data-hit="0" cx="332" cy="536" r="3" fill="#52637b"><title>Slot 9: rest</title></circle>
+<circle data-slot="10" data-hit="1" cx="356" cy="536" r="6" fill="#73d9cf"><title>Slot 10: hit</title></circle>
+<circle data-slot="11" data-hit="0" cx="380" cy="536" r="3" fill="#52637b"><title>Slot 11: rest</title></circle>
+<circle data-slot="12" data-hit="1" cx="404" cy="536" r="6" fill="#73d9cf"><title>Slot 12: hit</title></circle>
+<circle data-slot="13" data-hit="1" cx="428" cy="536" r="6" fill="#73d9cf"><title>Slot 13: hit</title></circle>
+<circle data-slot="14" data-hit="0" cx="452" cy="536" r="3" fill="#52637b"><title>Slot 14: rest</title></circle>
+<circle data-slot="15" data-hit="0" cx="476" cy="536" r="3" fill="#52637b"><title>Slot 15: rest</title></circle>
+</g>
+<rect data-delay="0" data-family="3" data-count="8" x="552" y="471" width="18" height="64" rx="2" fill="#c4a6ff"><title>Delay 0: 8 overlaps</title></rect>
+<text x="561" y="466" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">8</text>
+<rect data-delay="1" data-family="3" data-count="4" x="585" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 1: 4 overlaps</title></rect>
+<text x="594" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="2" data-family="3" data-count="4" x="618" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 2: 4 overlaps</title></rect>
+<text x="627" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="3" data-family="3" data-count="4" x="651" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 3: 4 overlaps</title></rect>
+<text x="660" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="4" data-family="3" data-count="3" x="684" y="511" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 4: 3 overlaps</title></rect>
+<text x="693" y="506" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="5" data-family="3" data-count="4" x="717" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 5: 4 overlaps</title></rect>
+<text x="726" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="6" data-family="3" data-count="3" x="750" y="511" width="18" height="24" rx="2" fill="#c4a6ff"><title>Delay 6: 3 overlaps</title></rect>
+<text x="759" y="506" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="7" data-family="3" data-count="4" x="783" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 7: 4 overlaps</title></rect>
+<text x="792" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="8" data-family="3" data-count="4" x="816" y="503" width="18" height="32" rx="2" fill="#c4a6ff"><title>Delay 8: 4 overlaps</title></rect>
+<text x="825" y="498" fill="#f7ecda" font-size="11" font-family="monospace" text-anchor="middle">4</text>
+<text x="32" y="594" fill="#f7ecda" font-size="15" font-family="monospace" text-anchor="start">FAMILY COUNTS BY NUMBER OF HITS</text>
+<text x="32" y="620" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Hits</text>
+<text x="174" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">0</text>
+<text x="251" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">1</text>
+<text x="328" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">2</text>
+<text x="405" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">3</text>
+<text x="482" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">4</text>
+<text x="559" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">5</text>
+<text x="636" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">6</text>
+<text x="713" y="620" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">7</text>
+<text x="790" y="620" fill="#c4a6ff" font-size="14" font-family="monospace" text-anchor="middle">8</text>
+<text x="32" y="644" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Singles</text>
+<text x="174" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">1</text>
+<text x="251" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">1</text>
+<text x="328" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">8</text>
+<text x="405" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">21</text>
+<text x="482" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">68</text>
+<text x="559" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">127</text>
+<text x="636" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">215</text>
+<text x="713" y="644" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">283</text>
+<text x="790" y="644" fill="#c4a6ff" font-size="14" font-family="monospace" text-anchor="middle">74</text>
+<text x="32" y="668" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Pairs</text>
+<text x="174" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="251" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="328" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="405" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="482" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">2</text>
+<text x="559" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">10</text>
+<text x="636" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">28</text>
+<text x="713" y="668" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">40</text>
+<text x="790" y="668" fill="#c4a6ff" font-size="14" font-family="monospace" text-anchor="middle">177</text>
+<text x="32" y="692" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Triplets</text>
+<text x="174" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="251" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="328" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="405" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="482" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="559" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="636" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">3</text>
+<text x="713" y="692" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">4</text>
+<text x="790" y="692" fill="#c4a6ff" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="32" y="716" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Quartets</text>
+<text x="174" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="251" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="328" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="405" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="482" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="559" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="636" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="713" y="716" fill="#f7ecda" font-size="14" font-family="monospace" text-anchor="middle">·</text>
+<text x="790" y="716" fill="#c4a6ff" font-size="14" font-family="monospace" text-anchor="middle">3</text>
+<text x="32" y="751" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Rotations and reflections count once. Delays 9–15 mirror 7–1.</text>
+<text x="32" y="773" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Above eight hits, swap all hits and rests to read the corresponding column.</text>
+</svg>
