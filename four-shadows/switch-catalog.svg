@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="448" viewBox="0 0 980 448" role="img" aria-labelledby="title desc">
+<title id="title">Four Ways to Switch</title>
+<desc id="desc">All four-pixel exchanges that preserve four line-count views on a six-by-six board. Only the tightest pattern can give one of the connected shapes a sealed single-cell pocket with up to eight shared pixels.</desc>
+<rect width="980" height="448" rx="18" fill="#171923"/>
+<g font-family="monospace">
+<text x="32" y="54" font-size="32" fill="#fbf3dd">FOUR WAYS TO SWITCH</text>
+<text x="34" y="81" font-size="14" fill="#fbf3dd">Swap teal for coral. All four line-count views stay the same.</text>
+<g id="switch-1" data-extent="4x4">
+<rect x="32" y="110" width="220" height="270" rx="10" fill="#202331"/>
+<text x="48" y="140" font-size="16" fill="#fbf3dd">01 / 4 × 4</text>
+<rect data-cell="0,0" x="48" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,1" x="48" y="182" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="0,2" x="48" y="208" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="0,3" x="48" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,4" x="48" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="0,5" x="48" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="1,0" x="74" y="156" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="1,1" x="74" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,2" x="74" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,3" x="74" y="234" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="1,4" x="74" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="1,5" x="74" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="2,0" x="100" y="156" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="2,1" x="100" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,2" x="100" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,3" x="100" y="234" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="2,4" x="100" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="2,5" x="100" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="3,0" x="126" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,1" x="126" y="182" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="3,2" x="126" y="208" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="3,3" x="126" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,4" x="126" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="3,5" x="126" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,0" x="152" y="156" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,1" x="152" y="182" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,2" x="152" y="208" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,3" x="152" y="234" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,4" x="152" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,5" x="152" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,0" x="178" y="156" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,1" x="178" y="182" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,2" x="178" y="208" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,3" x="178" y="234" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,4" x="178" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,5" x="178" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<text x="48" y="336" font-size="14" fill="#a8abbd">9 board placements</text>
+<text x="48" y="360" font-size="14" fill="#ffd46d">48 pocket builds</text>
+</g>
+<g id="switch-2" data-extent="5x5">
+<rect x="264" y="110" width="220" height="270" rx="10" fill="#202331"/>
+<text x="280" y="140" font-size="16" fill="#fbf3dd">02 / 5 × 5</text>
+<rect data-cell="0,0" x="280" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,1" x="280" y="182" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="0,2" x="280" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,3" x="280" y="234" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="0,4" x="280" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,5" x="280" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="1,0" x="306" y="156" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="1,1" x="306" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,2" x="306" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,3" x="306" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,4" x="306" y="260" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="1,5" x="306" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="2,0" x="332" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,1" x="332" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,2" x="332" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,3" x="332" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,4" x="332" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,5" x="332" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="3,0" x="358" y="156" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="3,1" x="358" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,2" x="358" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,3" x="358" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,4" x="358" y="260" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="3,5" x="358" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="4,0" x="384" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,1" x="384" y="182" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="4,2" x="384" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,3" x="384" y="234" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="4,4" x="384" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,5" x="384" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,0" x="410" y="156" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,1" x="410" y="182" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,2" x="410" y="208" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,3" x="410" y="234" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,4" x="410" y="260" width="24" height="24" rx="3" fill="#282b3a"/>
+<rect data-cell="5,5" x="410" y="286" width="24" height="24" rx="3" fill="#282b3a"/>
+<text x="280" y="336" font-size="14" fill="#a8abbd">4 board placements</text>
+<text x="280" y="360" font-size="14" fill="#a8abbd">0 pocket builds</text>
+</g>
+<g id="switch-3" data-extent="6x6">
+<rect x="496" y="110" width="220" height="270" rx="10" fill="#202331"/>
+<text x="512" y="140" font-size="16" fill="#fbf3dd">03 / 6 × 6</text>
+<rect data-cell="0,0" x="512" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,1" x="512" y="182" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="0,2" x="512" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,3" x="512" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,4" x="512" y="260" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="0,5" x="512" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,0" x="538" y="156" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="1,1" x="538" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,2" x="538" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,3" x="538" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,4" x="538" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,5" x="538" y="286" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="2,0" x="564" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,1" x="564" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,2" x="564" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,3" x="564" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,4" x="564" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,5" x="564" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,0" x="590" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,1" x="590" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,2" x="590" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,3" x="590" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,4" x="590" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,5" x="590" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,0" x="616" y="156" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="4,1" x="616" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,2" x="616" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,3" x="616" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,4" x="616" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,5" x="616" y="286" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="5,0" x="642" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,1" x="642" y="182" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="5,2" x="642" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,3" x="642" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,4" x="642" y="260" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="5,5" x="642" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<text x="512" y="336" font-size="14" fill="#a8abbd">1 board placement</text>
+<text x="512" y="360" font-size="14" fill="#a8abbd">0 pocket builds</text>
+</g>
+<g id="switch-4" data-extent="6x6">
+<rect x="728" y="110" width="220" height="270" rx="10" fill="#202331"/>
+<text x="744" y="140" font-size="16" fill="#fbf3dd">04 / 6 × 6</text>
+<rect data-cell="0,0" x="744" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,1" x="744" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,2" x="744" y="208" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="0,3" x="744" y="234" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="0,4" x="744" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="0,5" x="744" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,0" x="770" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,1" x="770" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,2" x="770" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,3" x="770" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,4" x="770" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="1,5" x="770" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,0" x="796" y="156" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="2,1" x="796" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,2" x="796" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,3" x="796" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,4" x="796" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="2,5" x="796" y="286" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="3,0" x="822" y="156" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="3,1" x="822" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,2" x="822" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,3" x="822" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,4" x="822" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="3,5" x="822" y="286" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="4,0" x="848" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,1" x="848" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,2" x="848" y="208" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,3" x="848" y="234" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,4" x="848" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="4,5" x="848" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,0" x="874" y="156" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,1" x="874" y="182" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,2" x="874" y="208" width="24" height="24" rx="3" fill="#ff9c88"/>
+<rect data-cell="5,3" x="874" y="234" width="24" height="24" rx="3" fill="#65dfc5"/>
+<rect data-cell="5,4" x="874" y="260" width="24" height="24" rx="3" fill="#35394a"/>
+<rect data-cell="5,5" x="874" y="286" width="24" height="24" rx="3" fill="#35394a"/>
+<text x="744" y="336" font-size="14" fill="#a8abbd">1 board placement</text>
+<text x="744" y="360" font-size="14" fill="#a8abbd">0 pocket builds</text>
+</g>
+<text x="34" y="408" font-size="13" fill="#fbf3dd">Pocket builds keep both shapes connected and seal one cell on just one side.</text>
+<text x="34" y="429" font-size="13" fill="#a8abbd">Search: 6 × 6 board, up to 4 swapped pixels per side, up to 8 shared.</text>
+</g>
+</svg>
