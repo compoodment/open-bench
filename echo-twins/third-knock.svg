@@ -1,0 +1,575 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="712" viewBox="0 0 880 712" role="img" aria-labelledby="title desc">
+<title id="title">The Third Knock</title>
+<desc id="desc">Three shapes of hit triples distinguish the four rhythms within each Echo Quartet. Each column counts triples with the ring gaps drawn above it, regardless of rotation or reflection.</desc>
+<rect width="880" height="712" rx="18" fill="#141c2b"/>
+<text x="32" y="54" fill="#f7ecda" font-size="34" font-family="monospace" text-anchor="start">THE THIRD KNOCK</text>
+<text x="32" y="84" fill="#a8b8cd" font-size="16" font-family="monospace" text-anchor="start">Pairs of hits give the same echo. Triples tell the rhythms apart.</text>
+<text x="32" y="116" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">HIT GRID</text>
+<text x="620" y="116" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="middle">HOW MANY TRIPLES FIT?</text>
+<polygon points="469.00,129.00 480.86,131.36 490.92,138.08" fill="#f4af65" fill-opacity="0.16" stroke="#f4af65" stroke-width="1.5"/>
+<circle cx="469.00" cy="129.00" r="3.5" fill="#f4af65"/>
+<circle cx="480.86" cy="131.36" r="3.5" fill="#f4af65"/>
+<circle cx="490.92" cy="138.08" r="3.5" fill="#f4af65"/>
+<circle cx="497.64" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="500.00" cy="160.00" r="1.8" fill="#52637b"/>
+<circle cx="497.64" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="490.92" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="480.86" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="469.00" cy="191.00" r="1.8" fill="#52637b"/>
+<circle cx="457.14" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="447.08" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="440.36" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="438.00" cy="160.00" r="1.8" fill="#52637b"/>
+<circle cx="440.36" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="447.08" cy="138.08" r="1.8" fill="#52637b"/>
+<circle cx="457.14" cy="131.36" r="1.8" fill="#52637b"/>
+<text x="469" y="210" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1 / 1 / 14</text>
+<polygon points="617.00,129.00 628.86,131.36 648.00,160.00" fill="#73d9cf" fill-opacity="0.16" stroke="#73d9cf" stroke-width="1.5"/>
+<circle cx="617.00" cy="129.00" r="3.5" fill="#73d9cf"/>
+<circle cx="628.86" cy="131.36" r="3.5" fill="#73d9cf"/>
+<circle cx="638.92" cy="138.08" r="1.8" fill="#52637b"/>
+<circle cx="645.64" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="648.00" cy="160.00" r="3.5" fill="#73d9cf"/>
+<circle cx="645.64" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="638.92" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="628.86" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="617.00" cy="191.00" r="1.8" fill="#52637b"/>
+<circle cx="605.14" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="595.08" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="588.36" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="586.00" cy="160.00" r="1.8" fill="#52637b"/>
+<circle cx="588.36" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="595.08" cy="138.08" r="1.8" fill="#52637b"/>
+<circle cx="605.14" cy="131.36" r="1.8" fill="#52637b"/>
+<text x="617" y="210" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">1 / 3 / 12</text>
+<polygon points="765.00,129.00 776.86,131.36 765.00,191.00" fill="#c4a6ff" fill-opacity="0.16" stroke="#c4a6ff" stroke-width="1.5"/>
+<circle cx="765.00" cy="129.00" r="3.5" fill="#c4a6ff"/>
+<circle cx="776.86" cy="131.36" r="3.5" fill="#c4a6ff"/>
+<circle cx="786.92" cy="138.08" r="1.8" fill="#52637b"/>
+<circle cx="793.64" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="796.00" cy="160.00" r="1.8" fill="#52637b"/>
+<circle cx="793.64" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="786.92" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="776.86" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="765.00" cy="191.00" r="3.5" fill="#c4a6ff"/>
+<circle cx="753.14" cy="188.64" r="1.8" fill="#52637b"/>
+<circle cx="743.08" cy="181.92" r="1.8" fill="#52637b"/>
+<circle cx="736.36" cy="171.86" r="1.8" fill="#52637b"/>
+<circle cx="734.00" cy="160.00" r="1.8" fill="#52637b"/>
+<circle cx="736.36" cy="148.14" r="1.8" fill="#52637b"/>
+<circle cx="743.08" cy="138.08" r="1.8" fill="#52637b"/>
+<circle cx="753.14" cy="131.36" r="1.8" fill="#52637b"/>
+<text x="765" y="210" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">1 / 7 / 8</text>
+<rect x="26" y="225" width="828" height="126" rx="10" fill="#1f2b3e"/>
+<text x="45" y="294" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">01</text>
+<g data-family="1" data-row="1">
+<circle data-slot="0" data-hit="1" cx="100" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="9" data-hit="0" cx="262" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="249" r="5" fill="#f4af65"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="249" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="249" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="245" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="254" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="4"><title>4 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="245" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="245" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="245" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="245" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="632" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="254" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">4</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="245" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="245" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="245" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="245" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="254" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<g data-family="1" data-row="2">
+<circle data-slot="0" data-hit="1" cx="100" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="5" data-hit="0" cx="190" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="6" data-hit="1" cx="208" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="275" r="5" fill="#f4af65"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="275" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="275" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="271" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="280" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="2"><title>2 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="271" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="271" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="619" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="271" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="280" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="271" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="271" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="271" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="271" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="271" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="280" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="1" data-row="3">
+<circle data-slot="0" data-hit="1" cx="100" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="5" data-hit="0" cx="190" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="6" data-hit="1" cx="208" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="0" cx="244" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="301" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="1" cx="352" cy="301" r="5" fill="#73d9cf"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="301" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="297" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="306" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="297" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="297" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="297" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="297" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="306" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="297" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="297" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="297" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="297" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="297" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="306" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="1" data-row="4">
+<circle data-slot="0" data-hit="1" cx="100" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="5" data-hit="0" cx="190" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="9" data-hit="0" cx="262" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="13" data-hit="1" cx="334" cy="327" r="5" fill="#73d9cf"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="327" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="327" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="323" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="332" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="323" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="323" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="323" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="332" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="323" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="323" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="323" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="323" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="332" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<rect x="26" y="361" width="828" height="126" rx="10" fill="#1f2b3e"/>
+<text x="45" y="430" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">02</text>
+<g data-family="2" data-row="1">
+<circle data-slot="0" data-hit="1" cx="100" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="1" cx="154" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="4" data-hit="0" cx="172" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="9" data-hit="0" cx="262" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="1" cx="298" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="385" r="5" fill="#f4af65"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="385" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="385" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="2"><title>2 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="381" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="381" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="458" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="390" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,3,12" data-count="2"><title>2 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="381" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="381" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="619" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="390" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="381" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="381" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="381" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="381" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="390" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<g data-family="2" data-row="2">
+<circle data-slot="0" data-hit="1" cx="100" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="0" cx="172" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="6" data-hit="1" cx="208" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="1" cx="298" cy="411" r="5" fill="#f4af65"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="411" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="411" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="407" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="407" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="407" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="407" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="407" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="416" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="4"><title>4 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="407" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="407" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="407" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="407" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="632" y="407" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="416" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">4</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="407" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="407" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="407" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="407" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="407" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="416" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="2" data-row="3">
+<circle data-slot="0" data-hit="1" cx="100" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="1" cx="154" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="4" data-hit="0" cx="172" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="5" data-hit="0" cx="190" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="6" data-hit="1" cx="208" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="1" cx="334" cy="437" r="5" fill="#73d9cf"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="437" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="437" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="2"><title>2 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="433" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="433" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="458" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="442" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,3,12" data-count="2"><title>2 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="433" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="433" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="619" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="433" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="442" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="433" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="433" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="433" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="433" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="433" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="442" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="2" data-row="4">
+<circle data-slot="0" data-hit="1" cx="100" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="0" cx="244" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="9" data-hit="0" cx="262" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="11" data-hit="1" cx="298" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="1" cx="334" cy="463" r="5" fill="#73d9cf"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="463" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="463" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="459" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="468" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="4"><title>4 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="459" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="459" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="459" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="459" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="632" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="468" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">4</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="459" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="459" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="459" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="459" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="468" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<rect x="26" y="497" width="828" height="126" rx="10" fill="#1f2b3e"/>
+<text x="45" y="566" fill="#a8b8cd" font-size="18" font-family="monospace" text-anchor="start">03</text>
+<g data-family="3" data-row="1">
+<circle data-slot="0" data-hit="1" cx="100" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="1" cx="154" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="5" data-hit="0" cx="190" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="1" cx="226" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="8" data-hit="0" cx="244" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="521" r="5" fill="#f4af65"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="521" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="521" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="3"><title>3 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="517" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="517" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="458" y="517" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="471" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="526" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="517" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="517" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="517" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="526" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="517" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="517" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="517" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="517" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="526" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<g data-family="3" data-row="2">
+<circle data-slot="0" data-hit="1" cx="100" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="3" data-hit="0" cx="154" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="4" data-hit="1" cx="172" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="1" cx="226" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="8" data-hit="0" cx="244" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="547" r="5" fill="#f4af65"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="547" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="547" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="1"><title>1 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="543" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="458" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="552" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">1</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="543" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="543" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="543" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="543" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="552" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="543" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="543" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="543" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="543" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="543" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="552" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="3" data-row="3">
+<circle data-slot="0" data-hit="1" cx="100" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="1" cx="154" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="4" data-hit="0" cx="172" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="1" cx="244" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="9" data-hit="1" cx="262" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="10" data-hit="0" cx="280" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="0" cx="316" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="13" data-hit="0" cx="334" cy="573" r="2.5" fill="#52637b"/>
+<circle data-slot="14" data-hit="1" cx="352" cy="573" r="5" fill="#73d9cf"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="573" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="2"><title>2 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="569" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="569" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="458" y="569" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="569" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="569" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="578" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="569" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="569" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="569" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="569" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="569" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="578" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="5"><title>5 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="569" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="569" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="569" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="569" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="780" y="569" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<text x="805" y="578" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">5</text>
+</g>
+</g>
+<g data-family="3" data-row="4">
+<circle data-slot="0" data-hit="1" cx="100" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="1" data-hit="1" cx="118" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="2" data-hit="1" cx="136" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="3" data-hit="1" cx="154" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="4" data-hit="0" cx="172" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="5" data-hit="1" cx="190" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="6" data-hit="0" cx="208" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="7" data-hit="0" cx="226" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="8" data-hit="0" cx="244" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="9" data-hit="0" cx="262" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="10" data-hit="1" cx="280" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="11" data-hit="0" cx="298" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="12" data-hit="1" cx="316" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="13" data-hit="1" cx="334" cy="599" r="5" fill="#73d9cf"/>
+<circle data-slot="14" data-hit="0" cx="352" cy="599" r="2.5" fill="#52637b"/>
+<circle data-slot="15" data-hit="0" cx="370" cy="599" r="2.5" fill="#52637b"/>
+<g data-gaps="1,1,14" data-count="2"><title>2 hit triples with gaps (1, 1, 14)</title>
+<rect x="432" y="595" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="445" y="595" width="10" height="8" rx="2" fill="#f4af65"/>
+<rect x="458" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="471" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="484" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="509" y="604" fill="#f4af65" font-size="15" font-family="monospace" text-anchor="middle">2</text>
+</g>
+<g data-gaps="1,3,12" data-count="3"><title>3 hit triples with gaps (1, 3, 12)</title>
+<rect x="580" y="595" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="593" y="595" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="606" y="595" width="10" height="8" rx="2" fill="#73d9cf"/>
+<rect x="619" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="632" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="657" y="604" fill="#73d9cf" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+<g data-gaps="1,7,8" data-count="3"><title>3 hit triples with gaps (1, 7, 8)</title>
+<rect x="728" y="595" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="741" y="595" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="754" y="595" width="10" height="8" rx="2" fill="#c4a6ff"/>
+<rect x="767" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<rect x="780" y="595" width="10" height="8" rx="2" fill="#52637b"/>
+<text x="805" y="604" fill="#c4a6ff" font-size="15" font-family="monospace" text-anchor="middle">3</text>
+</g>
+</g>
+<text x="32" y="665" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">Pick any three hits; measure the gaps around the ring, ignoring order.</text>
+<text x="32" y="689" fill="#a8b8cd" font-size="14" font-family="monospace" text-anchor="start">No two shapes work across all three families. These three do.</text>
+</svg>
