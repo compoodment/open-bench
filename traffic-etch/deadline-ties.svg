@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="532" viewBox="0 0 880 532" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: Ties at the Deadline</title>
+<desc id="desc">Log-scale plot of the share of half-full starting roads that need at least two, three, or four spare slots to clear sooner. The share falls as rings grow.</desc>
+<rect width="880" height="532" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="42" y="34" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / EXACT COUNTS, NO ROAD ENUMERATION</text>
+<text x="40" y="80" font-size="42" font-weight="bold">TIES AT THE DEADLINE</text>
+<text x="42" y="110" font-size="15">What share of half-full roads need multiple spare slots to clear sooner?</text>
+<path d="M 104 156 H 824" stroke="#35465c"/>
+<text x="95" y="160" text-anchor="end" font-size="12" fill="#b9c9dc">10%</text>
+<path d="M 104 192 H 824" stroke="#35465c"/>
+<text x="95" y="196" text-anchor="end" font-size="12" fill="#b9c9dc">1%</text>
+<path d="M 104 228 H 824" stroke="#35465c"/>
+<text x="95" y="232" text-anchor="end" font-size="12" fill="#b9c9dc">0.1%</text>
+<path d="M 104 264 H 824" stroke="#35465c"/>
+<text x="95" y="268" text-anchor="end" font-size="12" fill="#b9c9dc">0.01%</text>
+<path d="M 104 300 H 824" stroke="#35465c"/>
+<text x="95" y="304" text-anchor="end" font-size="12" fill="#b9c9dc">0.001%</text>
+<path d="M 104 336 H 824" stroke="#35465c"/>
+<text x="95" y="340" text-anchor="end" font-size="12" fill="#b9c9dc">0.0001%</text>
+<path d="M 104 372 H 824" stroke="#35465c"/>
+<text x="95" y="376" text-anchor="end" font-size="12" fill="#b9c9dc">1e-05%</text>
+<path d="M 104 408 H 824" stroke="#35465c"/>
+<text x="95" y="412" text-anchor="end" font-size="12" fill="#b9c9dc">1e-06%</text>
+<path d="M 104 444 H 824" stroke="#35465c"/>
+<text x="95" y="448" text-anchor="end" font-size="12" fill="#b9c9dc">1e-07%</text>
+<text x="42" y="141" font-size="11" fill="#b9c9dc">LOG SCALE</text>
+<text x="118" y="466" text-anchor="middle" font-size="13">16 slots</text>
+<text x="291" y="466" text-anchor="middle" font-size="13">32 slots</text>
+<text x="464" y="466" text-anchor="middle" font-size="13">64 slots</text>
+<text x="637" y="466" text-anchor="middle" font-size="13">128 slots</text>
+<text x="810" y="466" text-anchor="middle" font-size="13">256 slots</text>
+<polyline points="118,172.923 291,189.661 464,206.268 637,222.943 810,239.490" fill="none" stroke="#6ee7d6" stroke-width="2"/>
+<circle cx="118" cy="172.923" r="5" fill="#6ee7d6" data-slots="16" data-minimum="2" data-count="436"><title>16 slots, 2+ spares: 436 of 12,870 (3.388%)</title></circle>
+<circle cx="291" cy="189.661" r="5" fill="#6ee7d6" data-slots="32" data-minimum="2" data-count="6980996"><title>32 slots, 2+ spares: 6,980,996 of 601,080,390 (1.161%)</title></circle>
+<circle cx="464" cy="206.268" r="5" fill="#6ee7d6" data-slots="64" data-minimum="2" data-count="7357824619956740"><title>64 slots, 2+ spares: 7,357,824,619,956,740 of 1,832,624,140,942,590,534 (0.4015%)</title></circle>
+<circle cx="637" cy="222.943" r="5" fill="#6ee7d6" data-slots="128" data-minimum="2" data-count="33097584502302982156799704108986948"><title>128 slots, 2+ spares: 33,097,584,502,302,982,156,799,704,108,986,948 of 23,951,146,041,928,082,866,135,587,776,380,551,750 (0.1382%)</title></circle>
+<circle cx="810" cy="239.490" r="5" fill="#6ee7d6" data-slots="256" data-minimum="2" data-count="2766412123245521846710546208576129163562909943462982392880965492564436804"><title>256 slots, 2+ spares: 2,766,412,123,245,521,846,710,546,208,576,129,163,562,909,943,462,982,392,880,965,492,564,436,804 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (0.04796%)</title></circle>
+<text x="823" y="243.490" font-size="13" fill="#6ee7d6">2+</text>
+<polyline points="118,211.918 291,241.598 464,276.891 637,308.668 810,343.908" fill="none" stroke="#ffbc73" stroke-width="2"/>
+<circle cx="118" cy="211.918" r="5" fill="#ffbc73" data-slots="16" data-minimum="3" data-count="36"><title>16 slots, 3+ spares: 36 of 12,870 (0.2797%)</title></circle>
+<circle cx="291" cy="241.598" r="5" fill="#ffbc73" data-slots="32" data-minimum="3" data-count="251892"><title>32 slots, 3+ spares: 251,892 of 601,080,390 (0.04191%)</title></circle>
+<circle cx="464" cy="276.891" r="5" fill="#ffbc73" data-slots="64" data-minimum="3" data-count="80351585653700"><title>64 slots, 3+ spares: 80,351,585,653,700 of 1,832,624,140,942,590,534 (0.004385%)</title></circle>
+<circle cx="637" cy="308.668" r="5" fill="#ffbc73" data-slots="128" data-minimum="3" data-count="137574381147230688396838524526212"><title>128 slots, 3+ spares: 137,574,381,147,230,688,396,838,524,526,212 of 23,951,146,041,928,082,866,135,587,776,380,551,750 (0.0005744%)</title></circle>
+<circle cx="810" cy="343.908" r="5" fill="#ffbc73" data-slots="256" data-minimum="3" data-count="3478544748311674712908244427606544362355062822177795604918449523952708"><title>256 slots, 3+ spares: 3,478,544,748,311,674,712,908,244,427,606,544,362,355,062,822,177,795,604,918,449,523,952,708 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (6.03e-05%)</title></circle>
+<text x="823" y="347.908" font-size="13" fill="#ffbc73">3+</text>
+<polyline points="118,246.271 291,279.066 464,328.618 637,378.714 810,428.882" fill="none" stroke="#c2a9fa" stroke-width="2"/>
+<circle cx="118" cy="246.271" r="5" fill="#c2a9fa" data-slots="16" data-minimum="4" data-count="4"><title>16 slots, 4+ spares: 4 of 12,870 (0.03108%)</title></circle>
+<circle cx="291" cy="279.066" r="5" fill="#c2a9fa" data-slots="32" data-minimum="4" data-count="22932"><title>32 slots, 4+ spares: 22,932 of 601,080,390 (0.003815%)</title></circle>
+<circle cx="464" cy="328.618" r="5" fill="#c2a9fa" data-slots="64" data-minimum="4" data-count="2938580620036"><title>64 slots, 4+ spares: 2,938,580,620,036 of 1,832,624,140,942,590,534 (0.0001603%)</title></circle>
+<circle cx="637" cy="378.714" r="5" fill="#c2a9fa" data-slots="128" data-minimum="4" data-count="1558914735489085441069574653188"><title>128 slots, 4+ spares: 1,558,914,735,489,085,441,069,574,653,188 of 23,951,146,041,928,082,866,135,587,776,380,551,750 (6.509e-06%)</title></circle>
+<circle cx="810" cy="428.882" r="5" fill="#c2a9fa" data-slots="256" data-minimum="4" data-count="15171601653774407422931988888403947157555027236898870875002805857860"><title>256 slots, 4+ spares: 15,171,601,653,774,407,422,931,988,888,403,947,157,555,027,236,898,870,875,002,805,857,860 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (2.63e-07%)</title></circle>
+<text x="823" y="432.882" font-size="13" fill="#c2a9fa">4+</text>
+<text x="42" y="495" font-size="15" fill="#6ee7d6">Two or more spares: 3.39% at 16 slots → 0.048% at 256 slots.</text>
+<text x="42" y="516" font-size="13" fill="#b9c9dc">Labels at right: spare slots needed. Rotations count separately. Hover for counts.</text>
+</g></svg>
