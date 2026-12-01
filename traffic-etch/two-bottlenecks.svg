@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="704" viewBox="0 0 930 704" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: Two Bottlenecks</title>
+<desc id="desc">Two equally long stretches between the lowest cars make this road clear at tick three. One spare slot cannot help both stretches. Three pairs of spare slots bring the clearing tick down to two.</desc>
+<rect width="930" height="704" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="44" y="36" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / 8 CARS / 16 → 18 SLOTS</text>
+<text x="41" y="83" font-size="43" font-weight="bold">TWO BOTTLENECKS</text>
+<text x="44" y="113" font-size="15">One spare slot does nothing. Put two in the right places and the road clears sooner.</text>
+<text x="44" y="154" font-size="13" fill="#b9c9dc">HEIGHT PROFILE: ADD THE GAP SIZE MINUS ONE AT EACH STEP</text>
+<path d="M 85 248 H 845" stroke="#b9c9dc" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<polyline points="85,248 180,180 275,180 370,214 465,248 560,214 655,180 750,214 845,248" fill="none" stroke="#b9c9dc" stroke-width="2"/>
+<circle cx="85" cy="248" r="5" fill="#ffbc73"/>
+<circle cx="180" cy="180" r="5" fill="#edf2f7"/>
+<circle cx="275" cy="180" r="5" fill="#edf2f7"/>
+<circle cx="370" cy="214" r="5" fill="#edf2f7"/>
+<circle cx="465" cy="248" r="5" fill="#ffbc73"/>
+<circle cx="560" cy="214" r="5" fill="#edf2f7"/>
+<circle cx="655" cy="180" r="5" fill="#edf2f7"/>
+<circle cx="750" cy="214" r="5" fill="#edf2f7"/>
+<circle cx="845" cy="248" r="5" fill="#ffbc73"/>
+<text x="132" y="275" font-size="13" text-anchor="middle">1</text>
+<text x="227" y="275" font-size="13" text-anchor="middle">2</text>
+<text x="322" y="275" font-size="13" text-anchor="middle">3</text>
+<text x="417" y="275" font-size="13" text-anchor="middle">4</text>
+<text x="512" y="275" font-size="13" text-anchor="middle">5</text>
+<text x="607" y="275" font-size="13" text-anchor="middle">6</text>
+<text x="702" y="275" font-size="13" text-anchor="middle">7</text>
+<text x="797" y="275" font-size="13" text-anchor="middle">8</text>
+<text x="845" y="275" text-anchor="end" font-size="12" fill="#b9c9dc">GAP #</text>
+<text x="44" y="321" font-size="14">CLEARING TICK BY PAIR OF GAPS</text>
+<text x="99" y="353" text-anchor="middle" font-size="13">1</text>
+<text x="67" y="382" text-anchor="middle" font-size="13">1</text>
+<rect class="pair" data-a="1" data-b="1" data-tick="3" x="85" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 1 as marked: tick 3</title></rect>
+<text x="99" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="2" data-tick="3" x="118" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 2 as marked: tick 3</title></rect>
+<text x="132" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="3" data-tick="3" x="151" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 3 as marked: tick 3</title></rect>
+<text x="165" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="4" data-tick="3" x="184" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 4 as marked: tick 3</title></rect>
+<text x="198" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="5" data-tick="3" x="217" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 5 as marked: tick 3</title></rect>
+<text x="231" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="6" data-tick="3" x="250" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 6 as marked: tick 3</title></rect>
+<text x="264" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="7" data-tick="3" x="283" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 7 as marked: tick 3</title></rect>
+<text x="297" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="1" data-b="8" data-tick="3" x="316" y="363" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 1 and 8 as marked: tick 3</title></rect>
+<text x="330" y="382" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="132" y="353" text-anchor="middle" font-size="13">2</text>
+<text x="67" y="415" text-anchor="middle" font-size="13">2</text>
+<rect class="pair" data-a="2" data-b="2" data-tick="3" x="118" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 2 as marked: tick 3</title></rect>
+<text x="132" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="3" data-tick="3" x="151" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 3 as marked: tick 3</title></rect>
+<text x="165" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="4" data-tick="3" x="184" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 4 as marked: tick 3</title></rect>
+<text x="198" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="5" data-tick="3" x="217" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 5 as marked: tick 3</title></rect>
+<text x="231" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="6" data-tick="3" x="250" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 6 as marked: tick 3</title></rect>
+<text x="264" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="7" data-tick="3" x="283" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 7 as marked: tick 3</title></rect>
+<text x="297" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="2" data-b="8" data-tick="3" x="316" y="396" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 2 and 8 as marked: tick 3</title></rect>
+<text x="330" y="415" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="165" y="353" text-anchor="middle" font-size="13">3</text>
+<text x="67" y="448" text-anchor="middle" font-size="13">3</text>
+<rect class="pair" data-a="3" data-b="3" data-tick="3" x="151" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 3 as marked: tick 3</title></rect>
+<text x="165" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="3" data-b="4" data-tick="3" x="184" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 4 as marked: tick 3</title></rect>
+<text x="198" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="3" data-b="5" data-tick="3" x="217" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 5 as marked: tick 3</title></rect>
+<text x="231" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="3" data-b="6" data-tick="3" x="250" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 6 as marked: tick 3</title></rect>
+<text x="264" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="3" data-b="7" data-tick="3" x="283" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 7 as marked: tick 3</title></rect>
+<text x="297" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="3" data-b="8" data-tick="3" x="316" y="429" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 3 and 8 as marked: tick 3</title></rect>
+<text x="330" y="448" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="198" y="353" text-anchor="middle" font-size="13">4</text>
+<text x="67" y="481" text-anchor="middle" font-size="13">4</text>
+<rect class="pair" data-a="4" data-b="4" data-tick="3" x="184" y="462" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 4 and 4 as marked: tick 3</title></rect>
+<text x="198" y="481" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="4" data-b="5" data-tick="3" x="217" y="462" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 4 and 5 as marked: tick 3</title></rect>
+<text x="231" y="481" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="4" data-b="6" data-tick="2" x="250" y="462" width="28" height="28" rx="4" fill="#6ee7d6"><title>Insert after gaps 4 and 6 as marked: tick 2</title></rect>
+<text x="264" y="481" text-anchor="middle" font-size="14" fill="#101824">2</text>
+<rect class="pair" data-a="4" data-b="7" data-tick="2" x="283" y="462" width="28" height="28" rx="4" fill="#6ee7d6"><title>Insert after gaps 4 and 7 as marked: tick 2</title></rect>
+<text x="297" y="481" text-anchor="middle" font-size="14" fill="#101824">2</text>
+<rect class="pair" data-a="4" data-b="8" data-tick="2" x="316" y="462" width="28" height="28" rx="4" fill="#6ee7d6"><title>Insert after gaps 4 and 8 as marked: tick 2</title></rect>
+<text x="330" y="481" text-anchor="middle" font-size="14" fill="#101824">2</text>
+<text x="231" y="353" text-anchor="middle" font-size="13">5</text>
+<text x="67" y="514" text-anchor="middle" font-size="13">5</text>
+<rect class="pair" data-a="5" data-b="5" data-tick="3" x="217" y="495" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 5 and 5 as marked: tick 3</title></rect>
+<text x="231" y="514" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="5" data-b="6" data-tick="3" x="250" y="495" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 5 and 6 as marked: tick 3</title></rect>
+<text x="264" y="514" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="5" data-b="7" data-tick="3" x="283" y="495" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 5 and 7 as marked: tick 3</title></rect>
+<text x="297" y="514" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="5" data-b="8" data-tick="3" x="316" y="495" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 5 and 8 as marked: tick 3</title></rect>
+<text x="330" y="514" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="264" y="353" text-anchor="middle" font-size="13">6</text>
+<text x="67" y="547" text-anchor="middle" font-size="13">6</text>
+<rect class="pair" data-a="6" data-b="6" data-tick="3" x="250" y="528" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 6 and 6 as marked: tick 3</title></rect>
+<text x="264" y="547" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="6" data-b="7" data-tick="3" x="283" y="528" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 6 and 7 as marked: tick 3</title></rect>
+<text x="297" y="547" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="6" data-b="8" data-tick="3" x="316" y="528" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 6 and 8 as marked: tick 3</title></rect>
+<text x="330" y="547" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="297" y="353" text-anchor="middle" font-size="13">7</text>
+<text x="67" y="580" text-anchor="middle" font-size="13">7</text>
+<rect class="pair" data-a="7" data-b="7" data-tick="3" x="283" y="561" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 7 and 7 as marked: tick 3</title></rect>
+<text x="297" y="580" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<rect class="pair" data-a="7" data-b="8" data-tick="3" x="316" y="561" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 7 and 8 as marked: tick 3</title></rect>
+<text x="330" y="580" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="330" y="353" text-anchor="middle" font-size="13">8</text>
+<text x="67" y="613" text-anchor="middle" font-size="13">8</text>
+<rect class="pair" data-a="8" data-b="8" data-tick="3" x="316" y="594" width="28" height="28" rx="4" fill="#384b62"><title>Insert after gaps 8 and 8 as marked: tick 3</title></rect>
+<text x="330" y="613" text-anchor="middle" font-size="14" fill="#edf2f7">3</text>
+<text x="399" y="371" font-size="16" fill="#6ee7d6">Gap 4 + any of 6, 7, 8 saves one tick.</text>
+<text x="399" y="401" font-size="14">Each longest stretch needs its own slot.</text>
+<text x="399" y="429" font-size="13" fill="#b9c9dc">The diagonal puts both slots in the same gap.</text>
+<path d="M 399 461 H 886" stroke="#b9c9dc" stroke-opacity=".35"/>
+<text x="399" y="493" font-size="13">ALL 12,870 LABELED HALF-FULL ROADS ON 16 SLOTS</text>
+<text x="399" y="520" font-size="14" fill="#b9c9dc">     2  already clear</text>
+<text x="399" y="545" font-size="14" fill="#b9c9dc">12,432  need 1 spare slot</text>
+<text x="399" y="570" font-size="14" fill="#6ee7d6">   400  need 2 spare slots</text>
+<text x="399" y="595" font-size="14" fill="#6ee7d6">    32  need 3 spare slots</text>
+<text x="399" y="620" font-size="14" fill="#6ee7d6">     4  need 4 spare slots</text>
+</g></svg>
