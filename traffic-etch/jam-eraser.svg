@@ -1,0 +1,880 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="515" viewBox="0 0 1000 515" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: The Jam Eraser</title>
+<desc id="desc">The same ring road in two frames. The left panel shows fixed road positions; the right follows the jams left one slot per tick. The marked pair of neighboring empty spaces reaches the small jam and erases it at tick six. The larger jam stays intact.</desc>
+<rect width="1000" height="515" fill="#101824"/>
+<g fill="#f0f3f9" font-family="monospace">
+<text x="45" y="54" font-size="34" font-weight="bold">THE JAM ERASER</text>
+<text x="47" y="83" font-size="14" fill="#bbc6d6">18 cars, 32 spaces, two jams. One vanishes. Did they merge?</text>
+<g id="road"><text x="52" y="122" font-size="17">01 / FIXED ROAD</text>
+<text x="57" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">00</text>
+<text x="161" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">08</text>
+<text x="265" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">16</text>
+<text x="369" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">24</text>
+<text x="460" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">31</text>
+<text x="44" y="169" text-anchor="end" font-size="10" fill="#bbc6d6">t00</text>
+<g data-tick="0">
+<rect data-space="0" x="52" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 3: empty</title></rect>
+<circle data-gap="3" cx="96.5" cy="166" r="2.4" fill="#9eb6ff"/>
+<rect data-space="4" x="104" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 4: empty</title></rect>
+<circle data-gap="4" cx="109.5" cy="166" r="2.4" fill="#9eb6ff"/>
+<rect data-space="5" x="117" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 6: empty</title></rect>
+<rect data-space="7" x="143" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 7: moves</title></rect>
+<rect data-space="8" x="156" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 8: empty</title></rect>
+<rect data-space="9" x="169" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 9: moves</title></rect>
+<rect data-space="10" x="182" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 10: empty</title></rect>
+<rect data-space="11" x="195" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 11: moves</title></rect>
+<rect data-space="12" x="208" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 12: empty</title></rect>
+<rect data-space="13" x="221" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 13: moves</title></rect>
+<rect data-space="14" x="234" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 14: empty</title></rect>
+<rect data-space="15" x="247" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 15: blocked</title></rect>
+<rect data-space="16" x="260" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 16: moves</title></rect>
+<rect data-space="17" x="273" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 17: empty</title></rect>
+<rect data-space="18" x="286" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 18: blocked</title></rect>
+<rect data-space="19" x="299" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 19: blocked</title></rect>
+<rect data-space="20" x="312" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 20: blocked</title></rect>
+<rect data-space="21" x="325" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 21: blocked</title></rect>
+<rect data-space="22" x="338" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 31: empty</title></rect>
+</g>
+<g data-tick="1">
+<rect data-space="0" x="52" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 4: empty</title></rect>
+<circle data-gap="4" cx="109.5" cy="185" r="2.4" fill="#9eb6ff"/>
+<rect data-space="5" x="117" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 5: empty</title></rect>
+<circle data-gap="5" cx="122.5" cy="185" r="2.4" fill="#9eb6ff"/>
+<rect data-space="6" x="130" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 6: moves</title></rect>
+<rect data-space="7" x="143" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 7: empty</title></rect>
+<rect data-space="8" x="156" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 8: moves</title></rect>
+<rect data-space="9" x="169" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 9: empty</title></rect>
+<rect data-space="10" x="182" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 10: moves</title></rect>
+<rect data-space="11" x="195" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 11: empty</title></rect>
+<rect data-space="12" x="208" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 12: moves</title></rect>
+<rect data-space="13" x="221" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 13: empty</title></rect>
+<rect data-space="14" x="234" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 14: blocked</title></rect>
+<rect data-space="15" x="247" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 15: moves</title></rect>
+<rect data-space="16" x="260" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 16: empty</title></rect>
+<rect data-space="17" x="273" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 17: blocked</title></rect>
+<rect data-space="18" x="286" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 18: blocked</title></rect>
+<rect data-space="19" x="299" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 19: blocked</title></rect>
+<rect data-space="20" x="312" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 20: blocked</title></rect>
+<rect data-space="21" x="325" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 31: moves</title></rect>
+</g>
+<g data-tick="2">
+<rect data-space="0" x="52" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 3: empty</title></rect>
+<rect data-space="4" x="104" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 4: moves</title></rect>
+<rect data-space="5" x="117" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 5: empty</title></rect>
+<circle data-gap="5" cx="122.5" cy="204" r="2.4" fill="#9eb6ff"/>
+<rect data-space="6" x="130" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 6: empty</title></rect>
+<circle data-gap="6" cx="135.5" cy="204" r="2.4" fill="#9eb6ff"/>
+<rect data-space="7" x="143" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 7: moves</title></rect>
+<rect data-space="8" x="156" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 8: empty</title></rect>
+<rect data-space="9" x="169" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 9: moves</title></rect>
+<rect data-space="10" x="182" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 10: empty</title></rect>
+<rect data-space="11" x="195" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 11: moves</title></rect>
+<rect data-space="12" x="208" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 12: empty</title></rect>
+<rect data-space="13" x="221" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 13: blocked</title></rect>
+<rect data-space="14" x="234" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 14: moves</title></rect>
+<rect data-space="15" x="247" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 15: empty</title></rect>
+<rect data-space="16" x="260" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 16: blocked</title></rect>
+<rect data-space="17" x="273" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 17: blocked</title></rect>
+<rect data-space="18" x="286" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 18: blocked</title></rect>
+<rect data-space="19" x="299" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 19: blocked</title></rect>
+<rect data-space="20" x="312" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 20: moves</title></rect>
+<rect data-space="21" x="325" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 21: empty</title></rect>
+<rect data-space="22" x="338" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 31: empty</title></rect>
+</g>
+<text x="44" y="226" text-anchor="end" font-size="10" fill="#bbc6d6">t03</text>
+<g data-tick="3">
+<rect data-space="0" x="52" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 4: empty</title></rect>
+<rect data-space="5" x="117" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 6: empty</title></rect>
+<circle data-gap="6" cx="135.5" cy="223" r="2.4" fill="#9eb6ff"/>
+<rect data-space="7" x="143" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 7: empty</title></rect>
+<circle data-gap="7" cx="148.5" cy="223" r="2.4" fill="#9eb6ff"/>
+<rect data-space="8" x="156" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 8: moves</title></rect>
+<rect data-space="9" x="169" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 9: empty</title></rect>
+<rect data-space="10" x="182" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 10: moves</title></rect>
+<rect data-space="11" x="195" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 11: empty</title></rect>
+<rect data-space="12" x="208" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 12: blocked</title></rect>
+<rect data-space="13" x="221" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 13: moves</title></rect>
+<rect data-space="14" x="234" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 14: empty</title></rect>
+<rect data-space="15" x="247" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 15: blocked</title></rect>
+<rect data-space="16" x="260" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 16: blocked</title></rect>
+<rect data-space="17" x="273" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 17: blocked</title></rect>
+<rect data-space="18" x="286" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 18: blocked</title></rect>
+<rect data-space="19" x="299" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 19: moves</title></rect>
+<rect data-space="20" x="312" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 20: empty</title></rect>
+<rect data-space="21" x="325" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 31: moves</title></rect>
+</g>
+<g data-tick="4">
+<rect data-space="0" x="52" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 3: empty</title></rect>
+<rect data-space="4" x="104" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 4: moves</title></rect>
+<rect data-space="5" x="117" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 5: empty</title></rect>
+<rect data-space="6" x="130" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 6: moves</title></rect>
+<rect data-space="7" x="143" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 7: empty</title></rect>
+<circle data-gap="7" cx="148.5" cy="242" r="2.4" fill="#9eb6ff"/>
+<rect data-space="8" x="156" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 8: empty</title></rect>
+<circle data-gap="8" cx="161.5" cy="242" r="2.4" fill="#9eb6ff"/>
+<rect data-space="9" x="169" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 9: moves</title></rect>
+<rect data-space="10" x="182" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 10: empty</title></rect>
+<rect data-space="11" x="195" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 11: blocked</title></rect>
+<rect data-space="12" x="208" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 12: moves</title></rect>
+<rect data-space="13" x="221" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 13: empty</title></rect>
+<rect data-space="14" x="234" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 14: blocked</title></rect>
+<rect data-space="15" x="247" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 15: blocked</title></rect>
+<rect data-space="16" x="260" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 16: blocked</title></rect>
+<rect data-space="17" x="273" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 17: blocked</title></rect>
+<rect data-space="18" x="286" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 18: moves</title></rect>
+<rect data-space="19" x="299" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 19: empty</title></rect>
+<rect data-space="20" x="312" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 20: moves</title></rect>
+<rect data-space="21" x="325" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 21: empty</title></rect>
+<rect data-space="22" x="338" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 31: empty</title></rect>
+</g>
+<g data-tick="5">
+<rect data-space="0" x="52" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 4: empty</title></rect>
+<rect data-space="5" x="117" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 6: empty</title></rect>
+<rect data-space="7" x="143" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 7: moves</title></rect>
+<rect data-space="8" x="156" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 8: empty</title></rect>
+<circle data-gap="8" cx="161.5" cy="261" r="2.4" fill="#9eb6ff"/>
+<rect data-space="9" x="169" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 9: empty</title></rect>
+<circle data-gap="9" cx="174.5" cy="261" r="2.4" fill="#9eb6ff"/>
+<rect data-space="10" x="182" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 10: blocked</title></rect>
+<rect data-space="11" x="195" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 11: moves</title></rect>
+<rect data-space="12" x="208" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 12: empty</title></rect>
+<rect data-space="13" x="221" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 13: blocked</title></rect>
+<rect data-space="14" x="234" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 14: blocked</title></rect>
+<rect data-space="15" x="247" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 15: blocked</title></rect>
+<rect data-space="16" x="260" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 16: blocked</title></rect>
+<rect data-space="17" x="273" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 17: moves</title></rect>
+<rect data-space="18" x="286" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 18: empty</title></rect>
+<rect data-space="19" x="299" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 19: moves</title></rect>
+<rect data-space="20" x="312" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 20: empty</title></rect>
+<rect data-space="21" x="325" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 31: moves</title></rect>
+</g>
+<rect x="49" y="271" width="419" height="18" rx="4" fill="none" stroke="#71839a"/>
+<text x="44" y="283" text-anchor="end" font-size="10" fill="#bbc6d6">t06</text>
+<g data-tick="6">
+<rect data-space="0" x="52" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 3: empty</title></rect>
+<rect data-space="4" x="104" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 4: moves</title></rect>
+<rect data-space="5" x="117" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 5: empty</title></rect>
+<rect data-space="6" x="130" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 6: moves</title></rect>
+<rect data-space="7" x="143" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 7: empty</title></rect>
+<rect data-space="8" x="156" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 8: moves</title></rect>
+<rect data-space="9" x="169" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 9: empty</title></rect>
+<rect data-space="10" x="182" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 10: moves</title></rect>
+<rect data-space="11" x="195" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 11: empty</title></rect>
+<rect data-space="12" x="208" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 12: blocked</title></rect>
+<rect data-space="13" x="221" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 13: blocked</title></rect>
+<rect data-space="14" x="234" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 14: blocked</title></rect>
+<rect data-space="15" x="247" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 15: blocked</title></rect>
+<rect data-space="16" x="260" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 16: moves</title></rect>
+<rect data-space="17" x="273" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 17: empty</title></rect>
+<rect data-space="18" x="286" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 18: moves</title></rect>
+<rect data-space="19" x="299" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 19: empty</title></rect>
+<rect data-space="20" x="312" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 20: moves</title></rect>
+<rect data-space="21" x="325" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 21: empty</title></rect>
+<rect data-space="22" x="338" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 31: empty</title></rect>
+</g>
+<g data-tick="7">
+<rect data-space="0" x="52" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 4: empty</title></rect>
+<rect data-space="5" x="117" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 6: empty</title></rect>
+<rect data-space="7" x="143" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 7: moves</title></rect>
+<rect data-space="8" x="156" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 8: empty</title></rect>
+<rect data-space="9" x="169" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 9: moves</title></rect>
+<rect data-space="10" x="182" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 10: empty</title></rect>
+<rect data-space="11" x="195" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 11: blocked</title></rect>
+<rect data-space="12" x="208" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 12: blocked</title></rect>
+<rect data-space="13" x="221" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 13: blocked</title></rect>
+<rect data-space="14" x="234" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 14: blocked</title></rect>
+<rect data-space="15" x="247" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 15: moves</title></rect>
+<rect data-space="16" x="260" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 16: empty</title></rect>
+<rect data-space="17" x="273" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 17: moves</title></rect>
+<rect data-space="18" x="286" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 18: empty</title></rect>
+<rect data-space="19" x="299" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 19: moves</title></rect>
+<rect data-space="20" x="312" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 20: empty</title></rect>
+<rect data-space="21" x="325" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 31: moves</title></rect>
+</g>
+<g data-tick="8">
+<rect data-space="0" x="52" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 3: empty</title></rect>
+<rect data-space="4" x="104" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 4: moves</title></rect>
+<rect data-space="5" x="117" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 5: empty</title></rect>
+<rect data-space="6" x="130" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 6: moves</title></rect>
+<rect data-space="7" x="143" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 7: empty</title></rect>
+<rect data-space="8" x="156" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 8: moves</title></rect>
+<rect data-space="9" x="169" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 9: empty</title></rect>
+<rect data-space="10" x="182" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 10: blocked</title></rect>
+<rect data-space="11" x="195" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 11: blocked</title></rect>
+<rect data-space="12" x="208" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 12: blocked</title></rect>
+<rect data-space="13" x="221" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 13: blocked</title></rect>
+<rect data-space="14" x="234" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 14: moves</title></rect>
+<rect data-space="15" x="247" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 15: empty</title></rect>
+<rect data-space="16" x="260" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 16: moves</title></rect>
+<rect data-space="17" x="273" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 17: empty</title></rect>
+<rect data-space="18" x="286" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 18: moves</title></rect>
+<rect data-space="19" x="299" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 19: empty</title></rect>
+<rect data-space="20" x="312" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 20: moves</title></rect>
+<rect data-space="21" x="325" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 21: empty</title></rect>
+<rect data-space="22" x="338" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 31: empty</title></rect>
+</g>
+<text x="44" y="340" text-anchor="end" font-size="10" fill="#bbc6d6">t09</text>
+<g data-tick="9">
+<rect data-space="0" x="52" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 4: empty</title></rect>
+<rect data-space="5" x="117" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 6: empty</title></rect>
+<rect data-space="7" x="143" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 7: moves</title></rect>
+<rect data-space="8" x="156" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 8: empty</title></rect>
+<rect data-space="9" x="169" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 9: blocked</title></rect>
+<rect data-space="10" x="182" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 10: blocked</title></rect>
+<rect data-space="11" x="195" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 11: blocked</title></rect>
+<rect data-space="12" x="208" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 12: blocked</title></rect>
+<rect data-space="13" x="221" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 13: moves</title></rect>
+<rect data-space="14" x="234" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 14: empty</title></rect>
+<rect data-space="15" x="247" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 15: moves</title></rect>
+<rect data-space="16" x="260" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 16: empty</title></rect>
+<rect data-space="17" x="273" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 17: moves</title></rect>
+<rect data-space="18" x="286" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 18: empty</title></rect>
+<rect data-space="19" x="299" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 19: moves</title></rect>
+<rect data-space="20" x="312" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 20: empty</title></rect>
+<rect data-space="21" x="325" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 31: moves</title></rect>
+</g>
+<g data-tick="10">
+<rect data-space="0" x="52" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 0: moves</title></rect>
+<rect data-space="1" x="65" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 1: empty</title></rect>
+<rect data-space="2" x="78" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 2: moves</title></rect>
+<rect data-space="3" x="91" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 3: empty</title></rect>
+<rect data-space="4" x="104" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 4: moves</title></rect>
+<rect data-space="5" x="117" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 5: empty</title></rect>
+<rect data-space="6" x="130" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 6: moves</title></rect>
+<rect data-space="7" x="143" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 7: empty</title></rect>
+<rect data-space="8" x="156" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 8: blocked</title></rect>
+<rect data-space="9" x="169" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 9: blocked</title></rect>
+<rect data-space="10" x="182" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 10: blocked</title></rect>
+<rect data-space="11" x="195" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 11: blocked</title></rect>
+<rect data-space="12" x="208" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 12: moves</title></rect>
+<rect data-space="13" x="221" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 13: empty</title></rect>
+<rect data-space="14" x="234" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 14: moves</title></rect>
+<rect data-space="15" x="247" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 15: empty</title></rect>
+<rect data-space="16" x="260" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 16: moves</title></rect>
+<rect data-space="17" x="273" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 17: empty</title></rect>
+<rect data-space="18" x="286" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 18: moves</title></rect>
+<rect data-space="19" x="299" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 19: empty</title></rect>
+<rect data-space="20" x="312" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 20: moves</title></rect>
+<rect data-space="21" x="325" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 21: empty</title></rect>
+<rect data-space="22" x="338" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 22: moves</title></rect>
+<rect data-space="23" x="351" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 23: empty</title></rect>
+<rect data-space="24" x="364" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 24: moves</title></rect>
+<rect data-space="25" x="377" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 25: empty</title></rect>
+<rect data-space="26" x="390" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 26: moves</title></rect>
+<rect data-space="27" x="403" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 27: empty</title></rect>
+<rect data-space="28" x="416" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 28: moves</title></rect>
+<rect data-space="29" x="429" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 29: empty</title></rect>
+<rect data-space="30" x="442" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 30: moves</title></rect>
+<rect data-space="31" x="455" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 31: empty</title></rect>
+</g>
+<text x="44" y="378" text-anchor="end" font-size="10" fill="#bbc6d6">t11</text>
+<g data-tick="11">
+<rect data-space="0" x="52" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 0: empty</title></rect>
+<rect data-space="1" x="65" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 1: moves</title></rect>
+<rect data-space="2" x="78" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 2: empty</title></rect>
+<rect data-space="3" x="91" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 3: moves</title></rect>
+<rect data-space="4" x="104" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 4: empty</title></rect>
+<rect data-space="5" x="117" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 5: moves</title></rect>
+<rect data-space="6" x="130" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 6: empty</title></rect>
+<rect data-space="7" x="143" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 7: blocked</title></rect>
+<rect data-space="8" x="156" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 8: blocked</title></rect>
+<rect data-space="9" x="169" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 9: blocked</title></rect>
+<rect data-space="10" x="182" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 10: blocked</title></rect>
+<rect data-space="11" x="195" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 11: moves</title></rect>
+<rect data-space="12" x="208" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 12: empty</title></rect>
+<rect data-space="13" x="221" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 13: moves</title></rect>
+<rect data-space="14" x="234" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 14: empty</title></rect>
+<rect data-space="15" x="247" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 15: moves</title></rect>
+<rect data-space="16" x="260" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 16: empty</title></rect>
+<rect data-space="17" x="273" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 17: moves</title></rect>
+<rect data-space="18" x="286" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 18: empty</title></rect>
+<rect data-space="19" x="299" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 19: moves</title></rect>
+<rect data-space="20" x="312" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 20: empty</title></rect>
+<rect data-space="21" x="325" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 21: moves</title></rect>
+<rect data-space="22" x="338" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 22: empty</title></rect>
+<rect data-space="23" x="351" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 23: moves</title></rect>
+<rect data-space="24" x="364" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 24: empty</title></rect>
+<rect data-space="25" x="377" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 25: moves</title></rect>
+<rect data-space="26" x="390" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 26: empty</title></rect>
+<rect data-space="27" x="403" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 27: moves</title></rect>
+<rect data-space="28" x="416" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 28: empty</title></rect>
+<rect data-space="29" x="429" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 29: moves</title></rect>
+<rect data-space="30" x="442" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 30: empty</title></rect>
+<rect data-space="31" x="455" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 31: moves</title></rect>
+</g>
+<text x="52" y="407" font-size="12">Both jams drift left until the small one vanishes.</text></g>
+<g id="drift"><text x="532" y="122" font-size="17">02 / FOLLOW THE JAMS</text>
+<text x="537" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">00</text>
+<text x="641" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">08</text>
+<text x="745" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">16</text>
+<text x="849" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">24</text>
+<text x="940" y="149" text-anchor="middle" font-size="10" fill="#bbc6d6">31</text>
+<text x="524" y="169" text-anchor="end" font-size="10" fill="#bbc6d6">t00</text>
+<g data-tick="0">
+<rect data-space="0" x="532" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 0: moves</title></rect>
+<rect data-space="1" x="545" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 1: empty</title></rect>
+<rect data-space="2" x="558" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 2: moves</title></rect>
+<rect data-space="3" x="571" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 3: empty</title></rect>
+<circle data-gap="3" cx="576.5" cy="166" r="2.4" fill="#9eb6ff"/>
+<rect data-space="4" x="584" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 4: empty</title></rect>
+<circle data-gap="4" cx="589.5" cy="166" r="2.4" fill="#9eb6ff"/>
+<rect data-space="5" x="597" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 5: moves</title></rect>
+<rect data-space="6" x="610" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 6: empty</title></rect>
+<rect data-space="7" x="623" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 7: moves</title></rect>
+<rect data-space="8" x="636" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 8: empty</title></rect>
+<rect data-space="9" x="649" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 9: moves</title></rect>
+<rect data-space="10" x="662" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 10: empty</title></rect>
+<rect data-space="11" x="675" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 11: moves</title></rect>
+<rect data-space="12" x="688" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 12: empty</title></rect>
+<rect data-space="13" x="701" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 13: moves</title></rect>
+<rect data-space="14" x="714" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 14: empty</title></rect>
+<rect data-space="15" x="727" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 15: blocked</title></rect>
+<rect data-space="16" x="740" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 16: moves</title></rect>
+<rect data-space="17" x="753" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 17: empty</title></rect>
+<rect data-space="18" x="766" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 18: blocked</title></rect>
+<rect data-space="19" x="779" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 19: blocked</title></rect>
+<rect data-space="20" x="792" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 20: blocked</title></rect>
+<rect data-space="21" x="805" y="160" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 0, road space 21: blocked</title></rect>
+<rect data-space="22" x="818" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 22: moves</title></rect>
+<rect data-space="23" x="831" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 23: empty</title></rect>
+<rect data-space="24" x="844" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 24: moves</title></rect>
+<rect data-space="25" x="857" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 25: empty</title></rect>
+<rect data-space="26" x="870" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 26: moves</title></rect>
+<rect data-space="27" x="883" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 27: empty</title></rect>
+<rect data-space="28" x="896" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 28: moves</title></rect>
+<rect data-space="29" x="909" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 29: empty</title></rect>
+<rect data-space="30" x="922" y="160" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 0, road space 30: moves</title></rect>
+<rect data-space="31" x="935" y="160" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 0, road space 31: empty</title></rect>
+</g>
+<g data-tick="1">
+<rect data-space="31" x="532" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 31: moves</title></rect>
+<rect data-space="0" x="545" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 0: empty</title></rect>
+<rect data-space="1" x="558" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 1: moves</title></rect>
+<rect data-space="2" x="571" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 2: empty</title></rect>
+<rect data-space="3" x="584" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 3: moves</title></rect>
+<rect data-space="4" x="597" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 4: empty</title></rect>
+<circle data-gap="4" cx="602.5" cy="185" r="2.4" fill="#9eb6ff"/>
+<rect data-space="5" x="610" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 5: empty</title></rect>
+<circle data-gap="5" cx="615.5" cy="185" r="2.4" fill="#9eb6ff"/>
+<rect data-space="6" x="623" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 6: moves</title></rect>
+<rect data-space="7" x="636" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 7: empty</title></rect>
+<rect data-space="8" x="649" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 8: moves</title></rect>
+<rect data-space="9" x="662" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 9: empty</title></rect>
+<rect data-space="10" x="675" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 10: moves</title></rect>
+<rect data-space="11" x="688" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 11: empty</title></rect>
+<rect data-space="12" x="701" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 12: moves</title></rect>
+<rect data-space="13" x="714" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 13: empty</title></rect>
+<rect data-space="14" x="727" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 14: blocked</title></rect>
+<rect data-space="15" x="740" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 15: moves</title></rect>
+<rect data-space="16" x="753" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 16: empty</title></rect>
+<rect data-space="17" x="766" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 17: blocked</title></rect>
+<rect data-space="18" x="779" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 18: blocked</title></rect>
+<rect data-space="19" x="792" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 19: blocked</title></rect>
+<rect data-space="20" x="805" y="179" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 1, road space 20: blocked</title></rect>
+<rect data-space="21" x="818" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 21: moves</title></rect>
+<rect data-space="22" x="831" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 22: empty</title></rect>
+<rect data-space="23" x="844" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 23: moves</title></rect>
+<rect data-space="24" x="857" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 24: empty</title></rect>
+<rect data-space="25" x="870" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 25: moves</title></rect>
+<rect data-space="26" x="883" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 26: empty</title></rect>
+<rect data-space="27" x="896" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 27: moves</title></rect>
+<rect data-space="28" x="909" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 28: empty</title></rect>
+<rect data-space="29" x="922" y="179" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 1, road space 29: moves</title></rect>
+<rect data-space="30" x="935" y="179" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 1, road space 30: empty</title></rect>
+</g>
+<g data-tick="2">
+<rect data-space="30" x="532" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 30: moves</title></rect>
+<rect data-space="31" x="545" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 31: empty</title></rect>
+<rect data-space="0" x="558" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 0: moves</title></rect>
+<rect data-space="1" x="571" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 1: empty</title></rect>
+<rect data-space="2" x="584" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 2: moves</title></rect>
+<rect data-space="3" x="597" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 3: empty</title></rect>
+<rect data-space="4" x="610" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 4: moves</title></rect>
+<rect data-space="5" x="623" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 5: empty</title></rect>
+<circle data-gap="5" cx="628.5" cy="204" r="2.4" fill="#9eb6ff"/>
+<rect data-space="6" x="636" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 6: empty</title></rect>
+<circle data-gap="6" cx="641.5" cy="204" r="2.4" fill="#9eb6ff"/>
+<rect data-space="7" x="649" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 7: moves</title></rect>
+<rect data-space="8" x="662" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 8: empty</title></rect>
+<rect data-space="9" x="675" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 9: moves</title></rect>
+<rect data-space="10" x="688" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 10: empty</title></rect>
+<rect data-space="11" x="701" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 11: moves</title></rect>
+<rect data-space="12" x="714" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 12: empty</title></rect>
+<rect data-space="13" x="727" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 13: blocked</title></rect>
+<rect data-space="14" x="740" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 14: moves</title></rect>
+<rect data-space="15" x="753" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 15: empty</title></rect>
+<rect data-space="16" x="766" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 16: blocked</title></rect>
+<rect data-space="17" x="779" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 17: blocked</title></rect>
+<rect data-space="18" x="792" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 18: blocked</title></rect>
+<rect data-space="19" x="805" y="198" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 2, road space 19: blocked</title></rect>
+<rect data-space="20" x="818" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 20: moves</title></rect>
+<rect data-space="21" x="831" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 21: empty</title></rect>
+<rect data-space="22" x="844" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 22: moves</title></rect>
+<rect data-space="23" x="857" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 23: empty</title></rect>
+<rect data-space="24" x="870" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 24: moves</title></rect>
+<rect data-space="25" x="883" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 25: empty</title></rect>
+<rect data-space="26" x="896" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 26: moves</title></rect>
+<rect data-space="27" x="909" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 27: empty</title></rect>
+<rect data-space="28" x="922" y="198" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 2, road space 28: moves</title></rect>
+<rect data-space="29" x="935" y="198" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 2, road space 29: empty</title></rect>
+</g>
+<text x="524" y="226" text-anchor="end" font-size="10" fill="#bbc6d6">t03</text>
+<g data-tick="3">
+<rect data-space="29" x="532" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 29: moves</title></rect>
+<rect data-space="30" x="545" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 30: empty</title></rect>
+<rect data-space="31" x="558" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 31: moves</title></rect>
+<rect data-space="0" x="571" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 0: empty</title></rect>
+<rect data-space="1" x="584" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 1: moves</title></rect>
+<rect data-space="2" x="597" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 2: empty</title></rect>
+<rect data-space="3" x="610" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 3: moves</title></rect>
+<rect data-space="4" x="623" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 4: empty</title></rect>
+<rect data-space="5" x="636" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 5: moves</title></rect>
+<rect data-space="6" x="649" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 6: empty</title></rect>
+<circle data-gap="6" cx="654.5" cy="223" r="2.4" fill="#9eb6ff"/>
+<rect data-space="7" x="662" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 7: empty</title></rect>
+<circle data-gap="7" cx="667.5" cy="223" r="2.4" fill="#9eb6ff"/>
+<rect data-space="8" x="675" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 8: moves</title></rect>
+<rect data-space="9" x="688" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 9: empty</title></rect>
+<rect data-space="10" x="701" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 10: moves</title></rect>
+<rect data-space="11" x="714" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 11: empty</title></rect>
+<rect data-space="12" x="727" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 12: blocked</title></rect>
+<rect data-space="13" x="740" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 13: moves</title></rect>
+<rect data-space="14" x="753" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 14: empty</title></rect>
+<rect data-space="15" x="766" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 15: blocked</title></rect>
+<rect data-space="16" x="779" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 16: blocked</title></rect>
+<rect data-space="17" x="792" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 17: blocked</title></rect>
+<rect data-space="18" x="805" y="217" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 3, road space 18: blocked</title></rect>
+<rect data-space="19" x="818" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 19: moves</title></rect>
+<rect data-space="20" x="831" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 20: empty</title></rect>
+<rect data-space="21" x="844" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 21: moves</title></rect>
+<rect data-space="22" x="857" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 22: empty</title></rect>
+<rect data-space="23" x="870" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 23: moves</title></rect>
+<rect data-space="24" x="883" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 24: empty</title></rect>
+<rect data-space="25" x="896" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 25: moves</title></rect>
+<rect data-space="26" x="909" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 26: empty</title></rect>
+<rect data-space="27" x="922" y="217" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 3, road space 27: moves</title></rect>
+<rect data-space="28" x="935" y="217" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 3, road space 28: empty</title></rect>
+</g>
+<g data-tick="4">
+<rect data-space="28" x="532" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 28: moves</title></rect>
+<rect data-space="29" x="545" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 29: empty</title></rect>
+<rect data-space="30" x="558" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 30: moves</title></rect>
+<rect data-space="31" x="571" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 31: empty</title></rect>
+<rect data-space="0" x="584" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 0: moves</title></rect>
+<rect data-space="1" x="597" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 1: empty</title></rect>
+<rect data-space="2" x="610" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 2: moves</title></rect>
+<rect data-space="3" x="623" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 3: empty</title></rect>
+<rect data-space="4" x="636" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 4: moves</title></rect>
+<rect data-space="5" x="649" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 5: empty</title></rect>
+<rect data-space="6" x="662" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 6: moves</title></rect>
+<rect data-space="7" x="675" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 7: empty</title></rect>
+<circle data-gap="7" cx="680.5" cy="242" r="2.4" fill="#9eb6ff"/>
+<rect data-space="8" x="688" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 8: empty</title></rect>
+<circle data-gap="8" cx="693.5" cy="242" r="2.4" fill="#9eb6ff"/>
+<rect data-space="9" x="701" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 9: moves</title></rect>
+<rect data-space="10" x="714" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 10: empty</title></rect>
+<rect data-space="11" x="727" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 11: blocked</title></rect>
+<rect data-space="12" x="740" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 12: moves</title></rect>
+<rect data-space="13" x="753" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 13: empty</title></rect>
+<rect data-space="14" x="766" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 14: blocked</title></rect>
+<rect data-space="15" x="779" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 15: blocked</title></rect>
+<rect data-space="16" x="792" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 16: blocked</title></rect>
+<rect data-space="17" x="805" y="236" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 4, road space 17: blocked</title></rect>
+<rect data-space="18" x="818" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 18: moves</title></rect>
+<rect data-space="19" x="831" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 19: empty</title></rect>
+<rect data-space="20" x="844" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 20: moves</title></rect>
+<rect data-space="21" x="857" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 21: empty</title></rect>
+<rect data-space="22" x="870" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 22: moves</title></rect>
+<rect data-space="23" x="883" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 23: empty</title></rect>
+<rect data-space="24" x="896" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 24: moves</title></rect>
+<rect data-space="25" x="909" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 25: empty</title></rect>
+<rect data-space="26" x="922" y="236" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 4, road space 26: moves</title></rect>
+<rect data-space="27" x="935" y="236" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 4, road space 27: empty</title></rect>
+</g>
+<g data-tick="5">
+<rect data-space="27" x="532" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 27: moves</title></rect>
+<rect data-space="28" x="545" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 28: empty</title></rect>
+<rect data-space="29" x="558" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 29: moves</title></rect>
+<rect data-space="30" x="571" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 30: empty</title></rect>
+<rect data-space="31" x="584" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 31: moves</title></rect>
+<rect data-space="0" x="597" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 0: empty</title></rect>
+<rect data-space="1" x="610" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 1: moves</title></rect>
+<rect data-space="2" x="623" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 2: empty</title></rect>
+<rect data-space="3" x="636" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 3: moves</title></rect>
+<rect data-space="4" x="649" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 4: empty</title></rect>
+<rect data-space="5" x="662" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 5: moves</title></rect>
+<rect data-space="6" x="675" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 6: empty</title></rect>
+<rect data-space="7" x="688" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 7: moves</title></rect>
+<rect data-space="8" x="701" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 8: empty</title></rect>
+<circle data-gap="8" cx="706.5" cy="261" r="2.4" fill="#9eb6ff"/>
+<rect data-space="9" x="714" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 9: empty</title></rect>
+<circle data-gap="9" cx="719.5" cy="261" r="2.4" fill="#9eb6ff"/>
+<rect data-space="10" x="727" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 10: blocked</title></rect>
+<rect data-space="11" x="740" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 11: moves</title></rect>
+<rect data-space="12" x="753" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 12: empty</title></rect>
+<rect data-space="13" x="766" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 13: blocked</title></rect>
+<rect data-space="14" x="779" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 14: blocked</title></rect>
+<rect data-space="15" x="792" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 15: blocked</title></rect>
+<rect data-space="16" x="805" y="255" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 5, road space 16: blocked</title></rect>
+<rect data-space="17" x="818" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 17: moves</title></rect>
+<rect data-space="18" x="831" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 18: empty</title></rect>
+<rect data-space="19" x="844" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 19: moves</title></rect>
+<rect data-space="20" x="857" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 20: empty</title></rect>
+<rect data-space="21" x="870" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 21: moves</title></rect>
+<rect data-space="22" x="883" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 22: empty</title></rect>
+<rect data-space="23" x="896" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 23: moves</title></rect>
+<rect data-space="24" x="909" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 24: empty</title></rect>
+<rect data-space="25" x="922" y="255" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 5, road space 25: moves</title></rect>
+<rect data-space="26" x="935" y="255" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 5, road space 26: empty</title></rect>
+</g>
+<rect x="529" y="271" width="419" height="18" rx="4" fill="none" stroke="#71839a"/>
+<text x="524" y="283" text-anchor="end" font-size="10" fill="#bbc6d6">t06</text>
+<g data-tick="6">
+<rect data-space="26" x="532" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 26: moves</title></rect>
+<rect data-space="27" x="545" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 27: empty</title></rect>
+<rect data-space="28" x="558" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 28: moves</title></rect>
+<rect data-space="29" x="571" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 29: empty</title></rect>
+<rect data-space="30" x="584" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 30: moves</title></rect>
+<rect data-space="31" x="597" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 31: empty</title></rect>
+<rect data-space="0" x="610" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 0: moves</title></rect>
+<rect data-space="1" x="623" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 1: empty</title></rect>
+<rect data-space="2" x="636" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 2: moves</title></rect>
+<rect data-space="3" x="649" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 3: empty</title></rect>
+<rect data-space="4" x="662" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 4: moves</title></rect>
+<rect data-space="5" x="675" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 5: empty</title></rect>
+<rect data-space="6" x="688" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 6: moves</title></rect>
+<rect data-space="7" x="701" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 7: empty</title></rect>
+<rect data-space="8" x="714" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 8: moves</title></rect>
+<rect data-space="9" x="727" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 9: empty</title></rect>
+<rect data-space="10" x="740" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 10: moves</title></rect>
+<rect data-space="11" x="753" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 11: empty</title></rect>
+<rect data-space="12" x="766" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 12: blocked</title></rect>
+<rect data-space="13" x="779" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 13: blocked</title></rect>
+<rect data-space="14" x="792" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 14: blocked</title></rect>
+<rect data-space="15" x="805" y="274" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 6, road space 15: blocked</title></rect>
+<rect data-space="16" x="818" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 16: moves</title></rect>
+<rect data-space="17" x="831" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 17: empty</title></rect>
+<rect data-space="18" x="844" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 18: moves</title></rect>
+<rect data-space="19" x="857" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 19: empty</title></rect>
+<rect data-space="20" x="870" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 20: moves</title></rect>
+<rect data-space="21" x="883" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 21: empty</title></rect>
+<rect data-space="22" x="896" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 22: moves</title></rect>
+<rect data-space="23" x="909" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 23: empty</title></rect>
+<rect data-space="24" x="922" y="274" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 6, road space 24: moves</title></rect>
+<rect data-space="25" x="935" y="274" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 6, road space 25: empty</title></rect>
+</g>
+<g data-tick="7">
+<rect data-space="25" x="532" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 25: moves</title></rect>
+<rect data-space="26" x="545" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 26: empty</title></rect>
+<rect data-space="27" x="558" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 27: moves</title></rect>
+<rect data-space="28" x="571" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 28: empty</title></rect>
+<rect data-space="29" x="584" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 29: moves</title></rect>
+<rect data-space="30" x="597" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 30: empty</title></rect>
+<rect data-space="31" x="610" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 31: moves</title></rect>
+<rect data-space="0" x="623" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 0: empty</title></rect>
+<rect data-space="1" x="636" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 1: moves</title></rect>
+<rect data-space="2" x="649" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 2: empty</title></rect>
+<rect data-space="3" x="662" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 3: moves</title></rect>
+<rect data-space="4" x="675" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 4: empty</title></rect>
+<rect data-space="5" x="688" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 5: moves</title></rect>
+<rect data-space="6" x="701" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 6: empty</title></rect>
+<rect data-space="7" x="714" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 7: moves</title></rect>
+<rect data-space="8" x="727" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 8: empty</title></rect>
+<rect data-space="9" x="740" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 9: moves</title></rect>
+<rect data-space="10" x="753" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 10: empty</title></rect>
+<rect data-space="11" x="766" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 11: blocked</title></rect>
+<rect data-space="12" x="779" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 12: blocked</title></rect>
+<rect data-space="13" x="792" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 13: blocked</title></rect>
+<rect data-space="14" x="805" y="293" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 7, road space 14: blocked</title></rect>
+<rect data-space="15" x="818" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 15: moves</title></rect>
+<rect data-space="16" x="831" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 16: empty</title></rect>
+<rect data-space="17" x="844" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 17: moves</title></rect>
+<rect data-space="18" x="857" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 18: empty</title></rect>
+<rect data-space="19" x="870" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 19: moves</title></rect>
+<rect data-space="20" x="883" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 20: empty</title></rect>
+<rect data-space="21" x="896" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 21: moves</title></rect>
+<rect data-space="22" x="909" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 22: empty</title></rect>
+<rect data-space="23" x="922" y="293" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 7, road space 23: moves</title></rect>
+<rect data-space="24" x="935" y="293" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 7, road space 24: empty</title></rect>
+</g>
+<g data-tick="8">
+<rect data-space="24" x="532" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 24: moves</title></rect>
+<rect data-space="25" x="545" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 25: empty</title></rect>
+<rect data-space="26" x="558" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 26: moves</title></rect>
+<rect data-space="27" x="571" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 27: empty</title></rect>
+<rect data-space="28" x="584" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 28: moves</title></rect>
+<rect data-space="29" x="597" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 29: empty</title></rect>
+<rect data-space="30" x="610" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 30: moves</title></rect>
+<rect data-space="31" x="623" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 31: empty</title></rect>
+<rect data-space="0" x="636" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 0: moves</title></rect>
+<rect data-space="1" x="649" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 1: empty</title></rect>
+<rect data-space="2" x="662" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 2: moves</title></rect>
+<rect data-space="3" x="675" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 3: empty</title></rect>
+<rect data-space="4" x="688" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 4: moves</title></rect>
+<rect data-space="5" x="701" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 5: empty</title></rect>
+<rect data-space="6" x="714" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 6: moves</title></rect>
+<rect data-space="7" x="727" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 7: empty</title></rect>
+<rect data-space="8" x="740" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 8: moves</title></rect>
+<rect data-space="9" x="753" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 9: empty</title></rect>
+<rect data-space="10" x="766" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 10: blocked</title></rect>
+<rect data-space="11" x="779" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 11: blocked</title></rect>
+<rect data-space="12" x="792" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 12: blocked</title></rect>
+<rect data-space="13" x="805" y="312" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 8, road space 13: blocked</title></rect>
+<rect data-space="14" x="818" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 14: moves</title></rect>
+<rect data-space="15" x="831" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 15: empty</title></rect>
+<rect data-space="16" x="844" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 16: moves</title></rect>
+<rect data-space="17" x="857" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 17: empty</title></rect>
+<rect data-space="18" x="870" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 18: moves</title></rect>
+<rect data-space="19" x="883" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 19: empty</title></rect>
+<rect data-space="20" x="896" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 20: moves</title></rect>
+<rect data-space="21" x="909" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 21: empty</title></rect>
+<rect data-space="22" x="922" y="312" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 8, road space 22: moves</title></rect>
+<rect data-space="23" x="935" y="312" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 8, road space 23: empty</title></rect>
+</g>
+<text x="524" y="340" text-anchor="end" font-size="10" fill="#bbc6d6">t09</text>
+<g data-tick="9">
+<rect data-space="23" x="532" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 23: moves</title></rect>
+<rect data-space="24" x="545" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 24: empty</title></rect>
+<rect data-space="25" x="558" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 25: moves</title></rect>
+<rect data-space="26" x="571" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 26: empty</title></rect>
+<rect data-space="27" x="584" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 27: moves</title></rect>
+<rect data-space="28" x="597" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 28: empty</title></rect>
+<rect data-space="29" x="610" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 29: moves</title></rect>
+<rect data-space="30" x="623" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 30: empty</title></rect>
+<rect data-space="31" x="636" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 31: moves</title></rect>
+<rect data-space="0" x="649" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 0: empty</title></rect>
+<rect data-space="1" x="662" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 1: moves</title></rect>
+<rect data-space="2" x="675" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 2: empty</title></rect>
+<rect data-space="3" x="688" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 3: moves</title></rect>
+<rect data-space="4" x="701" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 4: empty</title></rect>
+<rect data-space="5" x="714" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 5: moves</title></rect>
+<rect data-space="6" x="727" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 6: empty</title></rect>
+<rect data-space="7" x="740" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 7: moves</title></rect>
+<rect data-space="8" x="753" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 8: empty</title></rect>
+<rect data-space="9" x="766" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 9: blocked</title></rect>
+<rect data-space="10" x="779" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 10: blocked</title></rect>
+<rect data-space="11" x="792" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 11: blocked</title></rect>
+<rect data-space="12" x="805" y="331" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 9, road space 12: blocked</title></rect>
+<rect data-space="13" x="818" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 13: moves</title></rect>
+<rect data-space="14" x="831" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 14: empty</title></rect>
+<rect data-space="15" x="844" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 15: moves</title></rect>
+<rect data-space="16" x="857" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 16: empty</title></rect>
+<rect data-space="17" x="870" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 17: moves</title></rect>
+<rect data-space="18" x="883" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 18: empty</title></rect>
+<rect data-space="19" x="896" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 19: moves</title></rect>
+<rect data-space="20" x="909" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 20: empty</title></rect>
+<rect data-space="21" x="922" y="331" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 9, road space 21: moves</title></rect>
+<rect data-space="22" x="935" y="331" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 9, road space 22: empty</title></rect>
+</g>
+<g data-tick="10">
+<rect data-space="22" x="532" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 22: moves</title></rect>
+<rect data-space="23" x="545" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 23: empty</title></rect>
+<rect data-space="24" x="558" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 24: moves</title></rect>
+<rect data-space="25" x="571" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 25: empty</title></rect>
+<rect data-space="26" x="584" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 26: moves</title></rect>
+<rect data-space="27" x="597" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 27: empty</title></rect>
+<rect data-space="28" x="610" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 28: moves</title></rect>
+<rect data-space="29" x="623" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 29: empty</title></rect>
+<rect data-space="30" x="636" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 30: moves</title></rect>
+<rect data-space="31" x="649" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 31: empty</title></rect>
+<rect data-space="0" x="662" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 0: moves</title></rect>
+<rect data-space="1" x="675" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 1: empty</title></rect>
+<rect data-space="2" x="688" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 2: moves</title></rect>
+<rect data-space="3" x="701" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 3: empty</title></rect>
+<rect data-space="4" x="714" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 4: moves</title></rect>
+<rect data-space="5" x="727" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 5: empty</title></rect>
+<rect data-space="6" x="740" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 6: moves</title></rect>
+<rect data-space="7" x="753" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 7: empty</title></rect>
+<rect data-space="8" x="766" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 8: blocked</title></rect>
+<rect data-space="9" x="779" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 9: blocked</title></rect>
+<rect data-space="10" x="792" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 10: blocked</title></rect>
+<rect data-space="11" x="805" y="350" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 10, road space 11: blocked</title></rect>
+<rect data-space="12" x="818" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 12: moves</title></rect>
+<rect data-space="13" x="831" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 13: empty</title></rect>
+<rect data-space="14" x="844" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 14: moves</title></rect>
+<rect data-space="15" x="857" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 15: empty</title></rect>
+<rect data-space="16" x="870" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 16: moves</title></rect>
+<rect data-space="17" x="883" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 17: empty</title></rect>
+<rect data-space="18" x="896" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 18: moves</title></rect>
+<rect data-space="19" x="909" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 19: empty</title></rect>
+<rect data-space="20" x="922" y="350" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 10, road space 20: moves</title></rect>
+<rect data-space="21" x="935" y="350" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 10, road space 21: empty</title></rect>
+</g>
+<text x="524" y="378" text-anchor="end" font-size="10" fill="#bbc6d6">t11</text>
+<g data-tick="11">
+<rect data-space="21" x="532" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 21: moves</title></rect>
+<rect data-space="22" x="545" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 22: empty</title></rect>
+<rect data-space="23" x="558" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 23: moves</title></rect>
+<rect data-space="24" x="571" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 24: empty</title></rect>
+<rect data-space="25" x="584" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 25: moves</title></rect>
+<rect data-space="26" x="597" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 26: empty</title></rect>
+<rect data-space="27" x="610" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 27: moves</title></rect>
+<rect data-space="28" x="623" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 28: empty</title></rect>
+<rect data-space="29" x="636" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 29: moves</title></rect>
+<rect data-space="30" x="649" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 30: empty</title></rect>
+<rect data-space="31" x="662" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 31: moves</title></rect>
+<rect data-space="0" x="675" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 0: empty</title></rect>
+<rect data-space="1" x="688" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 1: moves</title></rect>
+<rect data-space="2" x="701" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 2: empty</title></rect>
+<rect data-space="3" x="714" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 3: moves</title></rect>
+<rect data-space="4" x="727" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 4: empty</title></rect>
+<rect data-space="5" x="740" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 5: moves</title></rect>
+<rect data-space="6" x="753" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 6: empty</title></rect>
+<rect data-space="7" x="766" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 7: blocked</title></rect>
+<rect data-space="8" x="779" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 8: blocked</title></rect>
+<rect data-space="9" x="792" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 9: blocked</title></rect>
+<rect data-space="10" x="805" y="369" width="11" height="12" rx="1" fill="#f7a868"><title>Tick 11, road space 10: blocked</title></rect>
+<rect data-space="11" x="818" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 11: moves</title></rect>
+<rect data-space="12" x="831" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 12: empty</title></rect>
+<rect data-space="13" x="844" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 13: moves</title></rect>
+<rect data-space="14" x="857" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 14: empty</title></rect>
+<rect data-space="15" x="870" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 15: moves</title></rect>
+<rect data-space="16" x="883" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 16: empty</title></rect>
+<rect data-space="17" x="896" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 17: moves</title></rect>
+<rect data-space="18" x="909" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 18: empty</title></rect>
+<rect data-space="19" x="922" y="369" width="11" height="12" rx="1" fill="#6ee7d6"><title>Tick 11, road space 19: moves</title></rect>
+<rect data-space="20" x="935" y="369" width="11" height="12" rx="1" fill="#212d3e"><title>Tick 11, road space 20: empty</title></rect>
+</g>
+<text x="532" y="407" font-size="12">The double gap runs into the small jam, not the big one.</text></g>
+<rect x="52" y="430" width="12" height="12" rx="1" fill="#6ee7d6"/><text x="72" y="440" font-size="13">Moves</text>
+<rect x="162" y="430" width="12" height="12" rx="1" fill="#f7a868"/><text x="182" y="440" font-size="13">Blocked</text>
+<rect x="284" y="430" width="12" height="12" rx="1" fill="#212d3e"/><text x="304" y="440" font-size="13">Empty</text>
+<circle cx="408" cy="436" r="2.4" fill="#9eb6ff"/><text x="422" y="440" font-size="13">Neighboring empties</text>
+<text x="52" y="474" font-size="13" fill="#bbc6d6">Time runs down. The right view shifts its origin left one slot per tick; both views wrap.</text>
+<text x="52" y="495" font-size="13" fill="#bbc6d6">A blocked slot can only shift left or disappear. The stripes cannot grow together.</text>
+</g></svg>

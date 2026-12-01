@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="495" viewBox="0 0 900 495" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: Against the Deadline</title>
+<desc id="desc">Clearing-time distributions for rings of 16, 64, and 256 slots, all half full. Over half of each set takes the full time, and nearly two thirds finish at most one tick early.</desc>
+<rect width="900" height="495" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="42" y="34" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / HALF-FULL RINGS</text>
+<text x="40" y="77" font-size="36" font-weight="bold">AGAINST THE DEADLINE</text>
+<text x="42" y="106" font-size="14" fill="#b9c9dc">Share of starting roads that clear 0, 1, 2, … ticks before their limit.</text>
+<rect x="420" y="130" width="12" height="12" fill="#ffbc73"/>
+<text x="438" y="141" font-size="13">16 SLOTS</text>
+<rect x="564" y="130" width="12" height="12" fill="#6ee7d6"/>
+<text x="582" y="141" font-size="13">64 SLOTS</text>
+<rect x="708" y="130" width="12" height="12" fill="#c2a9fa"/>
+<text x="726" y="141" font-size="13">256 SLOTS</text>
+<path d="M77 381H854" stroke="#35465c"/>
+<text x="67" y="385" text-anchor="end" font-size="12" fill="#b9c9dc">0%</text>
+<path d="M77 309H854" stroke="#35465c"/>
+<text x="67" y="313" text-anchor="end" font-size="12" fill="#b9c9dc">20%</text>
+<path d="M77 237H854" stroke="#35465c"/>
+<text x="67" y="241" text-anchor="end" font-size="12" fill="#b9c9dc">40%</text>
+<path d="M77 165H854" stroke="#35465c"/>
+<text x="67" y="169" text-anchor="end" font-size="12" fill="#b9c9dc">60%</text>
+<text x="122" y="404" text-anchor="middle" font-size="13">0</text>
+<text x="208" y="404" text-anchor="middle" font-size="13">1</text>
+<text x="294" y="404" text-anchor="middle" font-size="13">2</text>
+<text x="380" y="404" text-anchor="middle" font-size="13">3</text>
+<text x="466" y="404" text-anchor="middle" font-size="13">4</text>
+<text x="552" y="404" text-anchor="middle" font-size="13">5</text>
+<text x="638" y="404" text-anchor="middle" font-size="13">6</text>
+<text x="724" y="404" text-anchor="middle" font-size="13">7</text>
+<text x="810" y="404" text-anchor="middle" font-size="13">8+</text>
+<rect class="bar" x="92" y="189.000" width="18" height="192.000" fill="#ffbc73" data-slots="16" data-early="0" data-count="6864"><title>16 slots · 0 ticks early: 6,864 of 12,870 (53.33%)</title></rect>
+<rect class="bar" x="178" y="321.923" width="18" height="59.077" fill="#ffbc73" data-slots="16" data-early="1" data-count="2112"><title>16 slots · 1 ticks early: 2,112 of 12,870 (16.41%)</title></rect>
+<rect class="bar" x="264" y="343.406" width="18" height="37.594" fill="#ffbc73" data-slots="16" data-early="2" data-count="1344"><title>16 slots · 2 ticks early: 1,344 of 12,870 (10.44%)</title></rect>
+<rect class="bar" x="350" y="349.671" width="18" height="31.329" fill="#ffbc73" data-slots="16" data-early="3" data-count="1120"><title>16 slots · 3 ticks early: 1,120 of 12,870 (8.70%)</title></rect>
+<rect class="bar" x="436" y="355.266" width="18" height="25.734" fill="#ffbc73" data-slots="16" data-early="4" data-count="920"><title>16 slots · 4 ticks early: 920 of 12,870 (7.15%)</title></rect>
+<rect class="bar" x="522" y="369.364" width="18" height="11.636" fill="#ffbc73" data-slots="16" data-early="5" data-count="416"><title>16 slots · 5 ticks early: 416 of 12,870 (3.23%)</title></rect>
+<rect class="bar" x="608" y="378.427" width="18" height="2.573" fill="#ffbc73" data-slots="16" data-early="6" data-count="92"><title>16 slots · 6 ticks early: 92 of 12,870 (0.71%)</title></rect>
+<rect class="bar" x="694" y="380.944" width="18" height="0.056" fill="#ffbc73" data-slots="16" data-early="7" data-count="2"><title>16 slots · 7 ticks early: 2 of 12,870 (0.02%)</title></rect>
+<rect class="bar" x="113" y="198.143" width="18" height="182.857" fill="#6ee7d6" data-slots="64" data-early="0" data-count="930856706510522176"><title>64 slots · 0 ticks early: 930,856,706,510,522,176 of 1,832,624,140,942,590,534 (50.79%)</title></rect>
+<rect class="bar" x="199" y="333.037" width="18" height="47.963" fill="#6ee7d6" data-slots="64" data-early="1" data-count="244159136133907456"><title>64 slots · 1 ticks early: 244,159,136,133,907,456 of 1,832,624,140,942,590,534 (13.32%)</title></rect>
+<rect class="bar" x="285" y="355.799" width="18" height="25.201" fill="#6ee7d6" data-slots="64" data-early="2" data-count="128287003731375104"><title>64 slots · 2 ticks early: 128,287,003,731,375,104 of 1,832,624,140,942,590,534 (7.00%)</title></rect>
+<rect class="bar" x="371" y="364.421" width="18" height="16.579" fill="#6ee7d6" data-slots="64" data-early="3" data-count="84399344560115200"><title>64 slots · 3 ticks early: 84,399,344,560,115,200 of 1,832,624,140,942,590,534 (4.61%)</title></rect>
+<rect class="bar" x="457" y="368.761" width="18" height="12.239" fill="#6ee7d6" data-slots="64" data-early="4" data-count="62302061620739584"><title>64 slots · 4 ticks early: 62,302,061,620,739,584 of 1,832,624,140,942,590,534 (3.40%)</title></rect>
+<rect class="bar" x="543" y="371.301" width="18" height="9.699" fill="#6ee7d6" data-slots="64" data-early="5" data-count="49371445057944576"><title>64 slots · 5 ticks early: 49,371,445,057,944,576 of 1,832,624,140,942,590,534 (2.69%)</title></rect>
+<rect class="bar" x="629" y="372.931" width="18" height="8.069" fill="#6ee7d6" data-slots="64" data-early="6" data-count="41073723199466496"><title>64 slots · 6 ticks early: 41,073,723,199,466,496 of 1,832,624,140,942,590,534 (2.24%)</title></rect>
+<rect class="bar" x="715" y="374.043" width="18" height="6.957" fill="#6ee7d6" data-slots="64" data-early="7" data-count="35415608268927744"><title>64 slots · 7 ticks early: 35,415,608,268,927,744 of 1,832,624,140,942,590,534 (1.93%)</title></rect>
+<rect class="bar" x="801" y="330.562" width="18" height="50.438" fill="#6ee7d6" data-slots="64" data-early="8" data-count="256759111859592198"><title>64 slots · 8+ ticks early: 256,759,111,859,592,198 of 1,832,624,140,942,590,534 (14.01%)</title></rect>
+<rect class="bar" x="134" y="200.294" width="18" height="180.706" fill="#c2a9fa" data-slots="256" data-early="0" data-count="2895640507456856514805834469828912633846067050403218588917176002391601569024"><title>256 slots · 0 ticks early: 2,895,640,507,456,856,514,805,834,469,828,912,633,846,067,050,403,218,588,917,176,002,391,601,569,024 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (50.20%)</title></rect>
+<rect class="bar" x="220" y="335.288" width="18" height="45.712" fill="#c2a9fa" data-slots="256" data-early="1" data-count="732494041412011134180132039798618215676475459390537508658890372146492096512"><title>256 slots · 1 ticks early: 732,494,041,412,011,134,180,132,039,798,618,215,676,475,459,390,537,508,658,890,372,146,492,096,512 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (12.70%)</title></rect>
+<rect class="bar" x="306" y="357.871" width="18" height="23.129" fill="#c2a9fa" data-slots="256" data-early="2" data-count="370624475136754637613054856790535909923953718496407424699916642480496001024"><title>256 slots · 2 ticks early: 370,624,475,136,754,637,613,054,856,790,535,909,923,953,718,496,407,424,699,916,642,480,496,001,024 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (6.42%)</title></rect>
+<rect class="bar" x="392" y="366.370" width="18" height="14.630" fill="#c2a9fa" data-slots="256" data-early="3" data-count="234431143911802632225125060018110063506115303868209515623441249761759518720"><title>256 slots · 3 ticks early: 234,431,143,911,802,632,225,125,060,018,110,063,506,115,303,868,209,515,623,441,249,761,759,518,720 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (4.06%)</title></rect>
+<rect class="bar" x="478" y="370.635" width="18" height="10.365" fill="#c2a9fa" data-slots="256" data-early="4" data-count="166094940018483646313347714587729802079231490594885284348591978576145408000"><title>256 slots · 4 ticks early: 166,094,940,018,483,646,313,347,714,587,729,802,079,231,490,594,885,284,348,591,978,576,145,408,000 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (2.88%)</title></rect>
+<rect class="bar" x="564" y="373.131" width="18" height="7.869" fill="#c2a9fa" data-slots="256" data-early="5" data-count="126096566707910033527684387401296910966273703063872093423829012306787942400"><title>256 slots · 5 ticks early: 126,096,566,707,910,033,527,684,387,401,296,910,966,273,703,063,872,093,423,829,012,306,787,942,400 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (2.19%)</title></rect>
+<rect class="bar" x="650" y="374.741" width="18" height="6.259" fill="#c2a9fa" data-slots="256" data-early="6" data-count="100299032778249427021138727897680611720969030126642529337119725838379827200"><title>256 slots · 6 ticks early: 100,299,032,778,249,427,021,138,727,897,680,611,720,969,030,126,642,529,337,119,725,838,379,827,200 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (1.74%)</title></rect>
+<rect class="bar" x="736" y="375.851" width="18" height="5.149" fill="#c2a9fa" data-slots="256" data-early="7" data-count="82507399370489414551621380936577515658431992624924819257609898952111206400"><title>256 slots · 7 ticks early: 82,507,399,370,489,414,551,621,380,936,577,515,658,431,992,624,924,819,257,609,898,952,111,206,400 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (1.43%)</title></rect>
+<rect class="bar" x="822" y="314.820" width="18" height="66.180" fill="#c2a9fa" data-slots="256" data-early="8" data-count="1060470716656648897851809720602825224362693953406464268341861684810745181510"><title>256 slots · 8+ ticks early: 1,060,470,716,656,648,897,851,809,720,602,825,224,362,693,953,406,464,268,341,861,684,810,745,181,510 of 5,768,658,823,449,206,338,089,748,357,862,286,887,740,211,701,975,162,032,608,436,567,264,518,750,790 (18.38%)</title></rect>
+<text x="42" y="446" font-size="15">Within one tick of the limit: 69.7% / 64.1% / 62.9%</text>
+<text x="42" y="473" font-size="13" fill="#b9c9dc">The limit is one fewer tick than there are cars. Rotations count separately.</text>
+</g></svg>

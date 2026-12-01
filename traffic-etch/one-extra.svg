@@ -1,0 +1,1292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="724" viewBox="0 0 776 724" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: One Extra Car</title>
+<desc id="desc">Seventeen cars and 32 spaces. Cars move right or wait; the pair of blocked spaces moves left one space per tick. A white outline follows one car through the jam.</desc>
+<rect width="776" height="724" fill="#101824"/>
+<g fill="#f0f3f9" font-family="monospace">
+<text x="38" y="54" font-size="34" font-weight="bold">ONE EXTRA CAR</text>
+<text x="40" y="83" font-size="14" fill="#bbc6d6">17 cars / 32 spaces / all cars decide at the same time</text>
+<text x="68" y="114" font-size="13" fill="#f7a868">← THE JAM</text>
+<text x="706" y="114" text-anchor="end" font-size="13" fill="#6ee7d6">THE CARS →</text>
+<text x="77" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">00</text>
+<text x="157" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">04</text>
+<text x="237" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">08</text>
+<text x="317" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">12</text>
+<text x="397" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">16</text>
+<text x="477" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">20</text>
+<text x="557" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">24</text>
+<text x="637" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">28</text>
+<text x="697" y="141" text-anchor="middle" font-size="11" fill="#bbc6d6">31</text>
+<g data-tick="0" data-moves="15">
+<text x="58" y="162" text-anchor="end" font-size="11" fill="#bbc6d6">t00</text>
+<rect data-space="0" x="68" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 12: moves (tagged car)</title></rect>
+<rect data-tagged="12" x="309" y="154" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="13" x="328" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="153" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 0, space 14: blocked</title></rect>
+<rect data-space="15" x="368" y="153" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 0, space 15: blocked</title></rect>
+<rect data-space="16" x="388" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="153" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 0, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="153" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 0, space 31: empty</title></rect>
+</g>
+<g data-tick="1" data-moves="15">
+<rect data-space="0" x="68" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="166" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 1, space 13: blocked (tagged car)</title></rect>
+<rect data-tagged="13" x="329" y="167" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="14" x="348" y="166" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 1, space 14: blocked</title></rect>
+<rect data-space="15" x="368" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="166" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 1, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="166" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 1, space 31: moves</title></rect>
+</g>
+<g data-tick="2" data-moves="15">
+<rect data-space="0" x="68" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="179" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 2, space 12: blocked</title></rect>
+<rect data-space="13" x="328" y="179" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 2, space 13: blocked (tagged car)</title></rect>
+<rect data-tagged="13" x="329" y="180" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="14" x="348" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="179" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 2, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="179" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 2, space 31: empty</title></rect>
+</g>
+<g data-tick="3" data-moves="15">
+<rect data-space="0" x="68" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="192" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 3, space 11: blocked</title></rect>
+<rect data-space="12" x="308" y="192" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 3, space 12: blocked</title></rect>
+<rect data-space="13" x="328" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 13: moves (tagged car)</title></rect>
+<rect data-tagged="13" x="329" y="193" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="14" x="348" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="192" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 3, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="192" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 3, space 31: moves</title></rect>
+</g>
+<g data-tick="4" data-moves="15">
+<rect data-space="0" x="68" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="205" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 4, space 10: blocked</title></rect>
+<rect data-space="11" x="288" y="205" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 4, space 11: blocked</title></rect>
+<rect data-space="12" x="308" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 14: moves (tagged car)</title></rect>
+<rect data-tagged="14" x="349" y="206" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="15" x="368" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="205" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 4, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="205" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 4, space 31: empty</title></rect>
+</g>
+<g data-tick="5" data-moves="15">
+<text x="58" y="227" text-anchor="end" font-size="11" fill="#bbc6d6">t05</text>
+<rect data-space="0" x="68" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="218" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 5, space 9: blocked</title></rect>
+<rect data-space="10" x="268" y="218" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 5, space 10: blocked</title></rect>
+<rect data-space="11" x="288" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 15: moves (tagged car)</title></rect>
+<rect data-tagged="15" x="369" y="219" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="16" x="388" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="218" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 5, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="218" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 5, space 31: moves</title></rect>
+</g>
+<g data-tick="6" data-moves="15">
+<rect data-space="0" x="68" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="231" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 6, space 8: blocked</title></rect>
+<rect data-space="9" x="248" y="231" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 6, space 9: blocked</title></rect>
+<rect data-space="10" x="268" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 16: moves (tagged car)</title></rect>
+<rect data-tagged="16" x="389" y="232" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="17" x="408" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="231" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 6, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="231" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 6, space 31: empty</title></rect>
+</g>
+<g data-tick="7" data-moves="15">
+<rect data-space="0" x="68" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="244" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 7, space 7: blocked</title></rect>
+<rect data-space="8" x="228" y="244" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 7, space 8: blocked</title></rect>
+<rect data-space="9" x="248" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 17: moves (tagged car)</title></rect>
+<rect data-tagged="17" x="409" y="245" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="18" x="428" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="244" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 7, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="244" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 7, space 31: moves</title></rect>
+</g>
+<g data-tick="8" data-moves="15">
+<rect data-space="0" x="68" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="257" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 8, space 6: blocked</title></rect>
+<rect data-space="7" x="208" y="257" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 8, space 7: blocked</title></rect>
+<rect data-space="8" x="228" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 18: moves (tagged car)</title></rect>
+<rect data-tagged="18" x="429" y="258" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="19" x="448" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="257" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 8, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="257" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 8, space 31: empty</title></rect>
+</g>
+<g data-tick="9" data-moves="15">
+<rect data-space="0" x="68" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="270" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 9, space 5: blocked</title></rect>
+<rect data-space="6" x="188" y="270" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 9, space 6: blocked</title></rect>
+<rect data-space="7" x="208" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 19: moves (tagged car)</title></rect>
+<rect data-tagged="19" x="449" y="271" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="20" x="468" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="270" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 9, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="270" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 9, space 31: moves</title></rect>
+</g>
+<g data-tick="10" data-moves="15">
+<text x="58" y="292" text-anchor="end" font-size="11" fill="#bbc6d6">t10</text>
+<rect data-space="0" x="68" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="283" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 10, space 4: blocked</title></rect>
+<rect data-space="5" x="168" y="283" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 10, space 5: blocked</title></rect>
+<rect data-space="6" x="188" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 20: moves (tagged car)</title></rect>
+<rect data-tagged="20" x="469" y="284" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="21" x="488" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="283" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 10, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="283" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 10, space 31: empty</title></rect>
+</g>
+<g data-tick="11" data-moves="15">
+<rect data-space="0" x="68" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="296" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 11, space 3: blocked</title></rect>
+<rect data-space="4" x="148" y="296" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 11, space 4: blocked</title></rect>
+<rect data-space="5" x="168" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 21: moves (tagged car)</title></rect>
+<rect data-tagged="21" x="489" y="297" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="22" x="508" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="296" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 11, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="296" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 11, space 31: moves</title></rect>
+</g>
+<g data-tick="12" data-moves="15">
+<rect data-space="0" x="68" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="309" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 12, space 2: blocked</title></rect>
+<rect data-space="3" x="128" y="309" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 12, space 3: blocked</title></rect>
+<rect data-space="4" x="148" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 22: moves (tagged car)</title></rect>
+<rect data-tagged="22" x="509" y="310" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="23" x="528" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="309" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 12, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="309" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 12, space 31: empty</title></rect>
+</g>
+<g data-tick="13" data-moves="15">
+<rect data-space="0" x="68" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="322" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 13, space 1: blocked</title></rect>
+<rect data-space="2" x="108" y="322" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 13, space 2: blocked</title></rect>
+<rect data-space="3" x="128" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 23: moves (tagged car)</title></rect>
+<rect data-tagged="23" x="529" y="323" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="24" x="548" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="322" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 13, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="322" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 13, space 31: moves</title></rect>
+</g>
+<g data-tick="14" data-moves="15">
+<rect data-space="0" x="68" y="335" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 14, space 0: blocked</title></rect>
+<rect data-space="1" x="88" y="335" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 14, space 1: blocked</title></rect>
+<rect data-space="2" x="108" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 24: moves (tagged car)</title></rect>
+<rect data-tagged="24" x="549" y="336" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="25" x="568" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="335" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 14, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="335" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 14, space 31: empty</title></rect>
+</g>
+<g data-tick="15" data-moves="15">
+<text x="58" y="357" text-anchor="end" font-size="11" fill="#bbc6d6">t15</text>
+<rect data-space="0" x="68" y="348" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 15, space 0: blocked</title></rect>
+<rect data-space="1" x="88" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 25: moves (tagged car)</title></rect>
+<rect data-tagged="25" x="569" y="349" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="26" x="588" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="348" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 15, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="348" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 15, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="348" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 15, space 31: blocked</title></rect>
+</g>
+<g data-tick="16" data-moves="15">
+<rect data-space="0" x="68" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 26: moves (tagged car)</title></rect>
+<rect data-tagged="26" x="589" y="362" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="27" x="608" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="361" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 16, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="361" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 16, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="361" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 16, space 30: blocked</title></rect>
+<rect data-space="31" x="688" y="361" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 16, space 31: blocked</title></rect>
+</g>
+<g data-tick="17" data-moves="15">
+<rect data-space="0" x="68" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 27: moves (tagged car)</title></rect>
+<rect data-tagged="27" x="609" y="375" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="28" x="628" y="374" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 17, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="374" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 17, space 29: blocked</title></rect>
+<rect data-space="30" x="668" y="374" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 17, space 30: blocked</title></rect>
+<rect data-space="31" x="688" y="374" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 17, space 31: moves</title></rect>
+</g>
+<g data-tick="18" data-moves="15">
+<rect data-space="0" x="68" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="387" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 18, space 28: blocked (tagged car)</title></rect>
+<rect data-tagged="28" x="629" y="388" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="29" x="648" y="387" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 18, space 29: blocked</title></rect>
+<rect data-space="30" x="668" y="387" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 18, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="387" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 18, space 31: empty</title></rect>
+</g>
+<g data-tick="19" data-moves="15">
+<rect data-space="0" x="68" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="400" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 19, space 27: blocked</title></rect>
+<rect data-space="28" x="628" y="400" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 19, space 28: blocked (tagged car)</title></rect>
+<rect data-tagged="28" x="629" y="401" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="29" x="648" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="400" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 19, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="400" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 19, space 31: moves</title></rect>
+</g>
+<g data-tick="20" data-moves="15">
+<text x="58" y="422" text-anchor="end" font-size="11" fill="#bbc6d6">t20</text>
+<rect data-space="0" x="68" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="413" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 20, space 26: blocked</title></rect>
+<rect data-space="27" x="608" y="413" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 20, space 27: blocked</title></rect>
+<rect data-space="28" x="628" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 28: moves (tagged car)</title></rect>
+<rect data-tagged="28" x="629" y="414" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="29" x="648" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="413" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 20, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="413" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 20, space 31: empty</title></rect>
+</g>
+<g data-tick="21" data-moves="15">
+<rect data-space="0" x="68" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="426" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 21, space 25: blocked</title></rect>
+<rect data-space="26" x="588" y="426" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 21, space 26: blocked</title></rect>
+<rect data-space="27" x="608" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 29: moves (tagged car)</title></rect>
+<rect data-tagged="29" x="649" y="427" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="30" x="668" y="426" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 21, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="426" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 21, space 31: moves</title></rect>
+</g>
+<g data-tick="22" data-moves="15">
+<rect data-space="0" x="68" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="439" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 22, space 24: blocked</title></rect>
+<rect data-space="25" x="568" y="439" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 22, space 25: blocked</title></rect>
+<rect data-space="26" x="588" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="439" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 22, space 30: moves (tagged car)</title></rect>
+<rect data-tagged="30" x="669" y="440" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="31" x="688" y="439" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 22, space 31: empty</title></rect>
+</g>
+<g data-tick="23" data-moves="15">
+<rect data-space="0" x="68" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="452" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 23, space 23: blocked</title></rect>
+<rect data-space="24" x="548" y="452" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 23, space 24: blocked</title></rect>
+<rect data-space="25" x="568" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="452" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 23, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="452" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 23, space 31: moves (tagged car)</title></rect>
+<rect data-tagged="31" x="689" y="453" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+</g>
+<g data-tick="24" data-moves="15">
+<rect data-space="0" x="68" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 0: moves (tagged car)</title></rect>
+<rect data-tagged="0" x="69" y="466" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="1" x="88" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="465" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 24, space 22: blocked</title></rect>
+<rect data-space="23" x="528" y="465" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 24, space 23: blocked</title></rect>
+<rect data-space="24" x="548" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="465" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 24, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="465" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 24, space 31: empty</title></rect>
+</g>
+<g data-tick="25" data-moves="15">
+<text x="58" y="487" text-anchor="end" font-size="11" fill="#bbc6d6">t25</text>
+<rect data-space="0" x="68" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 1: moves (tagged car)</title></rect>
+<rect data-tagged="1" x="89" y="479" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="2" x="108" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="478" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 25, space 21: blocked</title></rect>
+<rect data-space="22" x="508" y="478" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 25, space 22: blocked</title></rect>
+<rect data-space="23" x="528" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="478" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 25, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="478" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 25, space 31: moves</title></rect>
+</g>
+<g data-tick="26" data-moves="15">
+<rect data-space="0" x="68" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 2: moves (tagged car)</title></rect>
+<rect data-tagged="2" x="109" y="492" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="3" x="128" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="491" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 26, space 20: blocked</title></rect>
+<rect data-space="21" x="488" y="491" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 26, space 21: blocked</title></rect>
+<rect data-space="22" x="508" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="491" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 26, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="491" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 26, space 31: empty</title></rect>
+</g>
+<g data-tick="27" data-moves="15">
+<rect data-space="0" x="68" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 3: moves (tagged car)</title></rect>
+<rect data-tagged="3" x="129" y="505" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="4" x="148" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="504" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 27, space 19: blocked</title></rect>
+<rect data-space="20" x="468" y="504" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 27, space 20: blocked</title></rect>
+<rect data-space="21" x="488" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="504" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 27, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="504" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 27, space 31: moves</title></rect>
+</g>
+<g data-tick="28" data-moves="15">
+<rect data-space="0" x="68" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 4: moves (tagged car)</title></rect>
+<rect data-tagged="4" x="149" y="518" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="5" x="168" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="517" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 28, space 18: blocked</title></rect>
+<rect data-space="19" x="448" y="517" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 28, space 19: blocked</title></rect>
+<rect data-space="20" x="468" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="517" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 28, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="517" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 28, space 31: empty</title></rect>
+</g>
+<g data-tick="29" data-moves="15">
+<rect data-space="0" x="68" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 5: moves (tagged car)</title></rect>
+<rect data-tagged="5" x="169" y="531" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="6" x="188" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="530" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 29, space 17: blocked</title></rect>
+<rect data-space="18" x="428" y="530" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 29, space 18: blocked</title></rect>
+<rect data-space="19" x="448" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="530" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 29, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="530" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 29, space 31: moves</title></rect>
+</g>
+<g data-tick="30" data-moves="15">
+<text x="58" y="552" text-anchor="end" font-size="11" fill="#bbc6d6">t30</text>
+<rect data-space="0" x="68" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 6: moves (tagged car)</title></rect>
+<rect data-tagged="6" x="189" y="544" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="7" x="208" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="543" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 30, space 16: blocked</title></rect>
+<rect data-space="17" x="408" y="543" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 30, space 17: blocked</title></rect>
+<rect data-space="18" x="428" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="543" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 30, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="543" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 30, space 31: empty</title></rect>
+</g>
+<g data-tick="31" data-moves="15">
+<rect data-space="0" x="68" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 7: moves (tagged car)</title></rect>
+<rect data-tagged="7" x="209" y="557" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="8" x="228" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="556" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 31, space 15: blocked</title></rect>
+<rect data-space="16" x="388" y="556" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 31, space 16: blocked</title></rect>
+<rect data-space="17" x="408" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="556" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 31, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="556" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 31, space 31: moves</title></rect>
+</g>
+<g data-tick="32" data-moves="15">
+<rect data-space="0" x="68" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 8: moves (tagged car)</title></rect>
+<rect data-tagged="8" x="229" y="570" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="9" x="248" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 10: moves</title></rect>
+<rect data-space="11" x="288" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 12: moves</title></rect>
+<rect data-space="13" x="328" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 13: empty</title></rect>
+<rect data-space="14" x="348" y="569" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 32, space 14: blocked</title></rect>
+<rect data-space="15" x="368" y="569" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 32, space 15: blocked</title></rect>
+<rect data-space="16" x="388" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="569" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 32, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="569" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 32, space 31: empty</title></rect>
+</g>
+<g data-tick="33" data-moves="15">
+<rect data-space="0" x="68" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 9: moves (tagged car)</title></rect>
+<rect data-tagged="9" x="249" y="583" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="10" x="268" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 11: moves</title></rect>
+<rect data-space="12" x="308" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 12: empty</title></rect>
+<rect data-space="13" x="328" y="582" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 33, space 13: blocked</title></rect>
+<rect data-space="14" x="348" y="582" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 33, space 14: blocked</title></rect>
+<rect data-space="15" x="368" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="582" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 33, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="582" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 33, space 31: moves</title></rect>
+</g>
+<g data-tick="34" data-moves="15">
+<rect data-space="0" x="68" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 0: moves</title></rect>
+<rect data-space="1" x="88" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 1: empty</title></rect>
+<rect data-space="2" x="108" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 2: moves</title></rect>
+<rect data-space="3" x="128" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 3: empty</title></rect>
+<rect data-space="4" x="148" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 4: moves</title></rect>
+<rect data-space="5" x="168" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 5: empty</title></rect>
+<rect data-space="6" x="188" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 6: moves</title></rect>
+<rect data-space="7" x="208" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 7: empty</title></rect>
+<rect data-space="8" x="228" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 8: moves</title></rect>
+<rect data-space="9" x="248" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 9: empty</title></rect>
+<rect data-space="10" x="268" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 10: moves (tagged car)</title></rect>
+<rect data-tagged="10" x="269" y="596" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="11" x="288" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 11: empty</title></rect>
+<rect data-space="12" x="308" y="595" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 34, space 12: blocked</title></rect>
+<rect data-space="13" x="328" y="595" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 34, space 13: blocked</title></rect>
+<rect data-space="14" x="348" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 14: moves</title></rect>
+<rect data-space="15" x="368" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 15: empty</title></rect>
+<rect data-space="16" x="388" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 16: moves</title></rect>
+<rect data-space="17" x="408" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 17: empty</title></rect>
+<rect data-space="18" x="428" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 18: moves</title></rect>
+<rect data-space="19" x="448" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 19: empty</title></rect>
+<rect data-space="20" x="468" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 20: moves</title></rect>
+<rect data-space="21" x="488" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 21: empty</title></rect>
+<rect data-space="22" x="508" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 22: moves</title></rect>
+<rect data-space="23" x="528" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 23: empty</title></rect>
+<rect data-space="24" x="548" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 24: moves</title></rect>
+<rect data-space="25" x="568" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 25: empty</title></rect>
+<rect data-space="26" x="588" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 26: moves</title></rect>
+<rect data-space="27" x="608" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 27: empty</title></rect>
+<rect data-space="28" x="628" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 28: moves</title></rect>
+<rect data-space="29" x="648" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 29: empty</title></rect>
+<rect data-space="30" x="668" y="595" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 34, space 30: moves</title></rect>
+<rect data-space="31" x="688" y="595" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 34, space 31: empty</title></rect>
+</g>
+<g data-tick="35" data-moves="15">
+<text x="58" y="617" text-anchor="end" font-size="11" fill="#bbc6d6">t35</text>
+<rect data-space="0" x="68" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 0: empty</title></rect>
+<rect data-space="1" x="88" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 1: moves</title></rect>
+<rect data-space="2" x="108" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 2: empty</title></rect>
+<rect data-space="3" x="128" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 3: moves</title></rect>
+<rect data-space="4" x="148" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 4: empty</title></rect>
+<rect data-space="5" x="168" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 5: moves</title></rect>
+<rect data-space="6" x="188" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 6: empty</title></rect>
+<rect data-space="7" x="208" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 7: moves</title></rect>
+<rect data-space="8" x="228" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 8: empty</title></rect>
+<rect data-space="9" x="248" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 9: moves</title></rect>
+<rect data-space="10" x="268" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 10: empty</title></rect>
+<rect data-space="11" x="288" y="608" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 35, space 11: blocked (tagged car)</title></rect>
+<rect data-tagged="11" x="289" y="609" width="16" height="9" rx="1" fill="none" stroke="#f0f3f9" stroke-width="2" pointer-events="none"/>
+<rect data-space="12" x="308" y="608" width="18" height="11" rx="2" fill="#f7a868"><title>Tick 35, space 12: blocked</title></rect>
+<rect data-space="13" x="328" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 13: moves</title></rect>
+<rect data-space="14" x="348" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 14: empty</title></rect>
+<rect data-space="15" x="368" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 15: moves</title></rect>
+<rect data-space="16" x="388" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 16: empty</title></rect>
+<rect data-space="17" x="408" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 17: moves</title></rect>
+<rect data-space="18" x="428" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 18: empty</title></rect>
+<rect data-space="19" x="448" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 19: moves</title></rect>
+<rect data-space="20" x="468" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 20: empty</title></rect>
+<rect data-space="21" x="488" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 21: moves</title></rect>
+<rect data-space="22" x="508" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 22: empty</title></rect>
+<rect data-space="23" x="528" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 23: moves</title></rect>
+<rect data-space="24" x="548" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 24: empty</title></rect>
+<rect data-space="25" x="568" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 25: moves</title></rect>
+<rect data-space="26" x="588" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 26: empty</title></rect>
+<rect data-space="27" x="608" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 27: moves</title></rect>
+<rect data-space="28" x="628" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 28: empty</title></rect>
+<rect data-space="29" x="648" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 29: moves</title></rect>
+<rect data-space="30" x="668" y="608" width="18" height="11" rx="2" fill="#212d3e"><title>Tick 35, space 30: empty</title></rect>
+<rect data-space="31" x="688" y="608" width="18" height="11" rx="2" fill="#6ee7d6"><title>Tick 35, space 31: moves</title></rect>
+</g>
+<rect x="68" y="642" width="16" height="11" rx="2" fill="#6ee7d6"/><text x="93" y="652" font-size="13">Moves</text>
+<rect x="184" y="642" width="16" height="11" rx="2" fill="#f7a868"/><text x="209" y="652" font-size="13">Blocked</text>
+<rect x="318" y="642" width="16" height="11" rx="2" fill="#212d3e"/><text x="343" y="652" font-size="13">Empty</text>
+<rect x="434" y="642" width="16" height="11" rx="2" fill="none" stroke="#f0f3f9" stroke-width="2"/><text x="459" y="652" font-size="13">Follow this car</text>
+<text x="68" y="684" fill="#bbc6d6" font-size="13">Time runs down. Space 31 touches space 00 on the ring.</text>
+</g></svg>

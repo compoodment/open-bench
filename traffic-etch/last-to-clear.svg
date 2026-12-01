@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="650" viewBox="0 0 880 650" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: Last to Clear</title>
+<desc id="desc">The number of starting roads by car count and clearing tick on a 16-space ring. The last occupied column in each row is outlined, and a packed start attains it.</desc>
+<rect width="880" height="650" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="45" y="39" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / ALL STARTING ROADS</text>
+<text x="43" y="82" font-size="36" font-weight="bold">LAST TO CLEAR</text>
+<text x="45" y="113" font-size="14" fill="#b9c9dc">16 spaces. Each cell counts starts; rotations count separately.</text>
+<text x="183" y="151" font-size="13" fill="#b9c9dc">FIRST TICK WITH NO BLOCKED CARS</text>
+<text x="45" y="179" font-size="13" fill="#b9c9dc">CARS</text>
+<text x="817" y="179" text-anchor="end" font-size="13" fill="#b9c9dc">TOTAL</text>
+<text x="218" y="179" text-anchor="middle" font-size="14">0</text>
+<text x="291" y="179" text-anchor="middle" font-size="14">1</text>
+<text x="364" y="179" text-anchor="middle" font-size="14">2</text>
+<text x="437" y="179" text-anchor="middle" font-size="14">3</text>
+<text x="510" y="179" text-anchor="middle" font-size="14">4</text>
+<text x="583" y="179" text-anchor="middle" font-size="14">5</text>
+<text x="656" y="179" text-anchor="middle" font-size="14">6</text>
+<text x="729" y="179" text-anchor="middle" font-size="14">7</text>
+<text x="45" y="215" font-size="14">00</text>
+<text x="817" y="215" text-anchor="end" font-size="14">1</text>
+<g data-cars="0" data-tick="0" data-count="1"><title>1 of 1 starts with 0 cars clear at tick 0</title>
+<rect x="183" y="193" width="69" height="34" rx="4" fill="#6ee7d6" stroke="#ffbc73" stroke-width="2"/>
+<text x="217" y="215" text-anchor="middle" fill="#101824" font-size="14">1</text>
+</g>
+<g data-cars="0" data-tick="1" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 1</title>
+<rect x="256" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="2" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 2</title>
+<rect x="329" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="3" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 3</title>
+<rect x="402" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="4" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 4</title>
+<rect x="475" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="5" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 5</title>
+<rect x="548" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="6" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 6</title>
+<rect x="621" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="0" data-tick="7" data-count="0"><title>0 of 1 starts with 0 cars clear at tick 7</title>
+<rect x="694" y="193" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="255" font-size="14">01</text>
+<text x="817" y="255" text-anchor="end" font-size="14">16</text>
+<g data-cars="1" data-tick="0" data-count="16"><title>16 of 16 starts with 1 cars clear at tick 0</title>
+<rect x="183" y="233" width="69" height="34" rx="4" fill="#6ee7d6" stroke="#ffbc73" stroke-width="2"/>
+<text x="217" y="255" text-anchor="middle" fill="#101824" font-size="14">16</text>
+</g>
+<g data-cars="1" data-tick="1" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 1</title>
+<rect x="256" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="2" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 2</title>
+<rect x="329" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="3" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 3</title>
+<rect x="402" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="4" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 4</title>
+<rect x="475" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="5" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 5</title>
+<rect x="548" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="6" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 6</title>
+<rect x="621" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="1" data-tick="7" data-count="0"><title>0 of 16 starts with 1 cars clear at tick 7</title>
+<rect x="694" y="233" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="295" font-size="14">02</text>
+<text x="817" y="295" text-anchor="end" font-size="14">120</text>
+<g data-cars="2" data-tick="0" data-count="104"><title>104 of 120 starts with 2 cars clear at tick 0</title>
+<rect x="183" y="273" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="217" y="295" text-anchor="middle" fill="#101824" font-size="14">104</text>
+</g>
+<g data-cars="2" data-tick="1" data-count="16"><title>16 of 120 starts with 2 cars clear at tick 1</title>
+<rect x="256" y="273" width="69" height="34" rx="4" fill="#24354a" stroke="#ffbc73" stroke-width="2"/>
+<text x="290" y="295" text-anchor="middle" fill="#edf2f7" font-size="14">16</text>
+</g>
+<g data-cars="2" data-tick="2" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 2</title>
+<rect x="329" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="2" data-tick="3" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 3</title>
+<rect x="402" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="2" data-tick="4" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 4</title>
+<rect x="475" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="2" data-tick="5" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 5</title>
+<rect x="548" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="2" data-tick="6" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 6</title>
+<rect x="621" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="2" data-tick="7" data-count="0"><title>0 of 120 starts with 2 cars clear at tick 7</title>
+<rect x="694" y="273" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="335" font-size="14">03</text>
+<text x="817" y="335" text-anchor="end" font-size="14">560</text>
+<g data-cars="3" data-tick="0" data-count="352"><title>352 of 560 starts with 3 cars clear at tick 0</title>
+<rect x="183" y="313" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="217" y="335" text-anchor="middle" fill="#101824" font-size="14">352</text>
+</g>
+<g data-cars="3" data-tick="1" data-count="176"><title>176 of 560 starts with 3 cars clear at tick 1</title>
+<rect x="256" y="313" width="69" height="34" rx="4" fill="#326f75" stroke="none" stroke-width="2"/>
+<text x="290" y="335" text-anchor="middle" fill="#edf2f7" font-size="14">176</text>
+</g>
+<g data-cars="3" data-tick="2" data-count="32"><title>32 of 560 starts with 3 cars clear at tick 2</title>
+<rect x="329" y="313" width="69" height="34" rx="4" fill="#24354a" stroke="#ffbc73" stroke-width="2"/>
+<text x="363" y="335" text-anchor="middle" fill="#edf2f7" font-size="14">32</text>
+</g>
+<g data-cars="3" data-tick="3" data-count="0"><title>0 of 560 starts with 3 cars clear at tick 3</title>
+<rect x="402" y="313" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="3" data-tick="4" data-count="0"><title>0 of 560 starts with 3 cars clear at tick 4</title>
+<rect x="475" y="313" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="3" data-tick="5" data-count="0"><title>0 of 560 starts with 3 cars clear at tick 5</title>
+<rect x="548" y="313" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="3" data-tick="6" data-count="0"><title>0 of 560 starts with 3 cars clear at tick 6</title>
+<rect x="621" y="313" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="3" data-tick="7" data-count="0"><title>0 of 560 starts with 3 cars clear at tick 7</title>
+<rect x="694" y="313" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="375" font-size="14">04</text>
+<text x="817" y="375" text-anchor="end" font-size="14">1,820</text>
+<g data-cars="4" data-tick="0" data-count="660"><title>660 of 1,820 starts with 4 cars clear at tick 0</title>
+<rect x="183" y="353" width="69" height="34" rx="4" fill="#51ae9e" stroke="none" stroke-width="2"/>
+<text x="217" y="375" text-anchor="middle" fill="#101824" font-size="14">660</text>
+</g>
+<g data-cars="4" data-tick="1" data-count="792"><title>792 of 1,820 starts with 4 cars clear at tick 1</title>
+<rect x="256" y="353" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="290" y="375" text-anchor="middle" fill="#101824" font-size="14">792</text>
+</g>
+<g data-cars="4" data-tick="2" data-count="288"><title>288 of 1,820 starts with 4 cars clear at tick 2</title>
+<rect x="329" y="353" width="69" height="34" rx="4" fill="#326f75" stroke="none" stroke-width="2"/>
+<text x="363" y="375" text-anchor="middle" fill="#edf2f7" font-size="14">288</text>
+</g>
+<g data-cars="4" data-tick="3" data-count="80"><title>80 of 1,820 starts with 4 cars clear at tick 3</title>
+<rect x="402" y="353" width="69" height="34" rx="4" fill="#24354a" stroke="#ffbc73" stroke-width="2"/>
+<text x="436" y="375" text-anchor="middle" fill="#edf2f7" font-size="14">80</text>
+</g>
+<g data-cars="4" data-tick="4" data-count="0"><title>0 of 1,820 starts with 4 cars clear at tick 4</title>
+<rect x="475" y="353" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="4" data-tick="5" data-count="0"><title>0 of 1,820 starts with 4 cars clear at tick 5</title>
+<rect x="548" y="353" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="4" data-tick="6" data-count="0"><title>0 of 1,820 starts with 4 cars clear at tick 6</title>
+<rect x="621" y="353" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="4" data-tick="7" data-count="0"><title>0 of 1,820 starts with 4 cars clear at tick 7</title>
+<rect x="694" y="353" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="415" font-size="14">05</text>
+<text x="817" y="415" text-anchor="end" font-size="14">4,368</text>
+<g data-cars="5" data-tick="0" data-count="672"><title>672 of 4,368 starts with 5 cars clear at tick 0</title>
+<rect x="183" y="393" width="69" height="34" rx="4" fill="#326f75" stroke="none" stroke-width="2"/>
+<text x="217" y="415" text-anchor="middle" fill="#edf2f7" font-size="14">672</text>
+</g>
+<g data-cars="5" data-tick="1" data-count="1792"><title>1,792 of 4,368 starts with 5 cars clear at tick 1</title>
+<rect x="256" y="393" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="290" y="415" text-anchor="middle" fill="#101824" font-size="14">1,792</text>
+</g>
+<g data-cars="5" data-tick="2" data-count="1120"><title>1,120 of 4,368 starts with 5 cars clear at tick 2</title>
+<rect x="329" y="393" width="69" height="34" rx="4" fill="#42888a" stroke="none" stroke-width="2"/>
+<text x="363" y="415" text-anchor="middle" fill="#edf2f7" font-size="14">1,120</text>
+</g>
+<g data-cars="5" data-tick="3" data-count="560"><title>560 of 4,368 starts with 5 cars clear at tick 3</title>
+<rect x="402" y="393" width="69" height="34" rx="4" fill="#2c5361" stroke="none" stroke-width="2"/>
+<text x="436" y="415" text-anchor="middle" fill="#edf2f7" font-size="14">560</text>
+</g>
+<g data-cars="5" data-tick="4" data-count="224"><title>224 of 4,368 starts with 5 cars clear at tick 4</title>
+<rect x="475" y="393" width="69" height="34" rx="4" fill="#24354a" stroke="#ffbc73" stroke-width="2"/>
+<text x="509" y="415" text-anchor="middle" fill="#edf2f7" font-size="14">224</text>
+</g>
+<g data-cars="5" data-tick="5" data-count="0"><title>0 of 4,368 starts with 5 cars clear at tick 5</title>
+<rect x="548" y="393" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="5" data-tick="6" data-count="0"><title>0 of 4,368 starts with 5 cars clear at tick 6</title>
+<rect x="621" y="393" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="5" data-tick="7" data-count="0"><title>0 of 4,368 starts with 5 cars clear at tick 7</title>
+<rect x="694" y="393" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="455" font-size="14">06</text>
+<text x="817" y="455" text-anchor="end" font-size="14">8,008</text>
+<g data-cars="6" data-tick="0" data-count="336"><title>336 of 8,008 starts with 6 cars clear at tick 0</title>
+<rect x="183" y="433" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="217" y="455" text-anchor="middle" fill="#edf2f7" font-size="14">336</text>
+</g>
+<g data-cars="6" data-tick="1" data-count="2040"><title>2,040 of 8,008 starts with 6 cars clear at tick 1</title>
+<rect x="256" y="433" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="290" y="455" text-anchor="middle" fill="#101824" font-size="14">2,040</text>
+</g>
+<g data-cars="6" data-tick="2" data-count="2240"><title>2,240 of 8,008 starts with 6 cars clear at tick 2</title>
+<rect x="329" y="433" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="363" y="455" text-anchor="middle" fill="#101824" font-size="14">2,240</text>
+</g>
+<g data-cars="6" data-tick="3" data-count="1600"><title>1,600 of 8,008 starts with 6 cars clear at tick 3</title>
+<rect x="402" y="433" width="69" height="34" rx="4" fill="#51ae9e" stroke="none" stroke-width="2"/>
+<text x="436" y="455" text-anchor="middle" fill="#101824" font-size="14">1,600</text>
+</g>
+<g data-cars="6" data-tick="4" data-count="1120"><title>1,120 of 8,008 starts with 6 cars clear at tick 4</title>
+<rect x="475" y="433" width="69" height="34" rx="4" fill="#326f75" stroke="none" stroke-width="2"/>
+<text x="509" y="455" text-anchor="middle" fill="#edf2f7" font-size="14">1,120</text>
+</g>
+<g data-cars="6" data-tick="5" data-count="672"><title>672 of 8,008 starts with 6 cars clear at tick 5</title>
+<rect x="548" y="433" width="69" height="34" rx="4" fill="#2c5361" stroke="#ffbc73" stroke-width="2"/>
+<text x="582" y="455" text-anchor="middle" fill="#edf2f7" font-size="14">672</text>
+</g>
+<g data-cars="6" data-tick="6" data-count="0"><title>0 of 8,008 starts with 6 cars clear at tick 6</title>
+<rect x="621" y="433" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<g data-cars="6" data-tick="7" data-count="0"><title>0 of 8,008 starts with 6 cars clear at tick 7</title>
+<rect x="694" y="433" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="495" font-size="14">07</text>
+<text x="817" y="495" text-anchor="end" font-size="14">11,440</text>
+<g data-cars="7" data-tick="0" data-count="64"><title>64 of 11,440 starts with 7 cars clear at tick 0</title>
+<rect x="183" y="473" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="217" y="495" text-anchor="middle" fill="#edf2f7" font-size="14">64</text>
+</g>
+<g data-cars="7" data-tick="1" data-count="976"><title>976 of 11,440 starts with 7 cars clear at tick 1</title>
+<rect x="256" y="473" width="69" height="34" rx="4" fill="#326f75" stroke="none" stroke-width="2"/>
+<text x="290" y="495" text-anchor="middle" fill="#edf2f7" font-size="14">976</text>
+</g>
+<g data-cars="7" data-tick="2" data-count="2016"><title>2,016 of 11,440 starts with 7 cars clear at tick 2</title>
+<rect x="329" y="473" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="363" y="495" text-anchor="middle" fill="#101824" font-size="14">2,016</text>
+</g>
+<g data-cars="7" data-tick="3" data-count="2240"><title>2,240 of 11,440 starts with 7 cars clear at tick 3</title>
+<rect x="402" y="473" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="436" y="495" text-anchor="middle" fill="#101824" font-size="14">2,240</text>
+</g>
+<g data-cars="7" data-tick="4" data-count="2016"><title>2,016 of 11,440 starts with 7 cars clear at tick 4</title>
+<rect x="475" y="473" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="509" y="495" text-anchor="middle" fill="#101824" font-size="14">2,016</text>
+</g>
+<g data-cars="7" data-tick="5" data-count="2016"><title>2,016 of 11,440 starts with 7 cars clear at tick 5</title>
+<rect x="548" y="473" width="69" height="34" rx="4" fill="#6ee7d6" stroke="none" stroke-width="2"/>
+<text x="582" y="495" text-anchor="middle" fill="#101824" font-size="14">2,016</text>
+</g>
+<g data-cars="7" data-tick="6" data-count="2112"><title>2,112 of 11,440 starts with 7 cars clear at tick 6</title>
+<rect x="621" y="473" width="69" height="34" rx="4" fill="#6ee7d6" stroke="#ffbc73" stroke-width="2"/>
+<text x="655" y="495" text-anchor="middle" fill="#101824" font-size="14">2,112</text>
+</g>
+<g data-cars="7" data-tick="7" data-count="0"><title>0 of 11,440 starts with 7 cars clear at tick 7</title>
+<rect x="694" y="473" width="69" height="34" rx="4" fill="#172436" stroke="none" stroke-width="2"/>
+</g>
+<text x="45" y="535" font-size="14">08</text>
+<text x="817" y="535" text-anchor="end" font-size="14">12,870</text>
+<g data-cars="8" data-tick="0" data-count="2"><title>2 of 12,870 starts with 8 cars clear at tick 0</title>
+<rect x="183" y="513" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="217" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">2</text>
+</g>
+<g data-cars="8" data-tick="1" data-count="92"><title>92 of 12,870 starts with 8 cars clear at tick 1</title>
+<rect x="256" y="513" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="290" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">92</text>
+</g>
+<g data-cars="8" data-tick="2" data-count="416"><title>416 of 12,870 starts with 8 cars clear at tick 2</title>
+<rect x="329" y="513" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="363" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">416</text>
+</g>
+<g data-cars="8" data-tick="3" data-count="920"><title>920 of 12,870 starts with 8 cars clear at tick 3</title>
+<rect x="402" y="513" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="436" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">920</text>
+</g>
+<g data-cars="8" data-tick="4" data-count="1120"><title>1,120 of 12,870 starts with 8 cars clear at tick 4</title>
+<rect x="475" y="513" width="69" height="34" rx="4" fill="#24354a" stroke="none" stroke-width="2"/>
+<text x="509" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">1,120</text>
+</g>
+<g data-cars="8" data-tick="5" data-count="1344"><title>1,344 of 12,870 starts with 8 cars clear at tick 5</title>
+<rect x="548" y="513" width="69" height="34" rx="4" fill="#2c5361" stroke="none" stroke-width="2"/>
+<text x="582" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">1,344</text>
+</g>
+<g data-cars="8" data-tick="6" data-count="2112"><title>2,112 of 12,870 starts with 8 cars clear at tick 6</title>
+<rect x="621" y="513" width="69" height="34" rx="4" fill="#2c5361" stroke="none" stroke-width="2"/>
+<text x="655" y="535" text-anchor="middle" fill="#edf2f7" font-size="14">2,112</text>
+</g>
+<g data-cars="8" data-tick="7" data-count="6864"><title>6,864 of 12,870 starts with 8 cars clear at tick 7</title>
+<rect x="694" y="513" width="69" height="34" rx="4" fill="#6ee7d6" stroke="#ffbc73" stroke-width="2"/>
+<text x="728" y="535" text-anchor="middle" fill="#101824" font-size="14">6,864</text>
+</g>
+<rect x="45" y="574" width="22" height="14" rx="3" fill="none" stroke="#ffbc73" stroke-width="2"/>
+<text x="79" y="586" font-size="14">Latest possible: k − 1 ticks for k ≥ 1 cars, up to half full.</text>
+<text x="45" y="611" font-size="13" fill="#b9c9dc">A single packed line attains the limit. Colors scale within each row.</text>
+<text x="45" y="632" font-size="13" fill="#b9c9dc">Above half full there are not enough gaps for all cars to move.</text>
+</g></svg>
