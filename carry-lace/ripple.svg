@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="834" viewBox="0 0 800 834" role="img" aria-labelledby="title desc">
+<title id="title">Carry Lace: Ripple</title>
+<desc id="desc">Flip the low bit of the first operand from zero to one. Gold marks changed carries, which always form an unbroken run from the right. The chart counts all 2048 eligible six-bit pairs.</desc>
+<rect width="100%" height="100%" fill="#121a25"/>
+<g font-family="monospace">
+<text x="32" y="54" font-size="32" fill="#f2eee3" font-weight="bold">CARRY LACE: RIPPLE</text>
+<text x="32" y="84" font-size="17" fill="#f2eee3">Flip the low bit of the first operand from 0 to 1.</text>
+<text x="32" y="111" font-size="15" fill="#c4d2df">Gold = changed carry. Read the strips right to left.</text>
+<text x="540" y="142" font-size="14" fill="#c4d2df">out ← carry columns ← low</text>
+<g data-example="42,20">
+<rect x="24" y="155" width="752" height="115" rx="8" fill="#1e2b3a"/>
+<text x="40" y="181" font-size="18" fill="#f2eee3" font-weight="bold">42 + 20  →  43 + 20</text>
+<text x="40" y="209" font-size="14" fill="#c4d2df">No collision at the low bit.</text>
+<text x="472" y="233" font-size="14" fill="#c4d2df">before</text>
+<rect data-row="before" data-col="5" data-bit="0" x="540" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 5: carry out 0</title></rect>
+<text x="556" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="4" data-bit="0" x="578" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 4: carry out 0</title></rect>
+<text x="594" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="3" data-bit="0" x="616" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 3: carry out 0</title></rect>
+<text x="632" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="2" data-bit="0" x="654" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 2: carry out 0</title></rect>
+<text x="670" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="1" data-bit="0" x="692" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 1: carry out 0</title></rect>
+<text x="708" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="0" data-bit="0" x="730" y="219" width="32" height="20" rx="3" fill="#334254"><title>Column 0: carry out 0</title></rect>
+<text x="746" y="234" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<text x="472" y="257" font-size="14" fill="#c4d2df">after</text>
+<rect data-row="after" data-col="5" data-bit="0" x="540" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 5: carry out 0</title></rect>
+<text x="556" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="4" data-bit="0" x="578" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 4: carry out 0</title></rect>
+<text x="594" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="3" data-bit="0" x="616" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 3: carry out 0</title></rect>
+<text x="632" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="2" data-bit="0" x="654" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 2: carry out 0</title></rect>
+<text x="670" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="1" data-bit="0" x="692" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 1: carry out 0</title></rect>
+<text x="708" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="0" data-bit="0" x="730" y="243" width="32" height="20" rx="3" fill="#334254"><title>Column 0: carry out 0</title></rect>
+<text x="746" y="258" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+</g>
+<g data-example="22,13">
+<rect x="24" y="278" width="752" height="115" rx="8" fill="#1e2b3a"/>
+<text x="40" y="304" font-size="18" fill="#f2eee3" font-weight="bold">22 + 13  →  23 + 13</text>
+<text x="40" y="332" font-size="14" fill="#c4d2df">Two changes; the next column already carries.</text>
+<text x="472" y="356" font-size="14" fill="#c4d2df">before</text>
+<rect data-row="before" data-col="5" data-bit="0" x="540" y="342" width="32" height="20" rx="3" fill="#334254"><title>Column 5: carry out 0</title></rect>
+<text x="556" y="357" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="before" data-col="4" data-bit="1" x="578" y="342" width="32" height="20" rx="3" fill="#64b999"><title>Column 4: carry out 1</title></rect>
+<text x="594" y="357" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="before" data-col="3" data-bit="1" x="616" y="342" width="32" height="20" rx="3" fill="#64b999"><title>Column 3: carry out 1</title></rect>
+<text x="632" y="357" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="before" data-col="2" data-bit="1" x="654" y="342" width="32" height="20" rx="3" fill="#64b999"><title>Column 2: carry out 1</title></rect>
+<text x="670" y="357" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="before" data-col="1" data-bit="0" x="692" y="342" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 1: carry out 0</title></rect>
+<text x="708" y="357" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="0" data-bit="0" x="730" y="342" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 0: carry out 0</title></rect>
+<text x="746" y="357" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<text x="472" y="380" font-size="14" fill="#c4d2df">after</text>
+<rect data-row="after" data-col="5" data-bit="0" x="540" y="366" width="32" height="20" rx="3" fill="#334254"><title>Column 5: carry out 0</title></rect>
+<text x="556" y="381" font-size="14" fill="#eaf2fa" text-anchor="middle">0</text>
+<rect data-row="after" data-col="4" data-bit="1" x="578" y="366" width="32" height="20" rx="3" fill="#64b999"><title>Column 4: carry out 1</title></rect>
+<text x="594" y="381" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="3" data-bit="1" x="616" y="366" width="32" height="20" rx="3" fill="#64b999"><title>Column 3: carry out 1</title></rect>
+<text x="632" y="381" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="2" data-bit="1" x="654" y="366" width="32" height="20" rx="3" fill="#64b999"><title>Column 2: carry out 1</title></rect>
+<text x="670" y="381" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="1" data-bit="1" x="692" y="366" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 1: carry out 1</title></rect>
+<text x="708" y="381" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="0" data-bit="1" x="730" y="366" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 0: carry out 1</title></rect>
+<text x="746" y="381" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+</g>
+<g data-example="42,21">
+<rect x="24" y="401" width="752" height="115" rx="8" fill="#1e2b3a"/>
+<text x="40" y="427" font-size="18" fill="#f2eee3" font-weight="bold">42 + 21  →  43 + 21</text>
+<text x="40" y="455" font-size="14" fill="#c4d2df">Six changes; the new carry leaves the grid.</text>
+<text x="472" y="479" font-size="14" fill="#c4d2df">before</text>
+<rect data-row="before" data-col="5" data-bit="0" x="540" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 5: carry out 0</title></rect>
+<text x="556" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="4" data-bit="0" x="578" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 4: carry out 0</title></rect>
+<text x="594" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="3" data-bit="0" x="616" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 3: carry out 0</title></rect>
+<text x="632" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="2" data-bit="0" x="654" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 2: carry out 0</title></rect>
+<text x="670" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="1" data-bit="0" x="692" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 1: carry out 0</title></rect>
+<text x="708" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<rect data-row="before" data-col="0" data-bit="0" x="730" y="465" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 0: carry out 0</title></rect>
+<text x="746" y="480" font-size="14" fill="#121a25" text-anchor="middle">0</text>
+<text x="472" y="503" font-size="14" fill="#c4d2df">after</text>
+<rect data-row="after" data-col="5" data-bit="1" x="540" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 5: carry out 1</title></rect>
+<text x="556" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="4" data-bit="1" x="578" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 4: carry out 1</title></rect>
+<text x="594" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="3" data-bit="1" x="616" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 3: carry out 1</title></rect>
+<text x="632" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="2" data-bit="1" x="654" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 2: carry out 1</title></rect>
+<text x="670" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="1" data-bit="1" x="692" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 1: carry out 1</title></rect>
+<text x="708" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+<rect data-row="after" data-col="0" data-bit="1" x="730" y="489" width="32" height="20" rx="3" fill="#f5cb6b"><title>Column 0: carry out 1</title></rect>
+<text x="746" y="504" font-size="14" fill="#121a25" text-anchor="middle">1</text>
+</g>
+<text x="32" y="553" font-size="18" fill="#f2eee3" font-weight="bold">ALL 2,048 STARTING PAIRS</text>
+<text x="32" y="578" font-size="14" fill="#c4d2df">Changed columns</text>
+<text x="682" y="578" font-size="14" fill="#c4d2df">Pairs</text>
+<text x="104" y="602" font-size="15" fill="#f2eee3" text-anchor="middle">0</text>
+<rect data-length="0" data-pairs="1024" x="150" y="588" width="512" height="16" rx="2" fill="#334254"/>
+<text x="726" y="602" font-size="15" fill="#f2eee3" text-anchor="end">1,024</text>
+<text x="104" y="626" font-size="15" fill="#f2eee3" text-anchor="middle">1</text>
+<rect data-length="1" data-pairs="512" x="150" y="612" width="256" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="626" font-size="15" fill="#f2eee3" text-anchor="end">512</text>
+<text x="104" y="650" font-size="15" fill="#f2eee3" text-anchor="middle">2</text>
+<rect data-length="2" data-pairs="256" x="150" y="636" width="128" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="650" font-size="15" fill="#f2eee3" text-anchor="end">256</text>
+<text x="104" y="674" font-size="15" fill="#f2eee3" text-anchor="middle">3</text>
+<rect data-length="3" data-pairs="128" x="150" y="660" width="64" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="674" font-size="15" fill="#f2eee3" text-anchor="end">128</text>
+<text x="104" y="698" font-size="15" fill="#f2eee3" text-anchor="middle">4</text>
+<rect data-length="4" data-pairs="64" x="150" y="684" width="32" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="698" font-size="15" fill="#f2eee3" text-anchor="end">64</text>
+<text x="104" y="722" font-size="15" fill="#f2eee3" text-anchor="middle">5</text>
+<rect data-length="5" data-pairs="32" x="150" y="708" width="16" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="722" font-size="15" fill="#f2eee3" text-anchor="end">32</text>
+<text x="104" y="746" font-size="15" fill="#f2eee3" text-anchor="middle">6</text>
+<rect data-length="6" data-pairs="32" x="150" y="732" width="16" height="16" rx="2" fill="#f5cb6b"/>
+<text x="726" y="746" font-size="15" fill="#f2eee3" text-anchor="end">32</text>
+<text x="32" y="783" font-size="15" fill="#c4d2df">A mismatch passes through 01 or 10; either 00 or 11 stops it.</text>
+<text x="32" y="807" font-size="15" fill="#c4d2df">The last two bars tie: a mismatch that reaches the edge cannot go farther.</text>
+</g></svg>

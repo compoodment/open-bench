@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="558" viewBox="0 0 640 558" role="img" aria-labelledby="title desc">
+<title id="title">Shadow Type: Two Are Enough</title>
+<desc id="desc">An audit of all ten pairs of views of the sparse 18-cube sculpture. Only the H and x minus y pair uniquely reconstructs it. Numbers show how many positions are allowed by each pair.</desc>
+<rect width="640" height="558" fill="#152328"/>
+<g font-family="monospace">
+<text x="320" y="41" font-size="29" fill="#edeee2" text-anchor="middle">TWO ARE ENOUGH</text>
+<text x="320" y="68" font-size="13" fill="#acbebe" text-anchor="middle">SHADOW TYPE / WHICH PAIR NAILS DOWN THE 18 CUBES?</text>
+<text x="320" y="95" font-size="13" fill="#acbebe" text-anchor="middle">Numbers count allowed cube positions, not sculptures.</text>
+<text x="135" y="162" font-size="15" fill="#edeee2" text-anchor="end">H</text>
+<text x="279" y="132" font-size="15" fill="#edeee2" text-anchor="middle">A</text>
+<text x="135" y="206" font-size="15" fill="#edeee2" text-anchor="end">A</text>
+<text x="365" y="132" font-size="15" fill="#edeee2" text-anchor="middle">TOP</text>
+<text x="135" y="250" font-size="15" fill="#edeee2" text-anchor="end">TOP</text>
+<text x="451" y="132" font-size="15" fill="#edeee2" text-anchor="middle">x + y</text>
+<text x="135" y="294" font-size="15" fill="#edeee2" text-anchor="end">x + y</text>
+<text x="537" y="132" font-size="15" fill="#edeee2" text-anchor="middle">x − y</text>
+<g data-pair="0,1" data-allowed="51" data-forced="0">
+<title>H and A: 51 allowed; 0 forced. Not unique.</title>
+<rect x="241" y="141" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="279" y="164" font-size="16" fill="#edeee2" text-anchor="middle">51</text>
+</g>
+<g data-pair="0,2" data-allowed="38" data-forced="3">
+<title>H and TOP: 38 allowed; 3 forced. Not unique.</title>
+<rect x="327" y="141" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="365" y="164" font-size="16" fill="#edeee2" text-anchor="middle">38</text>
+</g>
+<g data-pair="0,3" data-allowed="26" data-forced="15">
+<title>H and x + y: 26 allowed; 15 forced. Not unique.</title>
+<rect x="413" y="141" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="451" y="164" font-size="16" fill="#edeee2" text-anchor="middle">26</text>
+</g>
+<g data-pair="0,4" data-allowed="18" data-forced="18">
+<title>H and x − y: 18 allowed; 18 forced. Unique.</title>
+<rect x="499" y="141" width="76" height="34" rx="4" fill="#a0e1cd"/>
+<text x="537" y="164" font-size="16" fill="#152328" text-anchor="middle">18 ✓</text>
+</g>
+<g data-pair="1,2" data-allowed="24" data-forced="12">
+<title>A and TOP: 24 allowed; 12 forced. Not unique.</title>
+<rect x="327" y="185" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="365" y="208" font-size="16" fill="#edeee2" text-anchor="middle">24</text>
+</g>
+<g data-pair="1,3" data-allowed="29" data-forced="13">
+<title>A and x + y: 29 allowed; 13 forced. Not unique.</title>
+<rect x="413" y="185" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="451" y="208" font-size="16" fill="#edeee2" text-anchor="middle">29</text>
+</g>
+<g data-pair="1,4" data-allowed="21" data-forced="16">
+<title>A and x − y: 21 allowed; 16 forced. Not unique.</title>
+<rect x="499" y="185" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="537" y="208" font-size="16" fill="#edeee2" text-anchor="middle">21</text>
+</g>
+<g data-pair="2,3" data-allowed="20" data-forced="16">
+<title>TOP and x + y: 20 allowed; 16 forced. Not unique.</title>
+<rect x="413" y="229" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="451" y="252" font-size="16" fill="#edeee2" text-anchor="middle">20</text>
+</g>
+<g data-pair="2,4" data-allowed="33" data-forced="3">
+<title>TOP and x − y: 33 allowed; 3 forced. Not unique.</title>
+<rect x="499" y="229" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="537" y="252" font-size="16" fill="#edeee2" text-anchor="middle">33</text>
+</g>
+<g data-pair="3,4" data-allowed="19" data-forced="18">
+<title>x + y and x − y: 19 allowed; 18 forced. Not unique.</title>
+<rect x="499" y="273" width="76" height="34" rx="4" fill="#23373e"/>
+<text x="537" y="296" font-size="16" fill="#edeee2" text-anchor="middle">19</text>
+</g>
+<path d="M 55 363 H 585" stroke="#486269"/>
+<text x="55" y="394" font-size="15" fill="#a0e1cd" text-anchor="start">KEEP H AND x − y</text>
+<text x="55" y="416" font-size="13" fill="#edeee2" text-anchor="start">Only 18 positions survive. Each has a pixel to itself.</text>
+<text x="55" y="438" font-size="13" fill="#edeee2" text-anchor="start">Removing any cube would turn one of those pixels off.</text>
+<text x="55" y="473" font-size="15" fill="#f6ba72" text-anchor="start">KEEP EVERYTHING EXCEPT x − y</text>
+<text x="55" y="495" font-size="13" fill="#edeee2" text-anchor="start">One extra cube fits: (4, 2, 3), using zero-based coordinates.</text>
+<text x="320" y="535" font-size="11" fill="#acbebe" text-anchor="middle">5 × 5 × 7 GRID / BINARY PROJECTIONS OF CUBE CENTERS</text>
+</g></svg>

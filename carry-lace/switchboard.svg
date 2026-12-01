@@ -1,0 +1,622 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="951" viewBox="0 0 996 951" role="img" aria-labelledby="title desc">
+<title id="title">Carry Lace: Switchboard</title>
+<desc id="desc">The 64 possible six-bit carry masks, grouped by the number of times the carry changes state. Each unchanged column has three choices of operand bits; each switch forces one choice.</desc>
+<rect width="100%" height="100%" fill="#121a25"/>
+<g font-family="monospace">
+<text x="32" y="54" font-size="32" fill="#f2eee3" font-weight="bold">CARRY LACE: SWITCHBOARD</text>
+<text x="32" y="84" font-size="16" fill="#f2eee3">How often does the carry switch on or off? That alone gives the number of matching sums.</text>
+<text x="32" y="110" font-size="15" fill="#c4d2df">Read each mask from right to left. Start with no carry; count the final carry out.</text>
+<rect x="32" y="131" width="11" height="13" rx="2" fill="#514268"/>
+<text x="51" y="143" font-size="14" fill="#f2eee3">0→0  quiet (3 choices)</text>
+<rect x="272" y="131" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="291" y="143" font-size="14" fill="#f2eee3">0→1  start (1 choice)</text>
+<rect x="512" y="131" width="11" height="13" rx="2" fill="#64b999"/>
+<text x="531" y="143" font-size="14" fill="#f2eee3">1→0  stop (1 choice)</text>
+<rect x="752" y="131" width="11" height="13" rx="2" fill="#9b79ca"/>
+<text x="771" y="143" font-size="14" fill="#f2eee3">1→1  pass (3 choices)</text>
+<g data-switches="0">
+<rect x="24" y="172" width="948" height="79" rx="8" fill="#1e2b3a"/>
+<text x="36" y="194" font-size="15" fill="#f2eee3">0 switches · 1 masks × 729 pairs per mask = 729 pairs</text>
+<g data-mask="000000" data-pairs="729"><title>000000: 729 ordered pairs</title>
+<rect x="36" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="49" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="101" y="204" width="11" height="13" rx="2" fill="#514268"/>
+<text x="74" y="233" font-size="14" fill="#c4d2df" text-anchor="middle">000000</text>
+</g>
+</g>
+<g data-switches="1">
+<rect x="24" y="259" width="948" height="79" rx="8" fill="#1e2b3a"/>
+<text x="36" y="281" font-size="15" fill="#f2eee3">1 switch · 6 masks × 243 pairs per mask = 1,458 pairs</text>
+<g data-mask="100000" data-pairs="243"><title>100000: 243 ordered pairs</title>
+<rect x="36" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="49" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="101" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<text x="74" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">100000</text>
+</g>
+<g data-mask="110000" data-pairs="243"><title>110000: 243 ordered pairs</title>
+<rect x="130" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="143" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="156" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="169" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="182" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="195" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<text x="168" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">110000</text>
+</g>
+<g data-mask="111000" data-pairs="243"><title>111000: 243 ordered pairs</title>
+<rect x="224" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="237" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="250" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="263" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="276" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="289" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<text x="262" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">111000</text>
+</g>
+<g data-mask="111100" data-pairs="243"><title>111100: 243 ordered pairs</title>
+<rect x="318" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="331" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="344" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="357" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="370" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="383" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<text x="356" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">111100</text>
+</g>
+<g data-mask="111110" data-pairs="243"><title>111110: 243 ordered pairs</title>
+<rect x="412" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="425" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="438" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="451" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="464" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="477" y="291" width="11" height="13" rx="2" fill="#514268"/>
+<text x="450" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">111110</text>
+</g>
+<g data-mask="111111" data-pairs="243"><title>111111: 243 ordered pairs</title>
+<rect x="506" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="519" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="532" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="545" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="558" y="291" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="571" y="291" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="320" font-size="14" fill="#c4d2df" text-anchor="middle">111111</text>
+</g>
+</g>
+<g data-switches="2">
+<rect x="24" y="346" width="948" height="121" rx="8" fill="#1e2b3a"/>
+<text x="36" y="368" font-size="15" fill="#f2eee3">2 switches · 15 masks × 81 pairs per mask = 1,215 pairs</text>
+<g data-mask="000001" data-pairs="81"><title>000001: 81 ordered pairs</title>
+<rect x="36" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="49" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000001</text>
+</g>
+<g data-mask="000010" data-pairs="81"><title>000010: 81 ordered pairs</title>
+<rect x="130" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="143" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="156" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="169" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="182" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="195" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="168" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000010</text>
+</g>
+<g data-mask="000011" data-pairs="81"><title>000011: 81 ordered pairs</title>
+<rect x="224" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="237" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="250" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="263" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="289" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="262" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000011</text>
+</g>
+<g data-mask="000100" data-pairs="81"><title>000100: 81 ordered pairs</title>
+<rect x="318" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="331" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="344" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="357" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="370" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="383" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="356" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000100</text>
+</g>
+<g data-mask="000110" data-pairs="81"><title>000110: 81 ordered pairs</title>
+<rect x="412" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="425" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="438" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="451" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="464" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="477" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="450" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000110</text>
+</g>
+<g data-mask="000111" data-pairs="81"><title>000111: 81 ordered pairs</title>
+<rect x="506" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="519" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="532" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="545" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="558" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="571" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">000111</text>
+</g>
+<g data-mask="001000" data-pairs="81"><title>001000: 81 ordered pairs</title>
+<rect x="600" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="613" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="626" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="639" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="652" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="665" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="638" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">001000</text>
+</g>
+<g data-mask="001100" data-pairs="81"><title>001100: 81 ordered pairs</title>
+<rect x="694" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="707" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="720" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="733" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="746" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="759" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="732" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">001100</text>
+</g>
+<g data-mask="001110" data-pairs="81"><title>001110: 81 ordered pairs</title>
+<rect x="788" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="801" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="814" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="827" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="840" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="853" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<text x="826" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">001110</text>
+</g>
+<g data-mask="001111" data-pairs="81"><title>001111: 81 ordered pairs</title>
+<rect x="882" y="378" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="895" y="378" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="908" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="921" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="934" y="378" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="947" y="378" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="920" y="407" font-size="14" fill="#c4d2df" text-anchor="middle">001111</text>
+</g>
+<g data-mask="010000" data-pairs="81"><title>010000: 81 ordered pairs</title>
+<rect x="36" y="420" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="49" y="420" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="62" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="101" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<text x="74" y="449" font-size="14" fill="#c4d2df" text-anchor="middle">010000</text>
+</g>
+<g data-mask="011000" data-pairs="81"><title>011000: 81 ordered pairs</title>
+<rect x="130" y="420" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="143" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="156" y="420" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="169" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="182" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="195" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<text x="168" y="449" font-size="14" fill="#c4d2df" text-anchor="middle">011000</text>
+</g>
+<g data-mask="011100" data-pairs="81"><title>011100: 81 ordered pairs</title>
+<rect x="224" y="420" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="237" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="250" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="263" y="420" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="276" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="289" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<text x="262" y="449" font-size="14" fill="#c4d2df" text-anchor="middle">011100</text>
+</g>
+<g data-mask="011110" data-pairs="81"><title>011110: 81 ordered pairs</title>
+<rect x="318" y="420" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="331" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="344" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="357" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="370" y="420" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="383" y="420" width="11" height="13" rx="2" fill="#514268"/>
+<text x="356" y="449" font-size="14" fill="#c4d2df" text-anchor="middle">011110</text>
+</g>
+<g data-mask="011111" data-pairs="81"><title>011111: 81 ordered pairs</title>
+<rect x="412" y="420" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="425" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="438" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="451" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="464" y="420" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="477" y="420" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="450" y="449" font-size="14" fill="#c4d2df" text-anchor="middle">011111</text>
+</g>
+</g>
+<g data-switches="3">
+<rect x="24" y="475" width="948" height="121" rx="8" fill="#1e2b3a"/>
+<text x="36" y="497" font-size="15" fill="#f2eee3">3 switches · 20 masks × 27 pairs per mask = 540 pairs</text>
+<g data-mask="100001" data-pairs="27"><title>100001: 27 ordered pairs</title>
+<rect x="36" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="49" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100001</text>
+</g>
+<g data-mask="100010" data-pairs="27"><title>100010: 27 ordered pairs</title>
+<rect x="130" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="143" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="156" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="169" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="182" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="195" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="168" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100010</text>
+</g>
+<g data-mask="100011" data-pairs="27"><title>100011: 27 ordered pairs</title>
+<rect x="224" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="237" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="250" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="263" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="289" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="262" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100011</text>
+</g>
+<g data-mask="100100" data-pairs="27"><title>100100: 27 ordered pairs</title>
+<rect x="318" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="331" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="344" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="357" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="370" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="383" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="356" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100100</text>
+</g>
+<g data-mask="100110" data-pairs="27"><title>100110: 27 ordered pairs</title>
+<rect x="412" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="425" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="438" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="451" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="464" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="477" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="450" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100110</text>
+</g>
+<g data-mask="100111" data-pairs="27"><title>100111: 27 ordered pairs</title>
+<rect x="506" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="519" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="532" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="545" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="558" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="571" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">100111</text>
+</g>
+<g data-mask="101000" data-pairs="27"><title>101000: 27 ordered pairs</title>
+<rect x="600" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="613" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="626" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="639" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="652" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="665" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="638" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">101000</text>
+</g>
+<g data-mask="101100" data-pairs="27"><title>101100: 27 ordered pairs</title>
+<rect x="694" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="707" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="720" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="733" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="746" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="759" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="732" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">101100</text>
+</g>
+<g data-mask="101110" data-pairs="27"><title>101110: 27 ordered pairs</title>
+<rect x="788" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="801" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="814" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="827" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="840" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="853" y="507" width="11" height="13" rx="2" fill="#514268"/>
+<text x="826" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">101110</text>
+</g>
+<g data-mask="101111" data-pairs="27"><title>101111: 27 ordered pairs</title>
+<rect x="882" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="895" y="507" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="908" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="921" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="934" y="507" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="947" y="507" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="920" y="536" font-size="14" fill="#c4d2df" text-anchor="middle">101111</text>
+</g>
+<g data-mask="110001" data-pairs="27"><title>110001: 27 ordered pairs</title>
+<rect x="36" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="49" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="62" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="75" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="88" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110001</text>
+</g>
+<g data-mask="110010" data-pairs="27"><title>110010: 27 ordered pairs</title>
+<rect x="130" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="143" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="156" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="169" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="182" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="195" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<text x="168" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110010</text>
+</g>
+<g data-mask="110011" data-pairs="27"><title>110011: 27 ordered pairs</title>
+<rect x="224" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="237" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="250" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="263" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="289" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="262" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110011</text>
+</g>
+<g data-mask="110100" data-pairs="27"><title>110100: 27 ordered pairs</title>
+<rect x="318" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="331" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="344" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="357" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="370" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="383" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<text x="356" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110100</text>
+</g>
+<g data-mask="110110" data-pairs="27"><title>110110: 27 ordered pairs</title>
+<rect x="412" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="425" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="438" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="451" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="464" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="477" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<text x="450" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110110</text>
+</g>
+<g data-mask="110111" data-pairs="27"><title>110111: 27 ordered pairs</title>
+<rect x="506" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="519" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="532" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="545" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="558" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="571" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">110111</text>
+</g>
+<g data-mask="111001" data-pairs="27"><title>111001: 27 ordered pairs</title>
+<rect x="600" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="613" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="626" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="639" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="652" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="665" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="638" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">111001</text>
+</g>
+<g data-mask="111010" data-pairs="27"><title>111010: 27 ordered pairs</title>
+<rect x="694" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="707" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="720" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="733" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="746" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="759" y="549" width="11" height="13" rx="2" fill="#514268"/>
+<text x="732" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">111010</text>
+</g>
+<g data-mask="111011" data-pairs="27"><title>111011: 27 ordered pairs</title>
+<rect x="788" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="801" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="814" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="827" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="840" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="853" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="826" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">111011</text>
+</g>
+<g data-mask="111101" data-pairs="27"><title>111101: 27 ordered pairs</title>
+<rect x="882" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="895" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="908" y="549" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="921" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="934" y="549" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="947" y="549" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="920" y="578" font-size="14" fill="#c4d2df" text-anchor="middle">111101</text>
+</g>
+</g>
+<g data-switches="4">
+<rect x="24" y="604" width="948" height="121" rx="8" fill="#1e2b3a"/>
+<text x="36" y="626" font-size="15" fill="#f2eee3">4 switches · 15 masks × 9 pairs per mask = 135 pairs</text>
+<g data-mask="000101" data-pairs="9"><title>000101: 9 ordered pairs</title>
+<rect x="36" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="49" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="75" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="88" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">000101</text>
+</g>
+<g data-mask="001001" data-pairs="9"><title>001001: 9 ordered pairs</title>
+<rect x="130" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="143" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="156" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="169" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="182" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="195" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="168" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">001001</text>
+</g>
+<g data-mask="001010" data-pairs="9"><title>001010: 9 ordered pairs</title>
+<rect x="224" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="237" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="250" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="263" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="289" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<text x="262" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">001010</text>
+</g>
+<g data-mask="001011" data-pairs="9"><title>001011: 9 ordered pairs</title>
+<rect x="318" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="331" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="344" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="357" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="370" y="636" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="383" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="356" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">001011</text>
+</g>
+<g data-mask="001101" data-pairs="9"><title>001101: 9 ordered pairs</title>
+<rect x="412" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="425" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="438" y="636" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="451" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="464" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="477" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="450" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">001101</text>
+</g>
+<g data-mask="010001" data-pairs="9"><title>010001: 9 ordered pairs</title>
+<rect x="506" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="519" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="532" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="545" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="558" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="571" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">010001</text>
+</g>
+<g data-mask="010010" data-pairs="9"><title>010010: 9 ordered pairs</title>
+<rect x="600" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="613" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="626" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="639" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="652" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="665" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<text x="638" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">010010</text>
+</g>
+<g data-mask="010011" data-pairs="9"><title>010011: 9 ordered pairs</title>
+<rect x="694" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="707" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="720" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="733" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="746" y="636" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="759" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="732" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">010011</text>
+</g>
+<g data-mask="010100" data-pairs="9"><title>010100: 9 ordered pairs</title>
+<rect x="788" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="801" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="814" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="827" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="840" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="853" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<text x="826" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">010100</text>
+</g>
+<g data-mask="010110" data-pairs="9"><title>010110: 9 ordered pairs</title>
+<rect x="882" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="895" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="908" y="636" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="921" y="636" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="934" y="636" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="947" y="636" width="11" height="13" rx="2" fill="#514268"/>
+<text x="920" y="665" font-size="14" fill="#c4d2df" text-anchor="middle">010110</text>
+</g>
+<g data-mask="010111" data-pairs="9"><title>010111: 9 ordered pairs</title>
+<rect x="36" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="49" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="62" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="75" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="88" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="101" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="707" font-size="14" fill="#c4d2df" text-anchor="middle">010111</text>
+</g>
+<g data-mask="011001" data-pairs="9"><title>011001: 9 ordered pairs</title>
+<rect x="130" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="143" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="156" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="169" y="678" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="182" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="195" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="168" y="707" font-size="14" fill="#c4d2df" text-anchor="middle">011001</text>
+</g>
+<g data-mask="011010" data-pairs="9"><title>011010: 9 ordered pairs</title>
+<rect x="224" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="237" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="250" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="263" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="289" y="678" width="11" height="13" rx="2" fill="#514268"/>
+<text x="262" y="707" font-size="14" fill="#c4d2df" text-anchor="middle">011010</text>
+</g>
+<g data-mask="011011" data-pairs="9"><title>011011: 9 ordered pairs</title>
+<rect x="318" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="331" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="344" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="357" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="370" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="383" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="356" y="707" font-size="14" fill="#c4d2df" text-anchor="middle">011011</text>
+</g>
+<g data-mask="011101" data-pairs="9"><title>011101: 9 ordered pairs</title>
+<rect x="412" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="425" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="438" y="678" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="451" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="464" y="678" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="477" y="678" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="450" y="707" font-size="14" fill="#c4d2df" text-anchor="middle">011101</text>
+</g>
+</g>
+<g data-switches="5">
+<rect x="24" y="733" width="948" height="79" rx="8" fill="#1e2b3a"/>
+<text x="36" y="755" font-size="15" fill="#f2eee3">5 switches · 6 masks × 3 pairs per mask = 18 pairs</text>
+<g data-mask="100101" data-pairs="3"><title>100101: 3 ordered pairs</title>
+<rect x="36" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="49" y="765" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="62" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="75" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="88" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">100101</text>
+</g>
+<g data-mask="101001" data-pairs="3"><title>101001: 3 ordered pairs</title>
+<rect x="130" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="143" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="156" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="169" y="765" width="11" height="13" rx="2" fill="#514268"/>
+<rect x="182" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="195" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="168" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">101001</text>
+</g>
+<g data-mask="101010" data-pairs="3"><title>101010: 3 ordered pairs</title>
+<rect x="224" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="237" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="250" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="263" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="276" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="289" y="765" width="11" height="13" rx="2" fill="#514268"/>
+<text x="262" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">101010</text>
+</g>
+<g data-mask="101011" data-pairs="3"><title>101011: 3 ordered pairs</title>
+<rect x="318" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="331" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="344" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="357" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="370" y="765" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="383" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="356" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">101011</text>
+</g>
+<g data-mask="101101" data-pairs="3"><title>101101: 3 ordered pairs</title>
+<rect x="412" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="425" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="438" y="765" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="451" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="464" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="477" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="450" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">101101</text>
+</g>
+<g data-mask="110101" data-pairs="3"><title>110101: 3 ordered pairs</title>
+<rect x="506" y="765" width="11" height="13" rx="2" fill="#9b79ca"/>
+<rect x="519" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="532" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="545" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="558" y="765" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="571" y="765" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="544" y="794" font-size="14" fill="#c4d2df" text-anchor="middle">110101</text>
+</g>
+</g>
+<g data-switches="6">
+<rect x="24" y="820" width="948" height="79" rx="8" fill="#1e2b3a"/>
+<text x="36" y="842" font-size="15" fill="#f2eee3">6 switches · 1 masks × 1 pairs per mask = 1 pairs</text>
+<g data-mask="010101" data-pairs="1"><title>010101: 1 ordered pairs</title>
+<rect x="36" y="852" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="49" y="852" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="62" y="852" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="75" y="852" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<rect x="88" y="852" width="11" height="13" rx="2" fill="#64b999"/>
+<rect x="101" y="852" width="11" height="13" rx="2" fill="#f5cb6b"/>
+<text x="74" y="881" font-size="14" fill="#c4d2df" text-anchor="middle">010101</text>
+</g>
+</g>
+<text x="32" y="928" font-size="16" fill="#f2eee3">4,096 pairs in all. One long cascade (111111) is more common than three isolated carries.</text>
+</g></svg>

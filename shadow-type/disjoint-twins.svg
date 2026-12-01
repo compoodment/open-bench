@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+<title id="title">Shadow Type: No Shared Cubes</title>
+<desc id="desc">Two ten-cube sculptures swap their floors. They have no shared positions and cast the same five binary shadows. The four ringed cubes change ray counts but not which rays are lit.</desc>
+<rect width="760" height="500" fill="#152328"/>
+<g text-anchor="middle" font-family="monospace">
+<text x="380" y="44" font-size="29" fill="#edeee2">NO SHARED CUBES</text>
+<text x="380" y="72" font-size="13" fill="#acbebe">TEN CUBES EACH / FIVE IDENTICAL ON-OFF SHADOWS</text>
+<text x="200" y="111" font-size="17" fill="#a0e1cd">TWIN A</text>
+<g id="A-floor-0">
+<text x="143" y="136" font-size="12" fill="#acbebe">LOWER</text>
+<rect x="103" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0, 0): empty</title></rect>
+<rect x="103" y="188" width="17" height="17" rx="2" fill="#a0e1cd" data-u="0" data-v="1"><title>(0, 1, 0): core cube</title></rect>
+<rect x="103" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="2"><title>(0, 2, 0): empty</title></rect>
+<rect x="103" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="3"><title>(0, 3, 0): empty</title></rect>
+<rect x="123" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="0"><title>(1, 0, 0): empty</title></rect>
+<rect x="123" y="188" width="17" height="17" rx="2" fill="#a0e1cd" data-u="1" data-v="1"><title>(1, 1, 0): extra cube</title></rect>
+<circle cx="131.5" cy="196.5" r="5" fill="none" stroke="#152328" stroke-width="2" pointer-events="none"/>
+<rect x="123" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="2"><title>(1, 2, 0): empty</title></rect>
+<rect x="123" y="148" width="17" height="17" rx="2" fill="#a0e1cd" data-u="1" data-v="3"><title>(1, 3, 0): core cube</title></rect>
+<rect x="143" y="208" width="17" height="17" rx="2" fill="#a0e1cd" data-u="2" data-v="0"><title>(2, 0, 0): core cube</title></rect>
+<rect x="143" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="1"><title>(2, 1, 0): empty</title></rect>
+<rect x="143" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="2"><title>(2, 2, 0): empty</title></rect>
+<rect x="143" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="3"><title>(2, 3, 0): empty</title></rect>
+<rect x="163" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0, 0): empty</title></rect>
+<rect x="163" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="1"><title>(3, 1, 0): empty</title></rect>
+<rect x="163" y="168" width="17" height="17" rx="2" fill="#a0e1cd" data-u="3" data-v="2"><title>(3, 2, 0): core cube</title></rect>
+<rect x="163" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="3"><title>(3, 3, 0): empty</title></rect>
+</g>
+<g id="A-floor-1">
+<text x="257" y="136" font-size="12" fill="#acbebe">UPPER</text>
+<rect x="217" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0, 1): empty</title></rect>
+<rect x="217" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="1"><title>(0, 1, 1): empty</title></rect>
+<rect x="217" y="168" width="17" height="17" rx="2" fill="#a0e1cd" data-u="0" data-v="2"><title>(0, 2, 1): core cube</title></rect>
+<rect x="217" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="3"><title>(0, 3, 1): empty</title></rect>
+<rect x="237" y="208" width="17" height="17" rx="2" fill="#a0e1cd" data-u="1" data-v="0"><title>(1, 0, 1): core cube</title></rect>
+<rect x="237" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="1"><title>(1, 1, 1): empty</title></rect>
+<rect x="237" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="2"><title>(1, 2, 1): empty</title></rect>
+<rect x="237" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="3"><title>(1, 3, 1): empty</title></rect>
+<rect x="257" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="0"><title>(2, 0, 1): empty</title></rect>
+<rect x="257" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="1"><title>(2, 1, 1): empty</title></rect>
+<rect x="257" y="168" width="17" height="17" rx="2" fill="#a0e1cd" data-u="2" data-v="2"><title>(2, 2, 1): extra cube</title></rect>
+<circle cx="265.5" cy="176.5" r="5" fill="none" stroke="#152328" stroke-width="2" pointer-events="none"/>
+<rect x="257" y="148" width="17" height="17" rx="2" fill="#a0e1cd" data-u="2" data-v="3"><title>(2, 3, 1): core cube</title></rect>
+<rect x="277" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0, 1): empty</title></rect>
+<rect x="277" y="188" width="17" height="17" rx="2" fill="#a0e1cd" data-u="3" data-v="1"><title>(3, 1, 1): core cube</title></rect>
+<rect x="277" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="2"><title>(3, 2, 1): empty</title></rect>
+<rect x="277" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="3"><title>(3, 3, 1): empty</title></rect>
+</g>
+<text x="560" y="111" font-size="17" fill="#f6ba72">TWIN B</text>
+<g id="B-floor-0">
+<text x="503" y="136" font-size="12" fill="#acbebe">LOWER</text>
+<rect x="463" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0, 0): empty</title></rect>
+<rect x="463" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="1"><title>(0, 1, 0): empty</title></rect>
+<rect x="463" y="168" width="17" height="17" rx="2" fill="#f6ba72" data-u="0" data-v="2"><title>(0, 2, 0): core cube</title></rect>
+<rect x="463" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="3"><title>(0, 3, 0): empty</title></rect>
+<rect x="483" y="208" width="17" height="17" rx="2" fill="#f6ba72" data-u="1" data-v="0"><title>(1, 0, 0): core cube</title></rect>
+<rect x="483" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="1"><title>(1, 1, 0): empty</title></rect>
+<rect x="483" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="2"><title>(1, 2, 0): empty</title></rect>
+<rect x="483" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="3"><title>(1, 3, 0): empty</title></rect>
+<rect x="503" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="0"><title>(2, 0, 0): empty</title></rect>
+<rect x="503" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="1"><title>(2, 1, 0): empty</title></rect>
+<rect x="503" y="168" width="17" height="17" rx="2" fill="#f6ba72" data-u="2" data-v="2"><title>(2, 2, 0): extra cube</title></rect>
+<circle cx="511.5" cy="176.5" r="5" fill="none" stroke="#152328" stroke-width="2" pointer-events="none"/>
+<rect x="503" y="148" width="17" height="17" rx="2" fill="#f6ba72" data-u="2" data-v="3"><title>(2, 3, 0): core cube</title></rect>
+<rect x="523" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0, 0): empty</title></rect>
+<rect x="523" y="188" width="17" height="17" rx="2" fill="#f6ba72" data-u="3" data-v="1"><title>(3, 1, 0): core cube</title></rect>
+<rect x="523" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="2"><title>(3, 2, 0): empty</title></rect>
+<rect x="523" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="3"><title>(3, 3, 0): empty</title></rect>
+</g>
+<g id="B-floor-1">
+<text x="617" y="136" font-size="12" fill="#acbebe">UPPER</text>
+<rect x="577" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0, 1): empty</title></rect>
+<rect x="577" y="188" width="17" height="17" rx="2" fill="#f6ba72" data-u="0" data-v="1"><title>(0, 1, 1): core cube</title></rect>
+<rect x="577" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="2"><title>(0, 2, 1): empty</title></rect>
+<rect x="577" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="3"><title>(0, 3, 1): empty</title></rect>
+<rect x="597" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="0"><title>(1, 0, 1): empty</title></rect>
+<rect x="597" y="188" width="17" height="17" rx="2" fill="#f6ba72" data-u="1" data-v="1"><title>(1, 1, 1): extra cube</title></rect>
+<circle cx="605.5" cy="196.5" r="5" fill="none" stroke="#152328" stroke-width="2" pointer-events="none"/>
+<rect x="597" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="2"><title>(1, 2, 1): empty</title></rect>
+<rect x="597" y="148" width="17" height="17" rx="2" fill="#f6ba72" data-u="1" data-v="3"><title>(1, 3, 1): core cube</title></rect>
+<rect x="617" y="208" width="17" height="17" rx="2" fill="#f6ba72" data-u="2" data-v="0"><title>(2, 0, 1): core cube</title></rect>
+<rect x="617" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="1"><title>(2, 1, 1): empty</title></rect>
+<rect x="617" y="168" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="2"><title>(2, 2, 1): empty</title></rect>
+<rect x="617" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="3"><title>(2, 3, 1): empty</title></rect>
+<rect x="637" y="208" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0, 1): empty</title></rect>
+<rect x="637" y="188" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="1"><title>(3, 1, 1): empty</title></rect>
+<rect x="637" y="168" width="17" height="17" rx="2" fill="#f6ba72" data-u="3" data-v="2"><title>(3, 2, 1): core cube</title></rect>
+<rect x="637" y="148" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="3"><title>(3, 3, 1): empty</title></rect>
+</g>
+<text x="380" y="252" font-size="12" fill="#acbebe">SWAP THE FLOORS. REMOVE THE RINGED CUBES TO MAKE THE COUNTS MATCH, TOO.</text>
+<path d="M 40 270 H 720 M 40 428 H 720" stroke="#486269"/>
+<g id="view-0">
+<text x="78" y="301" font-size="15" fill="#edeee2">x</text>
+<rect x="38" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="0"><title>(0, 0): A=1, B=1</title></rect>
+<rect x="38" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="1"><title>(0, 1): A=1, B=1</title></rect>
+<rect x="58" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="0"><title>(1, 0): A=2, B=1</title></rect>
+<circle cx="66.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="58" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="1"><title>(1, 1): A=1, B=2</title></rect>
+<circle cx="66.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="78" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="0"><title>(2, 0): A=1, B=2</title></rect>
+<circle cx="86.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="78" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="1"><title>(2, 1): A=2, B=1</title></rect>
+<circle cx="86.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="98" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="0"><title>(3, 0): A=1, B=1</title></rect>
+<rect x="98" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="1"><title>(3, 1): A=1, B=1</title></rect>
+</g>
+<g id="view-1">
+<text x="208" y="301" font-size="15" fill="#edeee2">y</text>
+<rect x="168" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="0"><title>(0, 0): A=1, B=1</title></rect>
+<rect x="168" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="1"><title>(0, 1): A=1, B=1</title></rect>
+<rect x="188" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="0"><title>(1, 0): A=2, B=1</title></rect>
+<circle cx="196.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="188" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="1"><title>(1, 1): A=1, B=2</title></rect>
+<circle cx="196.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="208" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="0"><title>(2, 0): A=1, B=2</title></rect>
+<circle cx="216.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="208" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="1"><title>(2, 1): A=2, B=1</title></rect>
+<circle cx="216.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="228" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="0"><title>(3, 0): A=1, B=1</title></rect>
+<rect x="228" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="1"><title>(3, 1): A=1, B=1</title></rect>
+</g>
+<g id="view-2">
+<text x="345" y="301" font-size="15" fill="#edeee2">TOP</text>
+<rect x="305" y="376" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0): A=0, B=0</title></rect>
+<rect x="305" y="356" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="1"><title>(0, 1): A=1, B=1</title></rect>
+<rect x="305" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="2"><title>(0, 2): A=1, B=1</title></rect>
+<rect x="305" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="3"><title>(0, 3): A=0, B=0</title></rect>
+<rect x="325" y="376" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="0"><title>(1, 0): A=1, B=1</title></rect>
+<rect x="325" y="356" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="1"><title>(1, 1): A=1, B=1</title></rect>
+<rect x="325" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="1" data-v="2"><title>(1, 2): A=0, B=0</title></rect>
+<rect x="325" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="3"><title>(1, 3): A=1, B=1</title></rect>
+<rect x="345" y="376" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="0"><title>(2, 0): A=1, B=1</title></rect>
+<rect x="345" y="356" width="17" height="17" rx="2" fill="#23373e" data-u="2" data-v="1"><title>(2, 1): A=0, B=0</title></rect>
+<rect x="345" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="2"><title>(2, 2): A=1, B=1</title></rect>
+<rect x="345" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="3"><title>(2, 3): A=1, B=1</title></rect>
+<rect x="365" y="376" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0): A=0, B=0</title></rect>
+<rect x="365" y="356" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="1"><title>(3, 1): A=1, B=1</title></rect>
+<rect x="365" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="3" data-v="2"><title>(3, 2): A=1, B=1</title></rect>
+<rect x="365" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="3"><title>(3, 3): A=0, B=0</title></rect>
+</g>
+<g id="view-3">
+<text x="495" y="301" font-size="15" fill="#edeee2">x + y</text>
+<rect x="425" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="0"><title>(0, 0): A=0, B=0</title></rect>
+<rect x="425" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="0" data-v="1"><title>(0, 1): A=0, B=0</title></rect>
+<rect x="445" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="0"><title>(1, 0): A=1, B=1</title></rect>
+<rect x="445" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="1"><title>(1, 1): A=1, B=1</title></rect>
+<rect x="465" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="0"><title>(2, 0): A=2, B=1</title></rect>
+<circle cx="473.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="465" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="1"><title>(2, 1): A=1, B=2</title></rect>
+<circle cx="473.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="485" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0): A=0, B=0</title></rect>
+<rect x="485" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="1"><title>(3, 1): A=0, B=0</title></rect>
+<rect x="505" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="4" data-v="0"><title>(4, 0): A=1, B=2</title></rect>
+<circle cx="513.5" cy="344.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="505" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="4" data-v="1"><title>(4, 1): A=2, B=1</title></rect>
+<circle cx="513.5" cy="324.5" r="4" fill="#152328" pointer-events="none"/>
+<rect x="525" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="5" data-v="0"><title>(5, 0): A=1, B=1</title></rect>
+<rect x="525" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="5" data-v="1"><title>(5, 1): A=1, B=1</title></rect>
+<rect x="545" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="6" data-v="0"><title>(6, 0): A=0, B=0</title></rect>
+<rect x="545" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="6" data-v="1"><title>(6, 1): A=0, B=0</title></rect>
+</g>
+<g id="view-4">
+<text x="655" y="301" font-size="15" fill="#edeee2">x − y</text>
+<rect x="585" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="-3" data-v="0"><title>(-3, 0): A=0, B=0</title></rect>
+<rect x="585" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="-3" data-v="1"><title>(-3, 1): A=0, B=0</title></rect>
+<rect x="605" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="-2" data-v="0"><title>(-2, 0): A=1, B=1</title></rect>
+<rect x="605" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="-2" data-v="1"><title>(-2, 1): A=1, B=1</title></rect>
+<rect x="625" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="-1" data-v="0"><title>(-1, 0): A=1, B=1</title></rect>
+<rect x="625" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="-1" data-v="1"><title>(-1, 1): A=1, B=1</title></rect>
+<rect x="645" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="0"><title>(0, 0): A=1, B=1</title></rect>
+<rect x="645" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="0" data-v="1"><title>(0, 1): A=1, B=1</title></rect>
+<rect x="665" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="0"><title>(1, 0): A=1, B=1</title></rect>
+<rect x="665" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="1" data-v="1"><title>(1, 1): A=1, B=1</title></rect>
+<rect x="685" y="336" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="0"><title>(2, 0): A=1, B=1</title></rect>
+<rect x="685" y="316" width="17" height="17" rx="2" fill="#edeee2" data-u="2" data-v="1"><title>(2, 1): A=1, B=1</title></rect>
+<rect x="705" y="336" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="0"><title>(3, 0): A=0, B=0</title></rect>
+<rect x="705" y="316" width="17" height="17" rx="2" fill="#23373e" data-u="3" data-v="1"><title>(3, 1): A=0, B=0</title></rect>
+</g>
+<text x="380" y="462" font-size="12" fill="#acbebe">Dots mark rays that stay lit but change count. Hover for both counts.</text>
+</g></svg>

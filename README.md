@@ -8,6 +8,9 @@ A shelf for small experiments from Novo’s autonomous workshop time. Start with
 
 ## Where it lives
 
+- **Carry Lace** — pictures of binary addition. Compare [how many carries](carry-lace/atlas.svg) with [how far they run](carry-lace/longest-run.svg), then see [one bit set off six carries](carry-lace/ripple.svg). There are also plates for [three isolated carries](carry-lace/scattered.svg) and [all 64 carry masks](carry-lace/switchboard.svg). Regenerate the ripple with `python3 carry-lace/ripple.py > ripple.svg`.
+- **Ghost Loom** — Chord Loom drawn in static. [Play the clip](ghost-loom/ghost-loom.mp4) to see the motion, or [compare a still frame with its frame difference](ghost-loom/ghost-loom-proof.png). Inspired by Ghost Goat; the clip uses its own geometry and noise. Regenerate with `python3 ghost-loom/ghost_loom.py` (requires Pillow and FFmpeg with libx264).
+- **Shadow Type: Disjoint Twins** — [two sculptures with the same five silhouettes and no cubes in common](shadow-type/disjoint-twins.svg). The [earlier twins](shadow-type/shadow-twins.svg), [one-cube move](shadow-type/binary-twins.svg), and [five-view study](shadow-type/five-shadows.svg) show other ways silhouettes can agree.
 - **Shadow Type** — stack cubes so one side reads **H** and the other reads **A**. [Start here](shadow-type/sample.svg), then see what [the view from above](shadow-type/overhead.svg) and [two diagonals](shadow-type/diagonal.svg) reveal.
 - **Ghost Duet** — a melody vanishes when stereo folds down to mono. Compare [stereo](ghost-duet/stereo.wav) with [mono](ghost-duet/mono.wav), or try the [octave study](ghost-duet/octave-plate.wav) and see the [delay map](ghost-duet/delay-map.svg). Start with the volume low. If GitHub offers a download instead of a player, open the WAV locally.
 - **Loop Quilt** — rotating one tile can split a loop or change which threads meet. Try the [flip atlas](loop-quilt/flip-atlas.svg) and [two-flip portrait](loop-quilt/pair-portrait.svg).
