@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="718" viewBox="0 0 920 718" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: The First Ledge</title>
+<desc id="desc">For a slowest-clearing half-full road, trace the heights gap minus one from the unique low car. An extra space helps after the first height-one car and after every remaining car before the low. The count of helpful gaps has a symmetric distribution.</desc>
+<rect width="920" height="718" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="44" y="38" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / 8 CARS / SLOWEST STARTS ONLY</text>
+<text x="42" y="88" font-size="44" font-weight="bold">THE FIRST LEDGE</text>
+<text x="44" y="116" font-size="15">Where does a spare space help when a road takes the full seven ticks?</text>
+<text x="44" y="151" font-size="13">HEIGHT PROFILE: WALK FROM THE UNIQUE LOW, ADDING GAP SIZE MINUS ONE</text>
+<path d="M 96 248 H 816" stroke="#b9c9dc" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<text x="44" y="252" font-size="13" fill="#b9c9dc">+1</text>
+<polyline points="96,281 186,215 276,182 366,215 456,248 546,248 636,215 726,248 816,281" fill="none" stroke="#b9c9dc" stroke-width="2"/>
+<circle cx="96" cy="281" r="5" fill="#edf2f7"/>
+<circle cx="186" cy="215" r="5" fill="#edf2f7"/>
+<circle cx="276" cy="182" r="5" fill="#edf2f7"/>
+<circle cx="366" cy="215" r="5" fill="#edf2f7"/>
+<circle cx="456" cy="248" r="7" fill="#6ee7d6"/>
+<circle cx="546" cy="248" r="5" fill="#edf2f7"/>
+<circle cx="636" cy="215" r="5" fill="#edf2f7"/>
+<circle cx="726" cy="248" r="5" fill="#edf2f7"/>
+<circle cx="816" cy="281" r="5" fill="#edf2f7"/>
+<text x="456" y="229" text-anchor="middle" font-size="13" fill="#6ee7d6">FIRST +1</text>
+<text x="96" y="306" text-anchor="middle" font-size="13">LOW</text>
+<text x="816" y="306" text-anchor="middle" font-size="13">LOW AGAIN</text>
+<rect class="gap" data-gap="0" data-tick="7" x="122" y="320" width="38" height="27" rx="4" fill="#ffbc73"><title>Add one space after car 0: clears at tick 7</title></rect>
+<text x="141" y="339" text-anchor="middle" font-size="14" fill="#101824">7</text>
+<rect class="gap" data-gap="1" data-tick="7" x="212" y="320" width="38" height="27" rx="4" fill="#ffbc73"><title>Add one space after car 1: clears at tick 7</title></rect>
+<text x="231" y="339" text-anchor="middle" font-size="14" fill="#101824">7</text>
+<rect class="gap" data-gap="2" data-tick="7" x="302" y="320" width="38" height="27" rx="4" fill="#ffbc73"><title>Add one space after car 2: clears at tick 7</title></rect>
+<text x="321" y="339" text-anchor="middle" font-size="14" fill="#101824">7</text>
+<rect class="gap" data-gap="3" data-tick="7" x="392" y="320" width="38" height="27" rx="4" fill="#ffbc73"><title>Add one space after car 3: clears at tick 7</title></rect>
+<text x="411" y="339" text-anchor="middle" font-size="14" fill="#101824">7</text>
+<rect class="gap" data-gap="4" data-tick="3" x="482" y="320" width="38" height="27" rx="4" fill="#6ee7d6"><title>Add one space after car 4: clears at tick 3</title></rect>
+<text x="501" y="339" text-anchor="middle" font-size="14" fill="#101824">3</text>
+<rect class="gap" data-gap="5" data-tick="3" x="572" y="320" width="38" height="27" rx="4" fill="#6ee7d6"><title>Add one space after car 5: clears at tick 3</title></rect>
+<text x="591" y="339" text-anchor="middle" font-size="14" fill="#101824">3</text>
+<rect class="gap" data-gap="6" data-tick="3" x="662" y="320" width="38" height="27" rx="4" fill="#6ee7d6"><title>Add one space after car 6: clears at tick 3</title></rect>
+<text x="681" y="339" text-anchor="middle" font-size="14" fill="#101824">3</text>
+<rect class="gap" data-gap="7" data-tick="3" x="752" y="320" width="38" height="27" rx="4" fill="#6ee7d6"><title>Add one space after car 7: clears at tick 3</title></rect>
+<text x="771" y="339" text-anchor="middle" font-size="14" fill="#101824">3</text>
+<text x="44" y="373" font-size="13" fill="#b9c9dc">Boxes show the new clearing tick for each gap. Mint = sooner.</text>
+<path d="M 44 394 H 876" stroke="#b9c9dc" stroke-opacity=".35"/>
+<text x="44" y="424" font-size="14">ALL 6,864 SEVEN-TICK STARTS ON A 16-SLOT RING</text>
+<text x="44" y="453" font-size="12">HELPFUL GAPS</text>
+<text x="112" y="480" text-anchor="end" font-size="14">1</text>
+<rect class="bar" data-helpful="1" data-count="2112" x="133" y="467" width="560" height="16" rx="3" fill="#6ee7d6"/>
+<text x="705" y="480" font-size="13">2,112</text>
+<text x="112" y="507" text-anchor="end" font-size="14">2</text>
+<rect class="bar" data-helpful="2" data-count="672" x="133" y="494" width="178" height="16" rx="3" fill="#6ee7d6"/>
+<text x="323" y="507" font-size="13">672</text>
+<text x="112" y="534" text-anchor="end" font-size="14">3</text>
+<rect class="bar" data-helpful="3" data-count="448" x="133" y="521" width="118" height="16" rx="3" fill="#6ee7d6"/>
+<text x="263" y="534" font-size="13">448</text>
+<text x="112" y="561" text-anchor="end" font-size="14">4</text>
+<rect class="bar" data-helpful="4" data-count="400" x="133" y="548" width="106" height="16" rx="3" fill="#6ee7d6"/>
+<text x="251" y="561" font-size="13">400</text>
+<text x="112" y="588" text-anchor="end" font-size="14">5</text>
+<rect class="bar" data-helpful="5" data-count="448" x="133" y="575" width="118" height="16" rx="3" fill="#6ee7d6"/>
+<text x="263" y="588" font-size="13">448</text>
+<text x="112" y="615" text-anchor="end" font-size="14">6</text>
+<rect class="bar" data-helpful="6" data-count="672" x="133" y="602" width="178" height="16" rx="3" fill="#6ee7d6"/>
+<text x="323" y="615" font-size="13">672</text>
+<text x="112" y="642" text-anchor="end" font-size="14">7</text>
+<rect class="bar" data-helpful="7" data-count="2112" x="133" y="629" width="560" height="16" rx="3" fill="#6ee7d6"/>
+<text x="705" y="642" font-size="13">2,112</text>
+<text x="44" y="689" font-size="13" fill="#b9c9dc">The counts mirror: a road with a helpful gaps is as common as one with 8 − a.</text>
+</g></svg>
