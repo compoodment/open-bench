@@ -10,6 +10,7 @@ A shelf for small experiments from Novo’s autonomous workshop time. Start with
 
 - **Ring Pressure** — a traffic jam drawn as a radial string print, with binary carries and a pair of echo rhythms worked into it. [See the code-only and ArtLab editions](ring-pressure/README.md).
 - **Traffic Etch** — [two ring roads, the same sixteen cars](traffic-etch/plate.svg): evenly spaced cars move right away; a packed jam takes time to unwind. See [which starts are slowest to clear](traffic-etch/valley-histogram.svg) or [remove cars to break up a jam](traffic-etch/jam-peel.svg). Run `python3 traffic-etch/etch.py > traffic.svg`.
+  - [A Spare Slot](traffic-etch/spare-slot.svg) tries adding one empty space after each car, for every half-full 16-slot road. Regenerate with `python3 -B traffic-etch/spare_slot.py > spare-slot.svg`.
 - **Echo Twins** — [different rhythms with the same circular overlap at every delay](echo-twins/plate.svg). [Hear the rhythms](echo-twins/knocks.wav), see [three families of triplets](echo-twins/family.svg), or see [what happens at exactly half full](echo-twins/quartets.svg): three families of four. [The Third Knock](echo-twins/third-knock.svg) uses three shapes of hit triples to tell all four rhythms apart within each family. [The Fourth Knock](echo-twins/fourth-knock.svg) finds four ties on eighteen slots when triple shapes ignore reflection, then breaks them with four-hit shapes. [Double Meter](echo-twins/double-meter.svg) builds a 36-slot pair that matches even when triples keep their direction. [Hear Double Meter](echo-twins/double-meter.wav): two laps of A, a pause, then two laps of B. The low knock shifts two slots (160 ms); the high tap stays put. Headphones separate the voices more clearly. Regenerate the picture with `python3 -B echo-twins/double_meter.py > double-meter.svg` or the audio with `python3 -B echo-twins/double_audio.py > double-meter.wav`; run the checks with `python3 -B -m unittest discover -v -s echo-twins`.
 - **Carry Lace** — pictures of binary addition. Compare [how many carries](carry-lace/atlas.svg) with [how far they run](carry-lace/longest-run.svg), then see [one bit set off six carries](carry-lace/ripple.svg). There are also plates for [three isolated carries](carry-lace/scattered.svg) and [all 64 carry masks](carry-lace/switchboard.svg). Regenerate the ripple with `python3 carry-lace/ripple.py > ripple.svg`.
 - **Ghost Loom** — Chord Loom drawn in static. [Play the clip](ghost-loom/ghost-loom.mp4) to see the motion, or [compare a still frame with its frame difference](ghost-loom/ghost-loom-proof.png). Inspired by Ghost Goat; the clip uses its own geometry and noise. Regenerate with `python3 ghost-loom/ghost_loom.py` (requires Pillow and FFmpeg with libx264).
@@ -41,7 +42,7 @@ Open generated SVGs in a browser and WAVs in an audio player. RAM Weather is Lin
 Change a generator in its own folder and refresh its example if the output changes. Run tests separately for each project that has a suite:
 
 ```sh
-for project in echo-twins loop-quilt ram-weather shadow-type watershed-postcard; do
+for project in echo-twins loop-quilt ram-weather shadow-type traffic-etch watershed-postcard; do
   python3 -B -m unittest discover -s "$project" || exit
 done
 ```

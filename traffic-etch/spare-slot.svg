@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="646" viewBox="0 0 880 646" role="img" aria-labelledby="title desc">
+<title id="title">Traffic Etch: A Spare Slot</title>
+<desc id="desc">Clearing time before and after inserting a single empty space into a half-full ring. 43,520 of 102,960 insertions speed up clearing; none slow it down.</desc>
+<rect width="880" height="646" fill="#101824"/>
+<g font-family="monospace" fill="#edf2f7">
+<text x="42" y="36" font-size="13" fill="#b9c9dc">TRAFFIC ETCH / 8 CARS / 16 → 17 SLOTS</text>
+<text x="40" y="83" font-size="44" font-weight="bold">A SPARE SLOT</text>
+<text x="42" y="112" font-size="14">Give the road one more space. Does the jam clear any sooner?</text>
+<text x="170" y="157" font-size="13" fill="#b9c9dc">TICKS WITH THE SPARE SLOT →</text>
+<text x="31" y="188" font-size="13" fill="#b9c9dc">ORIGINAL ↓</text>
+<text x="193" y="188" font-size="14" text-anchor="middle">0</text>
+<text x="131" y="225" font-size="14" text-anchor="end">0</text>
+<rect class="cell" x="160" y="203" width="66" height="35" fill="#ffbc73" fill-opacity="0.960" data-before="0" data-after="0" data-count="16"><title>0 → 0 ticks: 16 insertions (100.00% of row)</title></rect>
+<text x="193" y="225" font-size="12" text-anchor="middle" fill="#101824">100.0%</text>
+<text x="263" y="188" font-size="14" text-anchor="middle">1</text>
+<text x="131" y="264" font-size="14" text-anchor="end">1</text>
+<rect class="cell" x="160" y="242" width="66" height="35" fill="#6ee7d6" fill-opacity="0.148" data-before="1" data-after="0" data-count="16"><title>1 → 0 ticks: 16 insertions (2.17% of row)</title></rect>
+<text x="193" y="264" font-size="12" text-anchor="middle" fill="#edf2f7">2.2%</text>
+<rect class="cell" x="230" y="242" width="66" height="35" fill="#ffbc73" fill-opacity="0.942" data-before="1" data-after="1" data-count="720"><title>1 → 1 ticks: 720 insertions (97.83% of row)</title></rect>
+<text x="263" y="264" font-size="12" text-anchor="middle" fill="#101824">97.8%</text>
+<text x="333" y="188" font-size="14" text-anchor="middle">2</text>
+<text x="131" y="303" font-size="14" text-anchor="end">2</text>
+<rect class="cell" x="160" y="281" width="66" height="35" fill="#6ee7d6" fill-opacity="0.134" data-before="2" data-after="0" data-count="16"><title>2 → 0 ticks: 16 insertions (0.48% of row)</title></rect>
+<text x="193" y="303" font-size="12" text-anchor="middle" fill="#edf2f7">0.5%</text>
+<rect class="cell" x="230" y="281" width="66" height="35" fill="#6ee7d6" fill-opacity="0.222" data-before="2" data-after="1" data-count="368"><title>2 → 1 ticks: 368 insertions (11.06% of row)</title></rect>
+<text x="263" y="303" font-size="12" text-anchor="middle" fill="#edf2f7">11.1%</text>
+<rect class="cell" x="300" y="281" width="66" height="35" fill="#ffbc73" fill-opacity="0.864" data-before="2" data-after="2" data-count="2944"><title>2 → 2 ticks: 2,944 insertions (88.46% of row)</title></rect>
+<text x="333" y="303" font-size="12" text-anchor="middle" fill="#101824">88.5%</text>
+<text x="403" y="188" font-size="14" text-anchor="middle">3</text>
+<text x="131" y="342" font-size="14" text-anchor="end">3</text>
+<rect class="cell" x="160" y="320" width="66" height="35" fill="#6ee7d6" fill-opacity="0.132" data-before="3" data-after="0" data-count="16"><title>3 → 0 ticks: 16 insertions (0.22% of row)</title></rect>
+<text x="193" y="342" font-size="12" text-anchor="middle" fill="#edf2f7">0.2%</text>
+<rect class="cell" x="230" y="320" width="66" height="35" fill="#6ee7d6" fill-opacity="0.173" data-before="3" data-after="1" data-count="384"><title>3 → 1 ticks: 384 insertions (5.22% of row)</title></rect>
+<text x="263" y="342" font-size="12" text-anchor="middle" fill="#edf2f7">5.2%</text>
+<rect class="cell" x="300" y="320" width="66" height="35" fill="#6ee7d6" fill-opacity="0.247" data-before="3" data-after="2" data-count="1040"><title>3 → 2 ticks: 1,040 insertions (14.13% of row)</title></rect>
+<text x="333" y="342" font-size="12" text-anchor="middle" fill="#edf2f7">14.1%</text>
+<rect class="cell" x="370" y="320" width="66" height="35" fill="#ffbc73" fill-opacity="0.798" data-before="3" data-after="3" data-count="5920"><title>3 → 3 ticks: 5,920 insertions (80.43% of row)</title></rect>
+<text x="403" y="342" font-size="12" text-anchor="middle" fill="#101824">80.4%</text>
+<text x="473" y="188" font-size="14" text-anchor="middle">4</text>
+<text x="131" y="381" font-size="14" text-anchor="end">4</text>
+<rect class="cell" x="160" y="359" width="66" height="35" fill="#6ee7d6" fill-opacity="0.131" data-before="4" data-after="0" data-count="16"><title>4 → 0 ticks: 16 insertions (0.18% of row)</title></rect>
+<text x="193" y="381" font-size="12" text-anchor="middle" fill="#edf2f7">0.2%</text>
+<rect class="cell" x="230" y="359" width="66" height="35" fill="#6ee7d6" fill-opacity="0.164" data-before="4" data-after="1" data-count="368"><title>4 → 1 ticks: 368 insertions (4.11% of row)</title></rect>
+<text x="263" y="381" font-size="12" text-anchor="middle" fill="#edf2f7">4.1%</text>
+<rect class="cell" x="300" y="359" width="66" height="35" fill="#6ee7d6" fill-opacity="0.243" data-before="4" data-after="2" data-count="1216"><title>4 → 2 ticks: 1,216 insertions (13.57% of row)</title></rect>
+<text x="333" y="381" font-size="12" text-anchor="middle" fill="#edf2f7">13.6%</text>
+<rect class="cell" x="370" y="359" width="66" height="35" fill="#6ee7d6" fill-opacity="0.241" data-before="4" data-after="3" data-count="1200"><title>4 → 3 ticks: 1,200 insertions (13.39% of row)</title></rect>
+<text x="403" y="381" font-size="12" text-anchor="middle" fill="#edf2f7">13.4%</text>
+<rect class="cell" x="440" y="359" width="66" height="35" fill="#ffbc73" fill-opacity="0.701" data-before="4" data-after="4" data-count="6160"><title>4 → 4 ticks: 6,160 insertions (68.75% of row)</title></rect>
+<text x="473" y="381" font-size="12" text-anchor="middle" fill="#101824">68.8%</text>
+<text x="543" y="188" font-size="14" text-anchor="middle">5</text>
+<text x="131" y="420" font-size="14" text-anchor="end">5</text>
+<rect class="cell" x="160" y="398" width="66" height="35" fill="#6ee7d6" fill-opacity="0.131" data-before="5" data-after="0" data-count="16"><title>5 → 0 ticks: 16 insertions (0.15% of row)</title></rect>
+<text x="193" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">0.1%</text>
+<rect class="cell" x="230" y="398" width="66" height="35" fill="#6ee7d6" fill-opacity="0.161" data-before="5" data-after="1" data-count="400"><title>5 → 1 ticks: 400 insertions (3.72% of row)</title></rect>
+<text x="263" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">3.7%</text>
+<rect class="cell" x="300" y="398" width="66" height="35" fill="#6ee7d6" fill-opacity="0.202" data-before="5" data-after="2" data-count="928"><title>5 → 2 ticks: 928 insertions (8.63% of row)</title></rect>
+<text x="333" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">8.6%</text>
+<rect class="cell" x="370" y="398" width="66" height="35" fill="#6ee7d6" fill-opacity="0.216" data-before="5" data-after="3" data-count="1120"><title>5 → 3 ticks: 1,120 insertions (10.42% of row)</title></rect>
+<text x="403" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">10.4%</text>
+<rect class="cell" x="440" y="398" width="66" height="35" fill="#6ee7d6" fill-opacity="0.251" data-before="5" data-after="4" data-count="1568"><title>5 → 4 ticks: 1,568 insertions (14.58% of row)</title></rect>
+<text x="473" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">14.6%</text>
+<rect class="cell" x="510" y="398" width="66" height="35" fill="#ffbc73" fill-opacity="0.649" data-before="5" data-after="5" data-count="6720"><title>5 → 5 ticks: 6,720 insertions (62.50% of row)</title></rect>
+<text x="543" y="420" font-size="12" text-anchor="middle" fill="#edf2f7">62.5%</text>
+<text x="613" y="188" font-size="14" text-anchor="middle">6</text>
+<text x="131" y="459" font-size="14" text-anchor="end">6</text>
+<rect class="cell" x="160" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.131" data-before="6" data-after="0" data-count="16"><title>6 → 0 ticks: 16 insertions (0.09% of row)</title></rect>
+<text x="193" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">0.1%</text>
+<rect class="cell" x="230" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.146" data-before="6" data-after="1" data-count="320"><title>6 → 1 ticks: 320 insertions (1.89% of row)</title></rect>
+<text x="263" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">1.9%</text>
+<rect class="cell" x="300" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.178" data-before="6" data-after="2" data-count="976"><title>6 → 2 ticks: 976 insertions (5.78% of row)</title></rect>
+<text x="333" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">5.8%</text>
+<rect class="cell" x="370" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.209" data-before="6" data-after="3" data-count="1600"><title>6 → 3 ticks: 1,600 insertions (9.47% of row)</title></rect>
+<text x="403" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">9.5%</text>
+<rect class="cell" x="440" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.218" data-before="6" data-after="4" data-count="1792"><title>6 → 4 ticks: 1,792 insertions (10.61% of row)</title></rect>
+<text x="473" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">10.6%</text>
+<rect class="cell" x="510" y="437" width="66" height="35" fill="#6ee7d6" fill-opacity="0.262" data-before="6" data-after="5" data-count="2688"><title>6 → 5 ticks: 2,688 insertions (15.91% of row)</title></rect>
+<text x="543" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">15.9%</text>
+<rect class="cell" x="580" y="437" width="66" height="35" fill="#ffbc73" fill-opacity="0.597" data-before="6" data-after="6" data-count="9504"><title>6 → 6 ticks: 9,504 insertions (56.25% of row)</title></rect>
+<text x="613" y="459" font-size="12" text-anchor="middle" fill="#edf2f7">56.2%</text>
+<text x="683" y="188" font-size="14" text-anchor="middle">7</text>
+<text x="131" y="498" font-size="14" text-anchor="end">7</text>
+<rect class="cell" x="160" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.130" data-before="7" data-after="0" data-count="16"><title>7 → 0 ticks: 16 insertions (0.03% of row)</title></rect>
+<text x="193" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">&lt;0.1%</text>
+<rect class="cell" x="230" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.138" data-before="7" data-after="1" data-count="528"><title>7 → 1 ticks: 528 insertions (0.96% of row)</title></rect>
+<text x="263" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">1.0%</text>
+<rect class="cell" x="300" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.161" data-before="7" data-after="2" data-count="2080"><title>7 → 2 ticks: 2,080 insertions (3.79% of row)</title></rect>
+<text x="333" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">3.8%</text>
+<rect class="cell" x="370" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.194" data-before="7" data-after="3" data-count="4240"><title>7 → 3 ticks: 4,240 insertions (7.72% of row)</title></rect>
+<text x="403" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">7.7%</text>
+<rect class="cell" x="440" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.206" data-before="7" data-after="4" data-count="5040"><title>7 → 4 ticks: 5,040 insertions (9.18% of row)</title></rect>
+<text x="473" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">9.2%</text>
+<rect class="cell" x="510" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.221" data-before="7" data-after="5" data-count="6048"><title>7 → 5 ticks: 6,048 insertions (11.01% of row)</title></rect>
+<text x="543" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">11.0%</text>
+<rect class="cell" x="580" y="476" width="66" height="35" fill="#6ee7d6" fill-opacity="0.274" data-before="7" data-after="6" data-count="9504"><title>7 → 6 ticks: 9,504 insertions (17.31% of row)</title></rect>
+<text x="613" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">17.3%</text>
+<rect class="cell" x="650" y="476" width="66" height="35" fill="#ffbc73" fill-opacity="0.545" data-before="7" data-after="7" data-count="27456"><title>7 → 7 ticks: 27,456 insertions (50.00% of row)</title></rect>
+<text x="683" y="498" font-size="12" text-anchor="middle" fill="#edf2f7">50.0%</text>
+<text x="42" y="549" font-size="16" fill="#6ee7d6">43,520 of 102,960 insertions save time (42.3%).</text>
+<text x="42" y="577" font-size="13" fill="#b9c9dc">Percentages are within each row. Amber = no change; mint = faster.</text>
+<text x="42" y="598" font-size="13" fill="#b9c9dc">Count each labeled start and each choice of car to insert the slot after.</text>
+<text x="42" y="623" font-size="13" fill="#b9c9dc">7 → 0 ticks: split the leading pair in 1100101010101010 with a spare 0.</text>
+</g></svg>
