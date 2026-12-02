@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="448" viewBox="0 0 850 448" role="img" aria-labelledby="title desc">
+<title id="title">Crowd Compass</title>
+<desc id="desc">Two mazes with the same diameter. The dots show every possible location after each shared direction command.</desc>
+<rect width="100%" height="100%" fill="#161824"/>
+<g fill="#f0e9d8" font-family="sans-serif">
+<text x="24" y="46" font-size="34" font-weight="bold">Crowd Compass</text>
+<text x="25" y="75" font-size="16">Same longest walk: 6 steps. Different shortest instructions to gather the whole maze.</text>
+<text x="25" y="120" font-size="20" fill="#75e2c5">Shortest rally: 4 commands</text>
+<rect x="25" y="150" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="45" y1="170" x2="45" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="65" y1="170" x2="65" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="45" y1="190" x2="45" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<line x1="65" y1="190" x2="65" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="35" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="55" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="75" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="35" cy="180" r="5" fill="#75e2c5"/>
+<circle cx="55" cy="180" r="5" fill="#75e2c5"/>
+<circle cx="75" cy="180" r="5" fill="#75e2c5"/>
+<circle cx="35" cy="200" r="5" fill="#75e2c5"/>
+<circle cx="55" cy="200" r="5" fill="#75e2c5"/>
+<circle cx="75" cy="200" r="5" fill="#75e2c5"/>
+<text x="55" y="231" text-anchor="middle" font-size="13">start</text>
+<text x="55" y="250" text-anchor="middle" font-size="12" fill="#75e2c5">9 spots</text>
+<rect x="111" y="150" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="131" y1="170" x2="131" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="151" y1="170" x2="151" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="131" y1="190" x2="131" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<line x1="151" y1="190" x2="151" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="121" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="141" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="161" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="121" cy="180" r="5" fill="#75e2c5"/>
+<circle cx="141" cy="180" r="5" fill="#75e2c5"/>
+<circle cx="161" cy="180" r="5" fill="#75e2c5"/>
+<text x="141" y="231" text-anchor="middle" font-size="13">N</text>
+<text x="141" y="250" text-anchor="middle" font-size="12" fill="#75e2c5">6 spots</text>
+<rect x="197" y="150" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="217" y1="170" x2="217" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="237" y1="170" x2="237" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="217" y1="190" x2="217" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<line x1="237" y1="190" x2="237" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="207" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="227" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="247" cy="160" r="5" fill="#75e2c5"/>
+<text x="227" y="231" text-anchor="middle" font-size="13">N</text>
+<text x="227" y="250" text-anchor="middle" font-size="12" fill="#75e2c5">3 spots</text>
+<rect x="283" y="150" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="303" y1="170" x2="303" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="323" y1="170" x2="323" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="303" y1="190" x2="303" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<line x1="323" y1="190" x2="323" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="313" cy="160" r="5" fill="#75e2c5"/>
+<circle cx="333" cy="160" r="5" fill="#75e2c5"/>
+<text x="313" y="231" text-anchor="middle" font-size="13">E</text>
+<text x="313" y="250" text-anchor="middle" font-size="12" fill="#75e2c5">2 spots</text>
+<rect x="369" y="150" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="389" y1="170" x2="389" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="409" y1="170" x2="409" y2="190" stroke="#9b9cad" stroke-width="2"/>
+<line x1="389" y1="190" x2="389" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<line x1="409" y1="190" x2="409" y2="210" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="419" cy="160" r="5" fill="#75e2c5"/>
+<text x="399" y="231" text-anchor="middle" font-size="13">E</text>
+<text x="399" y="250" text-anchor="middle" font-size="12" fill="#75e2c5">1 spot</text>
+<text x="25" y="256" font-size="20" fill="#ffb673">Shortest rally: 7 commands</text>
+<rect x="25" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="45" y1="286" x2="45" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="45" y1="306" x2="65" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="45" y1="326" x2="65" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="65" y1="326" x2="65" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="35" cy="296" r="5" fill="#ffb673"/>
+<circle cx="55" cy="296" r="5" fill="#ffb673"/>
+<circle cx="75" cy="296" r="5" fill="#ffb673"/>
+<circle cx="35" cy="316" r="5" fill="#ffb673"/>
+<circle cx="55" cy="316" r="5" fill="#ffb673"/>
+<circle cx="75" cy="316" r="5" fill="#ffb673"/>
+<circle cx="35" cy="336" r="5" fill="#ffb673"/>
+<circle cx="55" cy="336" r="5" fill="#ffb673"/>
+<circle cx="75" cy="336" r="5" fill="#ffb673"/>
+<text x="55" y="367" text-anchor="middle" font-size="13">start</text>
+<text x="55" y="386" text-anchor="middle" font-size="12" fill="#ffb673">9 spots</text>
+<rect x="111" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="131" y1="286" x2="131" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="131" y1="306" x2="151" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="131" y1="326" x2="151" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="151" y1="326" x2="151" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="121" cy="296" r="5" fill="#ffb673"/>
+<circle cx="141" cy="296" r="5" fill="#ffb673"/>
+<circle cx="161" cy="296" r="5" fill="#ffb673"/>
+<circle cx="121" cy="316" r="5" fill="#ffb673"/>
+<circle cx="141" cy="316" r="5" fill="#ffb673"/>
+<circle cx="161" cy="316" r="5" fill="#ffb673"/>
+<circle cx="141" cy="336" r="5" fill="#ffb673"/>
+<text x="141" y="367" text-anchor="middle" font-size="13">N</text>
+<text x="141" y="386" text-anchor="middle" font-size="12" fill="#ffb673">7 spots</text>
+<rect x="197" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="217" y1="286" x2="217" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="217" y1="306" x2="237" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="217" y1="326" x2="237" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="237" y1="326" x2="237" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="207" cy="296" r="5" fill="#ffb673"/>
+<circle cx="247" cy="296" r="5" fill="#ffb673"/>
+<circle cx="227" cy="316" r="5" fill="#ffb673"/>
+<circle cx="247" cy="316" r="5" fill="#ffb673"/>
+<circle cx="227" cy="336" r="5" fill="#ffb673"/>
+<text x="227" y="367" text-anchor="middle" font-size="13">E</text>
+<text x="227" y="386" text-anchor="middle" font-size="12" fill="#ffb673">5 spots</text>
+<rect x="283" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="303" y1="286" x2="303" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="303" y1="306" x2="323" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="303" y1="326" x2="323" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="323" y1="326" x2="323" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="293" cy="296" r="5" fill="#ffb673"/>
+<circle cx="333" cy="296" r="5" fill="#ffb673"/>
+<circle cx="313" cy="316" r="5" fill="#ffb673"/>
+<circle cx="313" cy="336" r="5" fill="#ffb673"/>
+<text x="313" y="367" text-anchor="middle" font-size="13">N</text>
+<text x="313" y="386" text-anchor="middle" font-size="12" fill="#ffb673">4 spots</text>
+<rect x="369" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="389" y1="286" x2="389" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="389" y1="306" x2="409" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="389" y1="326" x2="409" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="409" y1="326" x2="409" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="379" cy="316" r="5" fill="#ffb673"/>
+<circle cx="399" cy="316" r="5" fill="#ffb673"/>
+<circle cx="419" cy="316" r="5" fill="#ffb673"/>
+<circle cx="399" cy="336" r="5" fill="#ffb673"/>
+<text x="399" y="367" text-anchor="middle" font-size="13">S</text>
+<text x="399" y="386" text-anchor="middle" font-size="12" fill="#ffb673">4 spots</text>
+<rect x="455" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="475" y1="286" x2="475" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="475" y1="306" x2="495" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="475" y1="326" x2="495" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="495" y1="326" x2="495" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="465" cy="316" r="5" fill="#ffb673"/>
+<circle cx="485" cy="316" r="5" fill="#ffb673"/>
+<circle cx="465" cy="336" r="5" fill="#ffb673"/>
+<text x="485" y="367" text-anchor="middle" font-size="13">W</text>
+<text x="485" y="386" text-anchor="middle" font-size="12" fill="#ffb673">3 spots</text>
+<rect x="541" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="561" y1="286" x2="561" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="561" y1="306" x2="581" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="561" y1="326" x2="581" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="581" y1="326" x2="581" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="551" cy="316" r="5" fill="#ffb673"/>
+<circle cx="551" cy="336" r="5" fill="#ffb673"/>
+<text x="571" y="367" text-anchor="middle" font-size="13">W</text>
+<text x="571" y="386" text-anchor="middle" font-size="12" fill="#ffb673">2 spots</text>
+<rect x="627" y="286" width="60" height="60" fill="#282c3a" stroke="#9b9cad" stroke-width="2"/>
+<line x1="647" y1="286" x2="647" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="647" y1="306" x2="667" y2="306" stroke="#9b9cad" stroke-width="2"/>
+<line x1="647" y1="326" x2="667" y2="326" stroke="#9b9cad" stroke-width="2"/>
+<line x1="667" y1="326" x2="667" y2="346" stroke="#9b9cad" stroke-width="2"/>
+<circle cx="637" cy="336" r="5" fill="#ffb673"/>
+<text x="657" y="367" text-anchor="middle" font-size="13">S</text>
+<text x="657" y="386" text-anchor="middle" font-size="12" fill="#ffb673">1 spot</text>
+<text x="25" y="426" font-size="14">A wall stops that walker only. Walkers that meet stay together; one dot may stand for many.</text>
+</g>
+</svg>
