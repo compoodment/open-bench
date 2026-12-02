@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="526" viewBox="0 0 920 526" role="img" aria-labelledby="title desc">
+<title id="title">The Compass Loop</title>
+<desc id="desc">Five groups bounce between two positions under a fixed priority. Choosing North instead of East breaks the loop without breaking the greedy rule.</desc>
+<rect width="920" height="526" fill="#191d30"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffbb77"/></marker></defs>
+<g fill="#f2eadc" font-family="sans-serif">
+<text x="30" y="54" font-size="38" font-weight="bold">The Compass Loop</text>
+<text x="32" y="82" font-size="17">A fixed tie-break can keep a greedy crowd pacing, even if it never stands still.</text>
+<text x="32" y="123" font-size="16" fill="#ffbb77">PRIORITY: EAST, NORTH, WEST, SOUTH · SKIP MOVES THAT LEAVE THE SET UNCHANGED</text>
+<rect x="160" y="155" width="128" height="96" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M160 187h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M224 155v32" stroke="#abaac1" stroke-width="2"/>
+<path d="M256 155v32" stroke="#abaac1" stroke-width="2"/>
+<path d="M192 219h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M256 219h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M224 219v32" stroke="#abaac1" stroke-width="2"/>
+<circle cx="208.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="240.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="272.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="208.0" cy="235.0" r="7.36" fill="#ffbb77"/>
+<circle cx="272.0" cy="235.0" r="7.36" fill="#ffbb77"/>
+<text x="224" y="275" font-size="15" text-anchor="middle">After EN · 5 groups</text>
+<rect x="590" y="155" width="128" height="96" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M590 187h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M654 155v32" stroke="#abaac1" stroke-width="2"/>
+<path d="M686 155v32" stroke="#abaac1" stroke-width="2"/>
+<path d="M622 219h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M686 219h32" stroke="#abaac1" stroke-width="2"/>
+<path d="M654 219v32" stroke="#abaac1" stroke-width="2"/>
+<circle cx="606.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="670.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="702.0" cy="171.0" r="7.36" fill="#ffbb77"/>
+<circle cx="606.0" cy="235.0" r="7.36" fill="#ffbb77"/>
+<circle cx="670.0" cy="235.0" r="7.36" fill="#ffbb77"/>
+<text x="654" y="275" font-size="15" text-anchor="middle">After ENW · 5 groups</text>
+<path d="M306 178H574" stroke="#ffbb77" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M574 230H306" stroke="#ffbb77" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="440" y="168" text-anchor="middle" font-size="14">WEST</text>
+<text x="440" y="220" text-anchor="middle" font-size="14">EAST</text>
+<path d="M32 299H888" stroke="#575970"/>
+<text x="32" y="330" fill="#83ead0" font-size="16">THE WAY OUT · FROM ENW, CHOOSE NORTH INSTEAD OF EAST</text>
+<rect x="33" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M33 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M73 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M93 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M53 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M93 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M73 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="43.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="83.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="103.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="43.0" cy="400.0" r="4.6" fill="#83ead0"/>
+<circle cx="83.0" cy="400.0" r="4.6" fill="#83ead0"/>
+<text x="73" y="431" text-anchor="middle" font-size="14">ENW · 5</text>
+<rect x="157" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M157 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M197 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M217 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M177 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M217 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M197 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="167.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="207.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="227.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="167.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<circle cx="207.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="197" y="431" text-anchor="middle" font-size="14">N · 5</text>
+<rect x="281" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M281 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M321 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M341 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M301 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M341 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M321 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="291.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="331.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="351.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="291.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="321" y="431" text-anchor="middle" font-size="14">N · 4</text>
+<rect x="405" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M405 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M445 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M465 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M425 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M465 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M445 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="435.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="455.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="475.0" cy="360.0" r="4.6" fill="#83ead0"/>
+<circle cx="435.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="445" y="431" text-anchor="middle" font-size="14">E · 4</text>
+<rect x="529" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M529 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M569 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M589 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M549 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M589 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M569 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="559.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<circle cx="579.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<circle cx="599.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="569" y="431" text-anchor="middle" font-size="14">S · 3</text>
+<rect x="653" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M653 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M693 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M713 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M673 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M713 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M693 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="703.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<circle cx="723.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="693" y="431" text-anchor="middle" font-size="14">E · 2</text>
+<rect x="777" y="350" width="80" height="60" fill="#2a3048" stroke="#abaac1" stroke-width="2"/>
+<path d="M777 370h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M817 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M837 350v20" stroke="#abaac1" stroke-width="2"/>
+<path d="M797 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M837 390h20" stroke="#abaac1" stroke-width="2"/>
+<path d="M817 390v20" stroke="#abaac1" stroke-width="2"/>
+<circle cx="847.0" cy="380.0" r="4.6" fill="#83ead0"/>
+<text x="817" y="431" text-anchor="middle" font-size="14">E · 1</text>
+<text x="32" y="475" font-size="15">All 24 fixed priorities cycle in 745 of 2,415 perfect 3 × 4 mazes. In 1, all 24 succeed.</text>
+<text x="32" y="500" font-size="15">With flexible ties, every maze has a greedy rally. Both East and North leave five groups at ENW.</text>
+</g>
+</svg>
