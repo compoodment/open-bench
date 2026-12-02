@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="546" viewBox="0 0 720 546" role="img" aria-labelledby="title desc">
+<title id="title">The Long Walk</title>
+<desc id="desc">The same maze with two different doors open. The left door saves the most steps across all cell pairs; the right door makes the longest shortest path as short as possible. Each panel traces one of its longest shortest paths.</desc>
+<rect width="720" height="546" fill="#101b26"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="36" font-size="13" fill="#62dbc4" text-anchor="start">OPEN BENCH / MAZE STUDY</text>
+<text x="38" y="82" font-size="38" fill="#f0eee3" text-anchor="start">The Long Walk</text>
+<text x="38" y="116" font-size="20" fill="#a8bbca" text-anchor="start">One door. Two ways to make the maze smaller.</text>
+<text x="38" y="145" font-size="15" fill="#a8bbca" text-anchor="start">For each pair of cells, take the shortest route.</text>
+<text x="38" y="168" font-size="15" fill="#a8bbca" text-anchor="start">Before either door opens, the longest of those routes takes 11 steps.</text>
+<text x="38" y="188" font-size="22" fill="#ffcb75" text-anchor="start">Save the most steps</text>
+<rect x="38" y="204" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="98" y1="264" x2="158" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="158" y1="264" x2="176" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="200" y1="264" x2="218" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="188" y1="255" x2="188" y2="273" stroke="#ffcb75" stroke-width="6" id="total-door" stroke-linecap="round"/>
+<line x1="218" y1="264" x2="278" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="98" y1="264" x2="98" y2="324" stroke="#5d7487" stroke-width="3" />
+<line x1="218" y1="264" x2="218" y2="324" stroke="#5d7487" stroke-width="3" />
+<line x1="158" y1="324" x2="158" y2="384" stroke="#5d7487" stroke-width="3" />
+<polyline id="total-walk" points="68,294 68,234 128,234 188,234 188,294 188,354 248,354 248,294" fill="none" stroke="#ffcb75" stroke-width="4" stroke-linejoin="round"><title>One longest walk, 7 steps</title></polyline>
+<circle id="total-end-0" cx="68" cy="294" r="7" fill="#ffcb75"/>
+<circle id="total-end-1" cx="248" cy="294" r="7" fill="#ffcb75"/>
+<text x="38" y="424" font-size="19" fill="#f0eee3" text-anchor="start">86 steps saved in total</text>
+<text x="38" y="454" font-size="17" fill="#ffcb75" text-anchor="start">7 steps on the longest walk</text>
+<text x="382" y="188" font-size="22" fill="#62dbc4" text-anchor="start">Shorten the longest walk</text>
+<rect x="382" y="204" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="442" y1="264" x2="502" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="502" y1="264" x2="562" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="562" y1="264" x2="580" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="604" y1="264" x2="622" y2="264" stroke="#5d7487" stroke-width="3" />
+<line x1="592" y1="255" x2="592" y2="273" stroke="#62dbc4" stroke-width="6" id="longest-door" stroke-linecap="round"/>
+<line x1="442" y1="264" x2="442" y2="324" stroke="#5d7487" stroke-width="3" />
+<line x1="562" y1="264" x2="562" y2="324" stroke="#5d7487" stroke-width="3" />
+<line x1="502" y1="324" x2="502" y2="384" stroke="#5d7487" stroke-width="3" />
+<polyline id="longest-walk" points="412,234 472,234 532,234 592,234 592,294 592,354 532,354" fill="none" stroke="#62dbc4" stroke-width="4" stroke-linejoin="round"><title>One longest walk, 6 steps</title></polyline>
+<circle id="longest-end-0" cx="412" cy="234" r="7" fill="#62dbc4"/>
+<circle id="longest-end-1" cx="532" cy="354" r="7" fill="#62dbc4"/>
+<text x="382" y="424" font-size="19" fill="#f0eee3" text-anchor="start">70 steps saved in total</text>
+<text x="382" y="454" font-size="17" fill="#62dbc4" text-anchor="start">6 steps on the longest walk</text>
+<text x="38" y="493" font-size="17" fill="#f0eee3" text-anchor="start">In 44 of 2,415 mazes, no one door is best at both.</text>
+<text x="38" y="520" font-size="15" fill="#a8bbca" text-anchor="start">In 76 more, some doors tied for total savings miss the shortest longest walk.</text>
+</g></svg>
