@@ -12,29 +12,29 @@ def domino(a, b):
     return (min(a, b), max(a, b))
 
 
-def tilings():
+def tilings(rows=ROWS, cols=COLS):
     def fill(uncovered, placed):
         if not uncovered:
             yield frozenset(placed)
             return
         a = min(uncovered)
-        candidates = [a + COLS]
-        if a % COLS != COLS - 1:
+        candidates = [a + cols]
+        if a % cols != cols - 1:
             candidates.append(a + 1)
         for b in candidates:
             if b in uncovered:
                 yield from fill(uncovered - {a, b}, placed + [domino(a, b)])
 
-    return tuple(fill(set(range(N)), []))
+    return tuple(fill(set(range(rows * cols)), []))
 
 
-def graph(boards):
+def graph(boards, rows=ROWS, cols=COLS):
     indexes = {board: i for i, board in enumerate(boards)}
     swaps = []
-    for r in range(ROWS - 1):
-        for c in range(COLS - 1):
-            a = r * COLS + c
-            b, d = a + 1, a + COLS
+    for r in range(rows - 1):
+        for c in range(cols - 1):
+            a = r * cols + c
+            b, d = a + 1, a + cols
             e = d + 1
             h, v = frozenset(((a, b), (d, e))), frozenset(((a, d), (b, e)))
             swaps.extend(((h, v), (v, h)))

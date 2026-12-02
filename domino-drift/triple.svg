@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="515" viewBox="0 0 900 515" role="img" aria-labelledby="title desc">
+<title id="title">Triple Encore</title>
+<desc id="desc">The center of a 6 by 6 domino board flips first and last on every shortest route between these tilings. A histogram shows when its middle flip occurs.</desc>
+<style>text{font-family:monospace}</style>
+<rect width="900" height="515" fill="#151a24"/>
+<text x="32" y="54" font-size="38" fill="#f3eddf" text-anchor="start">TRIPLE ENCORE</text>
+<text x="32" y="83" font-size="16" fill="#bdc6d6" text-anchor="start">First move. Last move. Somewhere in between.</text>
+<text x="32" y="123" font-size="13" fill="#bdc6d6" text-anchor="start">START</text>
+<rect x="32" y="134" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="66" y="134" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="100" y="134" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="32" y="151" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="49" y="151" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="83" y="151" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="117" y="151" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="49" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="66" y="168" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="100" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="32" y="185" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="66" y="185" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="117" y="185" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="49" y="202" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="83" y="202" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="32" y="219" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="66" y="219" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="100" y="219" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="65" y="167" width="34" height="34" rx="4" fill="none" stroke="#ffc280" stroke-width="2"/>
+<text x="170" y="123" font-size="13" fill="#bdc6d6" text-anchor="start">TARGET</text>
+<rect x="170" y="134" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="187" y="134" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="221" y="134" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="255" y="134" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="187" y="151" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="204" y="151" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="238" y="151" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="170" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="204" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="221" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="255" y="168" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="187" y="185" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="238" y="185" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="170" y="202" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="204" y="202" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="255" y="202" width="15" height="32" rx="3" fill="#8294ab"/>
+<rect x="187" y="219" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="221" y="219" width="32" height="15" rx="3" fill="#8294ab"/>
+<rect x="203" y="167" width="34" height="34" rx="4" fill="none" stroke="#ffc280" stroke-width="2"/>
+<text x="316" y="123" font-size="13" fill="#bdc6d6" text-anchor="start">FLIPS BY SQUARE</text>
+<rect x="316" y="134" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="325" y="148" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="337" y="134" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="346" y="148" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="358" y="134" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="367" y="148" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="379" y="134" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="388" y="148" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="400" y="134" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="409" y="148" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="316" y="155" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="325" y="169" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="337" y="155" width="19" height="19" rx="3" fill="#306479"/>
+<text x="346" y="169" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="358" y="155" width="19" height="19" rx="3" fill="#306479"/>
+<text x="367" y="169" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="379" y="155" width="19" height="19" rx="3" fill="#306479"/>
+<text x="388" y="169" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="400" y="155" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="409" y="169" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="316" y="176" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="325" y="190" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="337" y="176" width="19" height="19" rx="3" fill="#306479"/>
+<text x="346" y="190" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="358" y="176" width="19" height="19" rx="3" fill="#ffc280"/>
+<text x="367" y="190" font-size="12" fill="#151a24" text-anchor="middle">3</text>
+<rect x="379" y="176" width="19" height="19" rx="3" fill="#306479"/>
+<text x="388" y="190" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="400" y="176" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="409" y="190" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="316" y="197" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="325" y="211" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="337" y="197" width="19" height="19" rx="3" fill="#306479"/>
+<text x="346" y="211" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="358" y="197" width="19" height="19" rx="3" fill="#306479"/>
+<text x="367" y="211" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="379" y="197" width="19" height="19" rx="3" fill="#306479"/>
+<text x="388" y="211" font-size="12" fill="#f3eddf" text-anchor="middle">2</text>
+<rect x="400" y="197" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="409" y="211" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="316" y="218" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="325" y="232" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="337" y="218" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="346" y="232" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="358" y="218" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="367" y="232" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="379" y="218" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="388" y="232" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<rect x="400" y="218" width="19" height="19" rx="3" fill="#35445e"/>
+<text x="409" y="232" font-size="12" fill="#f3eddf" text-anchor="middle">1</text>
+<text x="463" y="168" font-size="20" fill="#f3eddf" text-anchor="start">35 flips on every shortest route</text>
+<text x="463" y="199" font-size="27" fill="#ffc280" text-anchor="start">3,939,379,126,004,565,832</text>
+<text x="463" y="222" font-size="14" fill="#bdc6d6" text-anchor="start">shortest routes between these tilings</text>
+<path d="M32 261H868 M32 434H868" stroke="#35445e"/>
+<text x="32" y="291" font-size="17" fill="#f3eddf" text-anchor="start">WHEN DOES THE CENTER FLIP AGAIN?</text>
+<text x="868" y="291" font-size="13" fill="#bdc6d6" text-anchor="end">MIDDLE VISIT / STEP</text>
+<g class="bar" data-step="10" data-routes="10062096140424768"><title>Steps 1, 10, 35: 10,062,096,140,424,768 shortest routes</title>
+<rect x="42" y="432" width="32" height="2" rx="3" fill="#73d9c8"/>
+<text x="58" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">10</text>
+</g>
+<g class="bar" data-step="11" data-routes="40324407099156704"><title>Steps 1, 11, 35: 40,324,407,099,156,704 shortest routes</title>
+<rect x="91" y="424" width="32" height="10" rx="3" fill="#73d9c8"/>
+<text x="107" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">11</text>
+</g>
+<g class="bar" data-step="12" data-routes="93731103435281952"><title>Steps 1, 12, 35: 93,731,103,435,281,952 shortest routes</title>
+<rect x="140" y="411" width="32" height="23" rx="3" fill="#73d9c8"/>
+<text x="156" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">12</text>
+</g>
+<g class="bar" data-step="13" data-routes="166265685886753928"><title>Steps 1, 13, 35: 166,265,685,886,753,928 shortest routes</title>
+<rect x="189" y="393" width="32" height="41" rx="3" fill="#73d9c8"/>
+<text x="205" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">13</text>
+</g>
+<g class="bar" data-step="14" data-routes="249180317195448224"><title>Steps 1, 14, 35: 249,180,317,195,448,224 shortest routes</title>
+<rect x="238" y="373" width="32" height="61" rx="3" fill="#73d9c8"/>
+<text x="254" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">14</text>
+</g>
+<g class="bar" data-step="15" data-routes="331161395187577352"><title>Steps 1, 15, 35: 331,161,395,187,577,352 shortest routes</title>
+<rect x="287" y="352" width="32" height="82" rx="3" fill="#73d9c8"/>
+<text x="303" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">15</text>
+</g>
+<g class="bar" data-step="16" data-routes="400481534970361424"><title>Steps 1, 16, 35: 400,481,534,970,361,424 shortest routes</title>
+<rect x="336" y="335" width="32" height="99" rx="3" fill="#73d9c8"/>
+<text x="352" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">16</text>
+</g>
+<g class="bar" data-step="17" data-routes="446878920894819960"><title>Steps 1, 17, 35: 446,878,920,894,819,960 shortest routes</title>
+<rect x="385" y="324" width="32" height="110" rx="3" fill="#73d9c8"/>
+<text x="401" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">17</text>
+</g>
+<g class="bar" data-step="18" data-routes="463208204384917208"><title>Steps 1, 18, 35: 463,208,204,384,917,208 shortest routes</title>
+<rect x="434" y="320" width="32" height="114" rx="3" fill="#ffc280"/>
+<text x="450" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">18</text>
+</g>
+<g class="bar" data-step="19" data-routes="446878920894819960"><title>Steps 1, 19, 35: 446,878,920,894,819,960 shortest routes</title>
+<rect x="483" y="324" width="32" height="110" rx="3" fill="#73d9c8"/>
+<text x="499" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">19</text>
+</g>
+<g class="bar" data-step="20" data-routes="400481534970361424"><title>Steps 1, 20, 35: 400,481,534,970,361,424 shortest routes</title>
+<rect x="532" y="335" width="32" height="99" rx="3" fill="#73d9c8"/>
+<text x="548" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">20</text>
+</g>
+<g class="bar" data-step="21" data-routes="331161395187577352"><title>Steps 1, 21, 35: 331,161,395,187,577,352 shortest routes</title>
+<rect x="581" y="352" width="32" height="82" rx="3" fill="#73d9c8"/>
+<text x="597" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">21</text>
+</g>
+<g class="bar" data-step="22" data-routes="249180317195448224"><title>Steps 1, 22, 35: 249,180,317,195,448,224 shortest routes</title>
+<rect x="630" y="373" width="32" height="61" rx="3" fill="#73d9c8"/>
+<text x="646" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">22</text>
+</g>
+<g class="bar" data-step="23" data-routes="166265685886753928"><title>Steps 1, 23, 35: 166,265,685,886,753,928 shortest routes</title>
+<rect x="679" y="393" width="32" height="41" rx="3" fill="#73d9c8"/>
+<text x="695" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">23</text>
+</g>
+<g class="bar" data-step="24" data-routes="93731103435281952"><title>Steps 1, 24, 35: 93,731,103,435,281,952 shortest routes</title>
+<rect x="728" y="411" width="32" height="23" rx="3" fill="#73d9c8"/>
+<text x="744" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">24</text>
+</g>
+<g class="bar" data-step="25" data-routes="40324407099156704"><title>Steps 1, 25, 35: 40,324,407,099,156,704 shortest routes</title>
+<rect x="777" y="424" width="32" height="10" rx="3" fill="#73d9c8"/>
+<text x="793" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">25</text>
+</g>
+<g class="bar" data-step="26" data-routes="10062096140424768"><title>Steps 1, 26, 35: 10,062,096,140,424,768 shortest routes</title>
+<rect x="826" y="432" width="32" height="2" rx="3" fill="#73d9c8"/>
+<text x="842" y="455" font-size="13" fill="#f3eddf" text-anchor="middle">26</text>
+</g>
+<text x="32" y="489" font-size="14" fill="#bdc6d6" text-anchor="start">Gold square: fixed at steps 1 and 35. Hover any bar for its route count.</text>
+</svg>
