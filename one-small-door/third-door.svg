@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="714" viewBox="0 0 660 714" role="img" aria-labelledby="title desc">
+<title id="title">The Third Door</title>
+<desc id="desc">The same start and finish in four versions of a maze. Closing A, B, or C gives trips of 7, 7, or 7 steps. Opening all three shortens the trip to 3 steps.</desc>
+<rect width="660" height="714" fill="#101b26"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="36" font-size="13" fill="#62dbc4" text-anchor="start">OPEN BENCH / MAZE STUDY</text>
+<text x="36" y="82" font-size="38" fill="#f0eee3" text-anchor="start">The Third Door</text>
+<text x="36" y="115" font-size="18" fill="#a8bbca" text-anchor="start">Close any one of these three doors and the shortcut disappears.</text>
+<text x="36" y="153" font-size="17" fill="#a8bbca" text-anchor="start">Leave door A closed · 7 steps</text>
+<rect x="36" y="168" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="96" y1="228" x2="96" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="228" x2="156" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="216" y1="228" x2="216" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="96" y1="288" x2="96" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="288" x2="156" y2="306" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="330" x2="156" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="147" y1="318" x2="165" y2="318" stroke="#ffcb75" stroke-width="6" id="p0-door-0" stroke-linecap="round"/>
+<line x1="216" y1="288" x2="216" y2="306" stroke="#5d7487" stroke-width="3" />
+<line x1="216" y1="330" x2="216" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="207" y1="318" x2="225" y2="318" stroke="#ffcb75" stroke-width="6" id="p0-door-1" stroke-linecap="round"/>
+<line x1="66" y1="318" x2="66" y2="258" stroke="#62dbc4" stroke-width="4" id="p0-step-0" stroke-linecap="round"/>
+<line x1="66" y1="258" x2="66" y2="198" stroke="#62dbc4" stroke-width="4" id="p0-step-1" stroke-linecap="round"/>
+<line x1="66" y1="198" x2="126" y2="198" stroke="#62dbc4" stroke-width="4" id="p0-step-2" stroke-linecap="round"/>
+<line x1="126" y1="198" x2="186" y2="198" stroke="#62dbc4" stroke-width="4" id="p0-step-3" stroke-linecap="round"/>
+<line x1="186" y1="198" x2="246" y2="198" stroke="#62dbc4" stroke-width="4" id="p0-step-4" stroke-linecap="round"/>
+<line x1="246" y1="198" x2="246" y2="258" stroke="#62dbc4" stroke-width="4" id="p0-step-5" stroke-linecap="round"/>
+<line x1="246" y1="258" x2="246" y2="318" stroke="#62dbc4" stroke-width="4" id="p0-step-6" stroke-linecap="round"/>
+<circle cx="66" cy="318" r="12" fill="#62dbc4"/>
+<text x="66" y="323" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="246" cy="318" r="12" fill="#62dbc4"/>
+<text x="246" y="323" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="109" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">A</text>
+<text x="169" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">B</text>
+<text x="229" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">C</text>
+<text x="384" y="153" font-size="17" fill="#a8bbca" text-anchor="start">Leave door B closed · 7 steps</text>
+<rect x="384" y="168" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="444" y1="228" x2="444" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="504" y1="228" x2="504" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="564" y1="228" x2="564" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="288" x2="444" y2="306" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="330" x2="444" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="435" y1="318" x2="453" y2="318" stroke="#ffcb75" stroke-width="6" id="p1-door-0" stroke-linecap="round"/>
+<line x1="504" y1="288" x2="504" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="564" y1="288" x2="564" y2="306" stroke="#5d7487" stroke-width="3" />
+<line x1="564" y1="330" x2="564" y2="348" stroke="#5d7487" stroke-width="3" />
+<line x1="555" y1="318" x2="573" y2="318" stroke="#ffcb75" stroke-width="6" id="p1-door-1" stroke-linecap="round"/>
+<line x1="414" y1="318" x2="414" y2="258" stroke="#62dbc4" stroke-width="4" id="p1-step-0" stroke-linecap="round"/>
+<line x1="414" y1="258" x2="414" y2="198" stroke="#62dbc4" stroke-width="4" id="p1-step-1" stroke-linecap="round"/>
+<line x1="414" y1="198" x2="474" y2="198" stroke="#62dbc4" stroke-width="4" id="p1-step-2" stroke-linecap="round"/>
+<line x1="474" y1="198" x2="534" y2="198" stroke="#62dbc4" stroke-width="4" id="p1-step-3" stroke-linecap="round"/>
+<line x1="534" y1="198" x2="594" y2="198" stroke="#62dbc4" stroke-width="4" id="p1-step-4" stroke-linecap="round"/>
+<line x1="594" y1="198" x2="594" y2="258" stroke="#62dbc4" stroke-width="4" id="p1-step-5" stroke-linecap="round"/>
+<line x1="594" y1="258" x2="594" y2="318" stroke="#62dbc4" stroke-width="4" id="p1-step-6" stroke-linecap="round"/>
+<circle cx="414" cy="318" r="12" fill="#62dbc4"/>
+<text x="414" y="323" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="594" cy="318" r="12" fill="#62dbc4"/>
+<text x="594" y="323" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="457" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">A</text>
+<text x="517" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">B</text>
+<text x="577" y="305" font-size="13" fill="#ffcb75" text-anchor="middle">C</text>
+<text x="36" y="395" font-size="17" fill="#a8bbca" text-anchor="start">Leave door C closed · 7 steps</text>
+<rect x="36" y="410" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="96" y1="470" x2="96" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="470" x2="156" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="216" y1="470" x2="216" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="96" y1="530" x2="96" y2="548" stroke="#5d7487" stroke-width="3" />
+<line x1="96" y1="572" x2="96" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="87" y1="560" x2="105" y2="560" stroke="#ffcb75" stroke-width="6" id="p2-door-0" stroke-linecap="round"/>
+<line x1="156" y1="530" x2="156" y2="548" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="572" x2="156" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="147" y1="560" x2="165" y2="560" stroke="#ffcb75" stroke-width="6" id="p2-door-1" stroke-linecap="round"/>
+<line x1="216" y1="530" x2="216" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="66" y1="560" x2="66" y2="500" stroke="#62dbc4" stroke-width="4" id="p2-step-0" stroke-linecap="round"/>
+<line x1="66" y1="500" x2="66" y2="440" stroke="#62dbc4" stroke-width="4" id="p2-step-1" stroke-linecap="round"/>
+<line x1="66" y1="440" x2="126" y2="440" stroke="#62dbc4" stroke-width="4" id="p2-step-2" stroke-linecap="round"/>
+<line x1="126" y1="440" x2="186" y2="440" stroke="#62dbc4" stroke-width="4" id="p2-step-3" stroke-linecap="round"/>
+<line x1="186" y1="440" x2="246" y2="440" stroke="#62dbc4" stroke-width="4" id="p2-step-4" stroke-linecap="round"/>
+<line x1="246" y1="440" x2="246" y2="500" stroke="#62dbc4" stroke-width="4" id="p2-step-5" stroke-linecap="round"/>
+<line x1="246" y1="500" x2="246" y2="560" stroke="#62dbc4" stroke-width="4" id="p2-step-6" stroke-linecap="round"/>
+<circle cx="66" cy="560" r="12" fill="#62dbc4"/>
+<text x="66" y="565" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="246" cy="560" r="12" fill="#62dbc4"/>
+<text x="246" y="565" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="109" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">A</text>
+<text x="169" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">B</text>
+<text x="229" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">C</text>
+<text x="384" y="395" font-size="17" fill="#62dbc4" text-anchor="start">Open all three · 3 steps</text>
+<rect x="384" y="410" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="444" y1="470" x2="444" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="504" y1="470" x2="504" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="564" y1="470" x2="564" y2="530" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="530" x2="444" y2="548" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="572" x2="444" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="435" y1="560" x2="453" y2="560" stroke="#ffcb75" stroke-width="6" id="p3-door-0" stroke-linecap="round"/>
+<line x1="504" y1="530" x2="504" y2="548" stroke="#5d7487" stroke-width="3" />
+<line x1="504" y1="572" x2="504" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="495" y1="560" x2="513" y2="560" stroke="#ffcb75" stroke-width="6" id="p3-door-1" stroke-linecap="round"/>
+<line x1="564" y1="530" x2="564" y2="548" stroke="#5d7487" stroke-width="3" />
+<line x1="564" y1="572" x2="564" y2="590" stroke="#5d7487" stroke-width="3" />
+<line x1="555" y1="560" x2="573" y2="560" stroke="#ffcb75" stroke-width="6" id="p3-door-2" stroke-linecap="round"/>
+<line x1="414" y1="560" x2="474" y2="560" stroke="#ffcb75" stroke-width="4" id="p3-step-0" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="474" y1="560" x2="534" y2="560" stroke="#ffcb75" stroke-width="4" id="p3-step-1" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="534" y1="560" x2="594" y2="560" stroke="#ffcb75" stroke-width="4" id="p3-step-2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="414" cy="560" r="12" fill="#62dbc4"/>
+<text x="414" y="565" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="594" cy="560" r="12" fill="#62dbc4"/>
+<text x="594" y="565" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="457" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">A</text>
+<text x="517" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">B</text>
+<text x="577" y="547" font-size="13" fill="#ffcb75" text-anchor="middle">C</text>
+<text x="36" y="626" font-size="17" fill="#f0eee3" text-anchor="start">This trip gains 4 steps over its best two-door route, the survey maximum.</text>
+<text x="36" y="650" font-size="15" fill="#a8bbca" text-anchor="start">614 of 2,415 mazes have a shortcut that needs three doors; 2 gain 4 steps.</text>
+<text x="36" y="674" font-size="15" fill="#a8bbca" text-anchor="start">In 43 mazes, a triple that saves the most overall has such a shortcut.</text>
+</g></svg>
