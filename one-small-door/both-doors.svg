@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="500" viewBox="0 0 660 500" role="img" aria-labelledby="title desc">
+<title id="title">It Takes Both Doors</title>
+<desc id="desc">The same start and finish in two versions of a maze. The better single door gives a six-step trip; opening both gives four steps. The four-step route passes through both new doors.</desc>
+<rect width="660" height="500" fill="#101b26"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="36" font-size="13" fill="#62dbc4" text-anchor="start">OPEN BENCH / MAZE STUDY</text>
+<text x="36" y="82" font-size="38" fill="#f0eee3" text-anchor="start">It Takes Both Doors</text>
+<text x="36" y="115" font-size="18" fill="#a8bbca" text-anchor="start">Some shortcuts don’t exist until the second door opens.</text>
+<text x="36" y="159" font-size="19" fill="#62dbc4" text-anchor="start">Better door alone</text>
+<rect x="36" y="175" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="156" y1="235" x2="216" y2="235" stroke="#5d7487" stroke-width="3" />
+<line x1="216" y1="235" x2="276" y2="235" stroke="#5d7487" stroke-width="3" />
+<line x1="96" y1="235" x2="96" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="96" y1="295" x2="156" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="156" y1="295" x2="174" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="198" y1="295" x2="216" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="186" y1="286" x2="186" y2="304" stroke="#ffcb75" stroke-width="6" id="single-door-0" stroke-linecap="round"/>
+<line x1="216" y1="295" x2="276" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="246" y1="205" x2="186" y2="205" stroke="#62dbc4" stroke-width="4" id="single-step-0" stroke-linecap="round"/>
+<line x1="186" y1="205" x2="126" y2="205" stroke="#62dbc4" stroke-width="4" id="single-step-1" stroke-linecap="round"/>
+<line x1="126" y1="205" x2="126" y2="265" stroke="#62dbc4" stroke-width="4" id="single-step-2" stroke-linecap="round"/>
+<line x1="126" y1="265" x2="186" y2="265" stroke="#62dbc4" stroke-width="4" id="single-step-3" stroke-linecap="round"/>
+<line x1="186" y1="265" x2="186" y2="325" stroke="#ffcb75" stroke-width="4" id="single-step-4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="186" y1="325" x2="246" y2="325" stroke="#62dbc4" stroke-width="4" id="single-step-5" stroke-linecap="round"/>
+<circle cx="246" cy="205" r="12" fill="#62dbc4"/>
+<text x="246" y="210" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="246" cy="325" r="12" fill="#62dbc4"/>
+<text x="246" y="330" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="36" y="384" font-size="22" fill="#f0eee3" text-anchor="start">6 steps from S to F</text>
+<text x="384" y="159" font-size="19" fill="#62dbc4" text-anchor="start">Both doors open</text>
+<rect x="384" y="175" width="240" height="180" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="504" y1="235" x2="522" y2="235" stroke="#5d7487" stroke-width="3" />
+<line x1="546" y1="235" x2="564" y2="235" stroke="#5d7487" stroke-width="3" />
+<line x1="534" y1="226" x2="534" y2="244" stroke="#ffcb75" stroke-width="6" id="double-door-0" stroke-linecap="round"/>
+<line x1="564" y1="235" x2="624" y2="235" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="235" x2="444" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="444" y1="295" x2="504" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="504" y1="295" x2="522" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="546" y1="295" x2="564" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="534" y1="286" x2="534" y2="304" stroke="#ffcb75" stroke-width="6" id="double-door-1" stroke-linecap="round"/>
+<line x1="564" y1="295" x2="624" y2="295" stroke="#5d7487" stroke-width="3" />
+<line x1="594" y1="205" x2="534" y2="205" stroke="#62dbc4" stroke-width="4" id="double-step-0" stroke-linecap="round"/>
+<line x1="534" y1="205" x2="534" y2="265" stroke="#ffcb75" stroke-width="4" id="double-step-1" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="534" y1="265" x2="534" y2="325" stroke="#ffcb75" stroke-width="4" id="double-step-2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="534" y1="325" x2="594" y2="325" stroke="#62dbc4" stroke-width="4" id="double-step-3" stroke-linecap="round"/>
+<circle cx="594" cy="205" r="12" fill="#62dbc4"/>
+<text x="594" y="210" font-size="14" fill="#101b26" text-anchor="middle">S</text>
+<circle cx="594" cy="325" r="12" fill="#62dbc4"/>
+<text x="594" y="330" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="384" y="384" font-size="22" fill="#f0eee3" text-anchor="start">4 steps from S to F</text>
+<text x="36" y="412" font-size="15" fill="#a8bbca" text-anchor="start">Gold marks a new door. With neither door open, this trip takes 8 steps.</text>
+<text x="36" y="450" font-size="15" fill="#f0eee3" text-anchor="start">6 trips need both doors for their shortest route: 12 of the 78 steps saved.</text>
+<text x="36" y="478" font-size="15" fill="#a8bbca" text-anchor="start">In 943 mazes every best pair does this; in 242, only some do.</text>
+</g></svg>
