@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4" role="img" aria-labelledby="title desc">
+<title id="title">Five-Bit Mirror</title>
+<desc id="desc">A printable wheel with two five-digit notches. Find where every bit changes across a half-turn.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#172a32" color="#172a32" font-family="sans-serif" text-anchor="middle">
+<text x="107.950" y="13.000" font-size="6.5" font-weight="800" letter-spacing="1">FIVE-BIT MIRROR</text>
+<text x="107.950" y="20.000" font-size="3.5" font-weight="400">A half-turn puzzle in sixteen pairs</text>
+<circle id="wheel-cut" cx="107.95" cy="76" r="50" fill="white" stroke="currentColor" stroke-width="0.35"/>
+<path class="tick" d="M 92.865 47.779 L 84.380 31.904" stroke="#71868b" stroke-width="0.3"/>
+<text x="93.025" y="39.969" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(-22.5 93.025 39.969)">0</text>
+<path class="tick" d="M 98.661 45.378 L 93.436 28.153" stroke="#71868b" stroke-width="0.3"/>
+<text x="100.341" y="37.749" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(-11.25 100.341 37.749)">0</text>
+<path class="tick" d="M 104.813 44.154 L 103.049 26.241" stroke="#71868b" stroke-width="0.3"/>
+<text x="107.950" y="37.000" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(0 107.950 37.000)">0</text>
+<path class="tick" d="M 111.087 44.154 L 112.851 26.241" stroke="#71868b" stroke-width="0.3"/>
+<text x="115.559" y="37.749" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(11.25 115.559 37.749)">0</text>
+<path class="tick" d="M 117.239 45.378 L 122.464 28.153" stroke="#71868b" stroke-width="0.3"/>
+<text x="122.875" y="39.969" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(22.5 122.875 39.969)">0</text>
+<path class="tick" d="M 123.035 47.779 L 131.520 31.904" stroke="#71868b" stroke-width="0.3"/>
+<text x="129.617" y="43.573" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(33.75 129.617 43.573)">1</text>
+<path class="tick" d="M 128.251 51.264 L 139.670 37.349" stroke="#71868b" stroke-width="0.3"/>
+<text x="135.527" y="48.423" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(45 135.527 48.423)">0</text>
+<path class="tick" d="M 132.686 55.699 L 146.601 44.280" stroke="#71868b" stroke-width="0.3"/>
+<text x="140.377" y="54.333" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(56.25 140.377 54.333)">0</text>
+<path class="tick" d="M 136.171 60.915 L 152.046 52.430" stroke="#71868b" stroke-width="0.3"/>
+<text x="143.981" y="61.075" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(67.5 143.981 61.075)">1</text>
+<path class="tick" d="M 138.572 66.711 L 155.797 61.486" stroke="#71868b" stroke-width="0.3"/>
+<text x="146.201" y="68.391" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(78.75 146.201 68.391)">0</text>
+<path class="tick" d="M 139.796 72.863 L 157.709 71.099" stroke="#71868b" stroke-width="0.3"/>
+<text x="146.950" y="76.000" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(90 146.950 76.000)">1</text>
+<path class="tick" d="M 139.796 79.137 L 157.709 80.901" stroke="#71868b" stroke-width="0.3"/>
+<text x="146.201" y="83.609" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(101.25 146.201 83.609)">0</text>
+<path class="tick" d="M 138.572 85.289 L 155.797 90.514" stroke="#71868b" stroke-width="0.3"/>
+<text x="143.981" y="90.925" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(112.5 143.981 90.925)">0</text>
+<path class="tick" d="M 136.171 91.085 L 152.046 99.570" stroke="#71868b" stroke-width="0.3"/>
+<text x="140.377" y="97.667" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(123.75 140.377 97.667)">0</text>
+<path class="tick" d="M 132.686 96.301 L 146.601 107.720" stroke="#71868b" stroke-width="0.3"/>
+<text x="135.527" y="103.577" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(135 135.527 103.577)">1</text>
+<path class="tick" d="M 128.251 100.736 L 139.670 114.651" stroke="#71868b" stroke-width="0.3"/>
+<text x="129.617" y="108.427" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(146.25 129.617 108.427)">1</text>
+<path class="tick" d="M 123.035 104.221 L 131.520 120.096" stroke="#71868b" stroke-width="0.3"/>
+<text x="122.875" y="112.031" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(157.5 122.875 112.031)">0</text>
+<path class="tick" d="M 117.239 106.622 L 122.464 123.847" stroke="#71868b" stroke-width="0.3"/>
+<text x="115.559" y="114.251" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(168.75 115.559 114.251)">0</text>
+<path class="tick" d="M 111.087 107.846 L 112.851 125.759" stroke="#71868b" stroke-width="0.3"/>
+<text x="107.950" y="115.000" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(180 107.950 115.000)">1</text>
+<path class="tick" d="M 104.813 107.846 L 103.049 125.759" stroke="#71868b" stroke-width="0.3"/>
+<text x="100.341" y="114.251" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(191.25 100.341 114.251)">1</text>
+<path class="tick" d="M 98.661 106.622 L 93.436 123.847" stroke="#71868b" stroke-width="0.3"/>
+<text x="93.025" y="112.031" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(202.5 93.025 112.031)">1</text>
+<path class="tick" d="M 92.865 104.221 L 84.380 120.096" stroke="#71868b" stroke-width="0.3"/>
+<text x="86.283" y="108.427" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(213.75 86.283 108.427)">0</text>
+<path class="tick" d="M 87.649 100.736 L 76.230 114.651" stroke="#71868b" stroke-width="0.3"/>
+<text x="80.373" y="103.577" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(225 80.373 103.577)">1</text>
+<path class="tick" d="M 83.214 96.301 L 69.299 107.720" stroke="#71868b" stroke-width="0.3"/>
+<text x="75.523" y="97.667" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(236.25 75.523 97.667)">1</text>
+<path class="tick" d="M 79.729 91.085 L 63.854 99.570" stroke="#71868b" stroke-width="0.3"/>
+<text x="71.919" y="90.925" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(247.5 71.919 90.925)">0</text>
+<path class="tick" d="M 77.328 85.289 L 60.103 90.514" stroke="#71868b" stroke-width="0.3"/>
+<text x="69.699" y="83.609" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(258.75 69.699 83.609)">1</text>
+<path class="tick" d="M 76.104 79.137 L 58.191 80.901" stroke="#71868b" stroke-width="0.3"/>
+<text x="68.950" y="76.000" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(270 68.950 76.000)">0</text>
+<path class="tick" d="M 76.104 72.863 L 58.191 71.099" stroke="#71868b" stroke-width="0.3"/>
+<text x="69.699" y="68.391" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(281.25 69.699 68.391)">1</text>
+<path class="tick" d="M 77.328 66.711 L 60.103 61.486" stroke="#71868b" stroke-width="0.3"/>
+<text x="71.919" y="61.075" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(292.5 71.919 61.075)">1</text>
+<path class="tick" d="M 79.729 60.915 L 63.854 52.430" stroke="#71868b" stroke-width="0.3"/>
+<text x="75.523" y="54.333" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(303.75 75.523 54.333)">1</text>
+<path class="tick" d="M 83.214 55.699 L 69.299 44.280" stroke="#71868b" stroke-width="0.3"/>
+<text x="80.373" y="48.423" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(315 80.373 48.423)">1</text>
+<path class="tick" d="M 87.649 51.264 L 76.230 37.349" stroke="#71868b" stroke-width="0.3"/>
+<text x="86.283" y="43.573" font-size="5.2" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(326.25 86.283 43.573)">1</text>
+<path d="M 106.35000000000001 76 h 3.2 M 107.95 74.4 v 3.2" fill="none" stroke="currentColor" stroke-width="0.25"/>
+<text x="107.950" y="85.000" font-size="3.5" font-weight="700">01 / WHEEL</text>
+<path id="mask-cut" d="M 130.106 146.550 A 47 47 0 0 1 130.106 229.450 L 121.621 213.576 A 29 29 0 0 1 94.279 213.576 L 85.794 229.450 A 47 47 0 0 1 85.794 146.550 L 94.279 162.424 A 29 29 0 0 1 121.621 162.424 L 130.106 146.550 Z" fill="white" stroke="currentColor" stroke-width="0.35"/>
+<text x="107.950" y="168.000" font-size="2.9" font-weight="700">READ LEFT TO RIGHT</text>
+<path d="M 94.95 172 h 26 m -2 -1.5 l 2 1.5 -2 1.5" fill="none" stroke="currentColor" stroke-width="0.35"/>
+<path d="M 106.35000000000001 188 h 3.2 M 107.95 186.4 v 3.2" fill="none" stroke="currentColor" stroke-width="0.25"/>
+<text x="107.950" y="199.000" font-size="3.5" font-weight="700">02 / MASK</text>
+<text x="107.950" y="206.000" font-size="3" font-weight="400" transform="rotate(180 107.95 206)">HOLD BOTH PIECES TO TURN</text>
+<text x="107.950" y="248.000" font-size="3.35" font-weight="400">Print on one sheet. Cut out the wheel and the notched mask.</text>
+<text x="107.950" y="254.000" font-size="3.35" font-weight="400">Lay the mask on top, printed sides up; pin the two crosses with a paper fastener.</text>
+<text x="107.950" y="260.000" font-size="3.35" font-weight="400">Align the notches with the ticks. Read the top word, then turn both pieces to read the other.</text>
+<text x="107.950" y="266.000" font-size="3.65" font-weight="700">How many stops in a row can you change every digit with a half-turn?</text>
+</g>
+</svg>

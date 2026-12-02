@@ -27,3 +27,18 @@ The opposite words always differ in exactly one digit, but not always in the sam
 The test tries all 4,096 binary tails after `0000`. Every valid wheel has a unique `0000` window, so this counts each wheel once up to rotation (reflections aren't identified). Of sixteen valid wheels, four have exactly one differing digit at every stop. Across all sixteen wheels there are 128 unordered opposite pairs, counted with multiplicity: 56 differ in one digit, 48 in two, 24 in three, and none in all four.
 
 </details>
+
+## Five-Bit Mirror
+
+The [five-bit print sheet](mirror.svg) uses 32 digits and shows every five-bit word. Assemble it like Opposite Keyholes. Look for a streak where a half-turn changes **every** digit. To play on screen, start with the top five digits and compare them to the five starting 16 slots later; read clockwise in both cases. Advance both starting points together, wrapping around the rim.
+
+Regenerate with `python3 -B four-bit-keyhole/keyhole.py --mirror` (SVG to stdout).
+
+<details>
+<summary>Where the streak is (spoiler)</summary>
+
+Start at `00000` and move the wheel two ticks. The first pair is `00010` / `11101`. The eighth and last pair of the streak is `01000` / `10111`. Those eight overlapping windows fit inside a run of twelve digit positions whose partners across the rim are all flipped.
+
+Of the 2,048 wheels up to rotation, 1,622 have no exact complements across the rim. Four wheels tie for the maximum of eight opposite pairs, and in each the eight pairs are consecutive. The tests independently count the wheels by considering both possible orders of the two bits that can follow each four-bit suffix.
+
+</details>

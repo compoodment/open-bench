@@ -12,31 +12,43 @@ SLOTS, WINDOW = 16, 4
 STEP = 360 / SLOTS
 
 
-def windows(ring):
-    wrapped = ring + ring[:WINDOW - 1]
-    return [wrapped[i:i + WINDOW] for i in range(len(ring))]
+def windows(ring, width=WINDOW):
+    wrapped = ring + ring[:width - 1]
+    return [wrapped[i:i + width] for i in range(len(ring))]
 
 
-def rings():
-    """Generate every ring starting at its unique 0000 window."""
+def rings(width=WINDOW):
+    """Generate every ring starting at its unique all-zero window."""
+    slots = 1 << width
+    zero = '0' * width
+
     def search(prefix, seen):
-        if len(prefix) == SLOTS:
-            if len(set(windows(prefix))) == SLOTS:
+        if len(prefix) == slots:
+            if len(set(windows(prefix, width))) == slots:
                 yield prefix
             return
         for bit in '01':
-            word = prefix[-3:] + bit
+            word = (prefix + bit)[-width:]
             if word not in seen:
                 yield from search(prefix + bit, seen | {word})
 
-    yield from search('0000', {'0000'})
+    yield from search(zero, {zero})
 
 
-def opposite_distances(ring):
-    words = windows(ring)
-    half = SLOTS // 2
+def opposite_distances(ring, width=WINDOW):
+    words = windows(ring, width)
+    half = len(ring) // 2
     return tuple(sum(a != b for a, b in zip(words[i], words[i + half]))
                  for i in range(half))
+
+
+def mirror_pairs(ring):
+    """Indices of opposite five-bit pairs in which every digit changes."""
+    return tuple(i for i, d in enumerate(opposite_distances(ring, 5)) if d == 5)
+
+
+def mirror_ring():
+    return max(rings(5), key=lambda ring: len(mirror_pairs(ring)))
 
 
 def make_ring(opposite=False):
@@ -80,12 +92,16 @@ def mask_outline(left, right, opposite):
             f'A {NOTCH} {NOTCH} 0 0 1 {coords(MASK_Y, NOTCH, right)} Z')
 
 
-def sheet(opposite=False):
-    half = STEP * WINDOW / 2
+def sheet(opposite=False, *, mirror=False):
+    opposite = opposite or mirror
+    step = STEP / 2 if mirror else STEP
+    half = step * (5 if mirror else WINDOW) / 2
     left, right = -half, half
     mask = mask_outline(left, right, opposite)
-    title = 'Opposite Keyholes' if opposite else 'Four-Bit Keyhole'
-    desc = ('A printable wheel with two opposite notches. Compare the four-bit words '
+    title = 'Five-Bit Mirror' if mirror else ('Opposite Keyholes' if opposite else 'Four-Bit Keyhole')
+    desc = ('A printable wheel with two five-digit notches. Find where every bit changes '
+            'across a half-turn.' if mirror else
+            'A printable wheel with two opposite notches. Compare the four-bit words '
             'a half-turn apart.' if opposite else 'A printable paper wheel and notched mask. '
             'Spin the wheel to read every four-bit word once through the notch.')
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}mm" '
@@ -96,18 +112,19 @@ def sheet(opposite=False):
            '<rect width="100%" height="100%" fill="white"/>',
            '<g fill="#172a32" color="#172a32" font-family="sans-serif" text-anchor="middle">',
            text(X, 13, title.upper(), 6.5, 800, ' letter-spacing="1"'),
-           text(X, 20, 'A half-turn puzzle in eight pairs' if opposite else
+           text(X, 20, 'A half-turn puzzle in sixteen pairs' if mirror else
+                'A half-turn puzzle in eight pairs' if opposite else
                 'A cut-and-turn puzzle in sixteen stops', 3.5),
            f'<circle id="wheel-cut" cx="{X}" cy="{WHEEL_Y}" r="{RADIUS}" '
            'fill="white" stroke="currentColor" stroke-width="0.35"/>']
-    for i, bit in enumerate(make_ring(opposite)):
-        boundary = left + i * STEP
-        center = boundary + STEP / 2
+    for i, bit in enumerate(mirror_ring() if mirror else make_ring(opposite)):
+        boundary = left + i * step
+        center = boundary + step / 2
         x, y = point(WHEEL_Y, 39, center)
         svg.extend([
             f'<path class="tick" d="M {coords(WHEEL_Y, 32, boundary)} '
             f'L {coords(WHEEL_Y, RADIUS, boundary)}" stroke="#71868b" stroke-width="0.3"/>',
-            text(x, y, bit, 7.3, 700,
+            text(x, y, bit, 5.2 if mirror else 7.3, 700,
                  f' class="bit" dominant-baseline="central" '
                  f'transform="rotate({center:g} {x:.3f} {y:.3f})"'),
         ])
@@ -126,7 +143,8 @@ def sheet(opposite=False):
         text(X, 254, 'Lay the mask on top, printed sides up; pin the two crosses with a paper fastener.', 3.35),
         text(X, 260, 'Align the notches with the ticks. Read the top word, then turn both pieces to read the other.'
              if opposite else 'Align the notch edges with two ticks. Start at 0000; turn the rim one tick at a time.', 3.35),
-        text(X, 266, 'What stays true about the pair as you advance the wheel one tick at a time?'
+        text(X, 266, 'How many stops in a row can you change every digit with a half-turn?'
+             if mirror else 'What stays true about the pair as you advance the wheel one tick at a time?'
              if opposite else 'Can you find all sixteen words before you see a repeat?', 3.65, 700),
         '</g>', '</svg>',
     ])
@@ -135,6 +153,8 @@ def sheet(opposite=False):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--opposite', action='store_true', help='draw the two-notch half-turn puzzle')
+    editions = parser.add_mutually_exclusive_group()
+    editions.add_argument('--opposite', action='store_true', help='draw the two-notch half-turn puzzle')
+    editions.add_argument('--mirror', action='store_true', help='draw the five-bit complement puzzle')
     args = parser.parse_args()
-    print(sheet(args.opposite), end='')
+    print(sheet(args.opposite, mirror=args.mirror), end='')

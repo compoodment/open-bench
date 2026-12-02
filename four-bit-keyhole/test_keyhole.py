@@ -18,6 +18,66 @@ class KeyholeTests(unittest.TestCase):
         plate = Path(__file__).with_name('keyhole.svg')
         self.assertEqual(plate.read_bytes(), keyhole.sheet().encode())
 
+    def test_mirror_census_from_edge_orders(self):
+        # Each four-digit suffix has two outgoing edges, labeled by the bit
+        # appended. A full tour uses both; its first choices determine it.
+        tours = {}
+        for order in range(0, 1 << 16, 2):  # first edge at 0000 appends 0
+            vertex, used = 0, 0
+            edges = []
+            for _ in range(32):
+                first = (order >> vertex) & 1
+                edge = 2 * vertex + first
+                if used & (1 << edge):
+                    edge ^= 1
+                if used & (1 << edge):
+                    break
+                used |= 1 << edge
+                edges.append(edge)
+                vertex = edge & 15
+            if len(edges) == 32 and vertex == 0:
+                digits = ''.join(str(e & 1) for e in edges)
+                tours[digits[-4:] + digits[:-4]] = tuple(
+                    i for i in range(16) if edges[i] ^ edges[i + 16] == 31)
+        self.assertCountEqual(tours.keys(), keyhole.rings(5))
+        self.assertEqual(tours, {ring: keyhole.mirror_pairs(ring) for ring in tours})
+        self.assertEqual(Counter(map(len, tours.values())),
+                         {0: 1622, 1: 228, 2: 68, 3: 60, 4: 26, 5: 20, 6: 20, 8: 4})
+        for hits in tours.values():
+            if len(hits) == 8:
+                self.assertEqual(sum((i + 1) % 16 not in hits for i in hits), 1)
+        self.assertEqual(tours[keyhole.mirror_ring()], tuple(range(2, 10)))
+
+    def test_mirror_artwork_at_every_stop(self):
+        plate = Path(__file__).with_name('mirror.svg')
+        self.assertEqual(plate.read_bytes(), keyhole.sheet(mirror=True).encode())
+        svg = ET.fromstring(plate.read_bytes())
+        cut = svg.find('.//s:*[@id="wheel-cut"]', NS)
+        x, y = float(cut.get('cx')), float(cut.get('cy'))
+        angle = lambda dx, dy: degrees(atan2(dx, -dy)) % 360
+        mask = svg.find('.//s:*[@id="mask-cut"]', NS).get('d').split()
+        arcs = [i for i in range(len(mask)) if mask[i:i + 3] == ['A', '29', '29']]
+        self.assertEqual(len(arcs), 2)
+        notches = [(angle(float(mask[i - 2]) - x, float(mask[i - 1]) - 188),
+                    angle(float(mask[i + 6]) - x, float(mask[i + 7]) - 188)) for i in arcs]
+        for actual, expected in zip(reversed(notches), [(331.875, 28.125), (151.875, 208.125)]):
+            for a, b in zip(actual, expected):
+                self.assertAlmostEqual(a, b, places=2)
+        bits = [(angle(float(d.get('x')) - x, float(d.get('y')) - y), d.text)
+                for d in svg.findall('.//s:*[@class="bit"]', NS)]
+        reads = []
+        for stop in range(32):
+            pair = []
+            for start, end in reversed(notches):
+                relative = sorted(((a - stop * 11.25 - start) % 360, b) for a, b in bits)
+                pair.append(''.join(b for a, b in relative if a < (end - start) % 360))
+            reads.append(pair)
+        tops = [a for a, _ in reads]
+        self.assertCountEqual(tops, map(''.join, itertools.product('01', repeat=5)))
+        self.assertEqual([b for _, b in reads], tops[16:] + tops[:16])
+        self.assertEqual([i for i, (a, b) in enumerate(reads[:16]) if int(a, 2) ^ int(b, 2) == 31],
+                         list(range(2, 10)))
+
     def test_opposite_artwork_at_every_stop(self):
         plate = Path(__file__).with_name('opposite.svg')
         self.assertEqual(plate.read_bytes(), keyhole.sheet(True).encode())
