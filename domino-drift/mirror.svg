@@ -1,0 +1,356 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="514" viewBox="0 0 1060 514" role="img" aria-labelledby="title desc">
+<title id="title">The Route in the Mirror</title>
+<desc id="desc">Two shortest domino routes paired by reversing their moves and reflecting the board across its main diagonal. No route is its own partner.</desc>
+<style>text{font-family:monospace}</style>
+<rect x="0" y="0" width="1060" height="514" fill="#161923" rx="0"/>
+<text x="32" y="54" fill="#f4eee3" font-size="37" text-anchor="start">THE ROUTE IN THE MIRROR</text>
+<text x="33" y="85" fill="#bac4d3" font-size="16" text-anchor="start">Read the moves backward. Reflect every square across the main diagonal.</text>
+<text x="33" y="126" fill="#81decf" font-size="14" text-anchor="start">ROUTE A</text>
+<text x="33" y="236" fill="#c4acf4" font-size="14" text-anchor="start">ROUTE B</text>
+<text x="1024" y="126" fill="#bac4d3" font-size="14" text-anchor="end">Each tile marks the upper-left cell of a 2 × 2 flip.</text>
+<text x="1024" y="236" fill="#bac4d3" font-size="14" text-anchor="end">Hover a tile for its flip direction and partner step.</text>
+<text x="56" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">1</text>
+<text x="140" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">4</text>
+<text x="252" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">8</text>
+<text x="364" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">12</text>
+<text x="476" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">16</text>
+<text x="532" y="200" fill="#ffc681" font-size="14" text-anchor="middle">18</text>
+<text x="588" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">20</text>
+<text x="700" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">24</text>
+<text x="812" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">28</text>
+<text x="924" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">32</text>
+<text x="1008" y="200" fill="#bac4d3" font-size="14" text-anchor="middle">35</text>
+<g class="move" data-step="1" data-square="14"><title>Step 1: row 3, column 3, H→V; partner step 35</title>
+<rect x="43" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="44" y="142" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="53" y="151" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<g class="move" data-step="2" data-square="13"><title>Step 2: row 3, column 2, V→H; partner step 34</title>
+<rect x="71" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="77" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="3" data-square="7"><title>Step 3: row 2, column 2, H→V; partner step 33</title>
+<rect x="99" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="105" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="4" data-square="6"><title>Step 4: row 2, column 1, V→H; partner step 32</title>
+<rect x="127" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="129" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="5" data-square="0"><title>Step 5: row 1, column 1, H→V; partner step 31</title>
+<rect x="155" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="157" y="143" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="6" data-square="15"><title>Step 6: row 3, column 4, V→H; partner step 30</title>
+<rect x="183" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="197" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="7" data-square="9"><title>Step 7: row 2, column 4, H→V; partner step 29</title>
+<rect x="211" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="225" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="8" data-square="8"><title>Step 8: row 2, column 3, V→H; partner step 28</title>
+<rect x="239" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="249" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="9" data-square="2"><title>Step 9: row 1, column 3, H→V; partner step 27</title>
+<rect x="267" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="277" y="143" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="10" data-square="10"><title>Step 10: row 2, column 5, V→H; partner step 26</title>
+<rect x="295" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="313" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="11" data-square="4"><title>Step 11: row 1, column 5, H→V; partner step 25</title>
+<rect x="323" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="341" y="143" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="12" data-square="19"><title>Step 12: row 4, column 2, H→V; partner step 24</title>
+<rect x="351" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="357" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="13" data-square="18"><title>Step 13: row 4, column 1, V→H; partner step 23</title>
+<rect x="379" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="381" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="14" data-square="12"><title>Step 14: row 3, column 1, H→V; partner step 22</title>
+<rect x="407" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="409" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="15" data-square="21"><title>Step 15: row 4, column 4, H→V; partner step 21</title>
+<rect x="435" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="449" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="16" data-square="24"><title>Step 16: row 5, column 1, H→V; partner step 20</title>
+<rect x="463" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="465" y="159" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="17" data-square="20"><title>Step 17: row 4, column 3, V→H; partner step 19</title>
+<rect x="491" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="501" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="18" data-square="14"><title>Step 18: row 3, column 3, H→V; partner step 18</title>
+<rect x="519" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="520" y="142" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="529" y="151" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<g class="move" data-step="19" data-square="1"><title>Step 19: row 1, column 2, V→H; partner step 17</title>
+<rect x="547" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="553" y="143" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="20" data-square="3"><title>Step 20: row 1, column 4, V→H; partner step 16</title>
+<rect x="575" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="589" y="143" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="21" data-square="13"><title>Step 21: row 3, column 2, V→H; partner step 15</title>
+<rect x="603" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="609" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="22" data-square="7"><title>Step 22: row 2, column 2, H→V; partner step 14</title>
+<rect x="631" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="637" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="23" data-square="22"><title>Step 23: row 4, column 5, V→H; partner step 13</title>
+<rect x="659" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="677" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="24" data-square="16"><title>Step 24: row 3, column 5, H→V; partner step 12</title>
+<rect x="687" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="705" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="25" data-square="15"><title>Step 25: row 3, column 4, V→H; partner step 11</title>
+<rect x="715" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="729" y="151" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="26" data-square="9"><title>Step 26: row 2, column 4, H→V; partner step 10</title>
+<rect x="743" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="757" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="27" data-square="8"><title>Step 27: row 2, column 3, V→H; partner step 9</title>
+<rect x="771" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="781" y="147" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="28" data-square="26"><title>Step 28: row 5, column 3, H→V; partner step 8</title>
+<rect x="799" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="809" y="159" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="29" data-square="25"><title>Step 29: row 5, column 2, V→H; partner step 7</title>
+<rect x="827" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="833" y="159" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="30" data-square="19"><title>Step 30: row 4, column 2, H→V; partner step 6</title>
+<rect x="855" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="861" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="31" data-square="28"><title>Step 31: row 5, column 5, H→V; partner step 5</title>
+<rect x="883" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="901" y="159" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="32" data-square="27"><title>Step 32: row 5, column 4, V→H; partner step 4</title>
+<rect x="911" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="925" y="159" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="33" data-square="21"><title>Step 33: row 4, column 4, H→V; partner step 3</title>
+<rect x="939" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="953" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="34" data-square="20"><title>Step 34: row 4, column 3, V→H; partner step 2</title>
+<rect x="967" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="977" y="155" width="5" height="5" fill="#81decf" rx="1"/>
+</g>
+<g class="move" data-step="35" data-square="14"><title>Step 35: row 3, column 3, H→V; partner step 1</title>
+<rect x="995" y="141" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="996" y="142" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="1005" y="151" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<g class="move" data-step="1" data-square="14"><title>Step 1: row 3, column 3, H→V; partner step 35</title>
+<rect x="43" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="44" y="252" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="53" y="261" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<g class="move" data-step="2" data-square="15"><title>Step 2: row 3, column 4, V→H; partner step 34</title>
+<rect x="71" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="85" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="3" data-square="21"><title>Step 3: row 4, column 4, H→V; partner step 33</title>
+<rect x="99" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="113" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="4" data-square="22"><title>Step 4: row 4, column 5, V→H; partner step 32</title>
+<rect x="127" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="145" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="5" data-square="28"><title>Step 5: row 5, column 5, H→V; partner step 31</title>
+<rect x="155" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="173" y="269" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="6" data-square="9"><title>Step 6: row 2, column 4, H→V; partner step 30</title>
+<rect x="183" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="197" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="7" data-square="10"><title>Step 7: row 2, column 5, V→H; partner step 29</title>
+<rect x="211" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="229" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="8" data-square="16"><title>Step 8: row 3, column 5, H→V; partner step 28</title>
+<rect x="239" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="257" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="9" data-square="13"><title>Step 9: row 3, column 2, V→H; partner step 27</title>
+<rect x="267" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="273" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="10" data-square="19"><title>Step 10: row 4, column 2, H→V; partner step 26</title>
+<rect x="295" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="301" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="11" data-square="20"><title>Step 11: row 4, column 3, V→H; partner step 25</title>
+<rect x="323" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="333" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="12" data-square="26"><title>Step 12: row 5, column 3, H→V; partner step 24</title>
+<rect x="351" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="361" y="269" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="13" data-square="27"><title>Step 13: row 5, column 4, V→H; partner step 23</title>
+<rect x="379" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="393" y="269" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="14" data-square="7"><title>Step 14: row 2, column 2, H→V; partner step 22</title>
+<rect x="407" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="413" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="15" data-square="8"><title>Step 15: row 2, column 3, V→H; partner step 21</title>
+<rect x="435" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="445" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="16" data-square="18"><title>Step 16: row 4, column 1, V→H; partner step 20</title>
+<rect x="463" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="465" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="17" data-square="6"><title>Step 17: row 2, column 1, V→H; partner step 19</title>
+<rect x="491" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="493" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="18" data-square="14"><title>Step 18: row 3, column 3, H→V; partner step 18</title>
+<rect x="519" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="520" y="252" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="529" y="261" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<g class="move" data-step="19" data-square="15"><title>Step 19: row 3, column 4, V→H; partner step 17</title>
+<rect x="547" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="561" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="20" data-square="4"><title>Step 20: row 1, column 5, H→V; partner step 16</title>
+<rect x="575" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="593" y="253" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="21" data-square="21"><title>Step 21: row 4, column 4, H→V; partner step 15</title>
+<rect x="603" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="617" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="22" data-square="2"><title>Step 22: row 1, column 3, H→V; partner step 14</title>
+<rect x="631" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="641" y="253" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="23" data-square="3"><title>Step 23: row 1, column 4, V→H; partner step 13</title>
+<rect x="659" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="673" y="253" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="24" data-square="9"><title>Step 24: row 2, column 4, H→V; partner step 12</title>
+<rect x="687" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="701" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="25" data-square="24"><title>Step 25: row 5, column 1, H→V; partner step 11</title>
+<rect x="715" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="717" y="269" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="26" data-square="25"><title>Step 26: row 5, column 2, V→H; partner step 10</title>
+<rect x="743" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="749" y="269" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="27" data-square="12"><title>Step 27: row 3, column 1, H→V; partner step 9</title>
+<rect x="771" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="773" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="28" data-square="13"><title>Step 28: row 3, column 2, V→H; partner step 8</title>
+<rect x="799" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="805" y="261" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="29" data-square="19"><title>Step 29: row 4, column 2, H→V; partner step 7</title>
+<rect x="827" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="833" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="30" data-square="20"><title>Step 30: row 4, column 3, V→H; partner step 6</title>
+<rect x="855" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="865" y="265" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="31" data-square="0"><title>Step 31: row 1, column 1, H→V; partner step 5</title>
+<rect x="883" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="885" y="253" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="32" data-square="1"><title>Step 32: row 1, column 2, V→H; partner step 4</title>
+<rect x="911" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="917" y="253" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="33" data-square="7"><title>Step 33: row 2, column 2, H→V; partner step 3</title>
+<rect x="939" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="945" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="34" data-square="8"><title>Step 34: row 2, column 3, V→H; partner step 2</title>
+<rect x="967" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="977" y="257" width="5" height="5" fill="#c4acf4" rx="1"/>
+</g>
+<g class="move" data-step="35" data-square="14"><title>Step 35: row 3, column 3, H→V; partner step 1</title>
+<rect x="995" y="251" width="25" height="25" fill="#364256" rx="2"/>
+<rect x="996" y="252" width="23" height="23" fill="#161923" rx="2"/>
+<rect x="1005" y="261" width="5" height="5" fill="#ffc681" rx="1"/>
+</g>
+<rect x="32" y="310" width="996" height="1" fill="#364256" rx="0"/>
+<rect x="33" y="339" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="56" y="339" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="79" y="339" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="102" y="339" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="125" y="339" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="148" y="339" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="33" y="362" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="56" y="362" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="79" y="362" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="102" y="362" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="125" y="362" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="148" y="362" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="33" y="385" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="56" y="385" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="79" y="385" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="102" y="385" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="125" y="385" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="148" y="385" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="33" y="408" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="56" y="408" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="79" y="408" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="102" y="408" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="125" y="408" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="148" y="408" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="33" y="431" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="56" y="431" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="79" y="431" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="102" y="431" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="125" y="431" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="148" y="431" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="33" y="454" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="56" y="454" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="79" y="454" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="102" y="454" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="125" y="454" width="21" height="21" fill="#364256" rx="2"/>
+<rect x="148" y="454" width="21" height="21" fill="#263449" rx="2"/>
+<rect x="79" y="385" width="44" height="44" fill="#80664d" rx="2"/>
+<rect x="33" y="362" width="21" height="21" fill="#81decf" rx="2"/>
+<rect x="56" y="339" width="21" height="21" fill="#c4acf4" rx="2"/>
+<rect x="33" y="339" width="21" height="21" fill="#f4eee3" rx="2"/>
+<path d="M33 339L169 475" stroke="#f4eee3" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="200" y="358" fill="#ffc681" font-size="17" text-anchor="start">WHY NO ROUTE IS ITS OWN PARTNER</text>
+<text x="200" y="385" fill="#f4eee3" font-size="15" text-anchor="start">A self-paired route would need a center flip at step 18.</text>
+<text x="200" y="409" fill="#f4eee3" font-size="15" text-anchor="start">That flip leaves the corner domino alone, but reflection turns it.</text>
+<text x="200" y="444" fill="#f4eee3" font-size="16" text-anchor="start">463,208,204,384,917,208 routes hit the center at step 18.</text>
+<text x="200" y="469" fill="#bac4d3" font-size="16" text-anchor="start">All split into 231,604,102,192,458,604 distinct pairs.</text>
+</svg>
