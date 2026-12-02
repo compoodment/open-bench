@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="548" viewBox="0 0 936 548" role="img" aria-labelledby="title desc">
+<title id="title">One Row Too Far</title>
+<desc id="desc">A straight corridor on the middle row works under all 24 fixed greedy priorities. Add a bottom row and 12 cycle; move the last doorway up instead and 20 cycle.</desc>
+<rect width="936" height="548" fill="#161c24"/>
+<g font-family="sans-serif" fill="#f4eddc">
+<text x="28" y="51" font-size="36" font-weight="bold">One Row Too Far</text>
+<text x="30" y="81" font-size="16">One doorway between each pair of columns. All vertical passages open.</text>
+<rect x="28" y="105" width="284" height="261" rx="8" fill="#232c36"/>
+<text x="44" y="132" font-size="13" font-weight="bold">01 / MIDDLE SPINE</text>
+<path d="M64 160L64 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M106 160L106 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M148 160L148 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M190 160L190 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M232 160L232 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M274 160L274 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M64 190L64 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M106 190L106 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M148 190L148 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M190 190L190 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M232 190L232 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M274 190L274 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M64 190L106 190" stroke="#9ddbc6" stroke-width="4"/>
+<path d="M106 190L148 190" stroke="#9ddbc6" stroke-width="4"/>
+<path d="M148 190L190 190" stroke="#9ddbc6" stroke-width="4"/>
+<path d="M190 190L232 190" stroke="#9ddbc6" stroke-width="4"/>
+<path d="M232 190L274 190" stroke="#9ddbc6" stroke-width="4"/>
+<circle cx="64" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="106" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="148" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="190" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="232" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="274" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="64" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="106" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="148" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="190" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="232" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="274" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="64" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="106" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="148" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="190" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="232" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="274" cy="220" r="4" fill="#f4eddc"/>
+<text x="44" y="290" fill="#9ddbc6" font-size="26" font-weight="bold">24/24 gather</text>
+<text x="44" y="320" font-family="monospace" font-size="16">NNS → EEEEE gathers</text>
+<text x="44" y="344" font-size="14">Row 2 catches either approach.</text>
+<rect x="326" y="105" width="284" height="261" rx="8" fill="#232c36"/>
+<text x="342" y="132" font-size="13" font-weight="bold">02 / ONE MORE ROW</text>
+<path d="M362 160L362 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M404 160L404 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M446 160L446 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M488 160L488 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M530 160L530 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M572 160L572 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M362 190L362 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M404 190L404 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M446 190L446 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M488 190L488 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M530 190L530 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M572 190L572 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M362 220L362 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M404 220L404 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M446 220L446 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M488 220L488 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M530 220L530 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M572 220L572 250" stroke="#717e8d" stroke-width="4"/>
+<path d="M362 190L404 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M404 190L446 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M446 190L488 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M488 190L530 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M530 190L572 190" stroke="#f7be83" stroke-width="4"/>
+<circle cx="362" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="404" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="446" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="488" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="530" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="572" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="362" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="404" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="446" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="488" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="530" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="572" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="362" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="404" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="446" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="488" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="530" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="572" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="362" cy="250" r="4" fill="#f4eddc"/>
+<circle cx="404" cy="250" r="4" fill="#f4eddc"/>
+<circle cx="446" cy="250" r="4" fill="#f4eddc"/>
+<circle cx="488" cy="250" r="4" fill="#f4eddc"/>
+<circle cx="530" cy="250" r="4" fill="#f4eddc"/>
+<circle cx="572" cy="250" r="4" fill="#f4eddc"/>
+<text x="342" y="290" fill="#f7be83" font-size="26" font-weight="bold">12/24 gather</text>
+<text x="342" y="320" font-family="monospace" font-size="16">SSS → (NS) forever</text>
+<text x="342" y="344" font-size="14">Rows 4 and 3 never touch row 2.</text>
+<rect x="624" y="105" width="284" height="261" rx="8" fill="#232c36"/>
+<text x="640" y="132" font-size="13" font-weight="bold">03 / ONE KINK</text>
+<path d="M660 160L660 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M702 160L702 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M744 160L744 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M786 160L786 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M828 160L828 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M870 160L870 190" stroke="#717e8d" stroke-width="4"/>
+<path d="M660 190L660 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M702 190L702 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M744 190L744 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M786 190L786 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M828 190L828 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M870 190L870 220" stroke="#717e8d" stroke-width="4"/>
+<path d="M660 190L702 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M702 190L744 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M744 190L786 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M786 190L828 190" stroke="#f7be83" stroke-width="4"/>
+<path d="M828 160L870 160" stroke="#f7be83" stroke-width="4"/>
+<circle cx="660" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="702" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="744" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="786" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="828" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="870" cy="160" r="4" fill="#f4eddc"/>
+<circle cx="660" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="702" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="744" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="786" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="828" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="870" cy="190" r="4" fill="#f4eddc"/>
+<circle cx="660" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="702" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="744" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="786" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="828" cy="220" r="4" fill="#f4eddc"/>
+<circle cx="870" cy="220" r="4" fill="#f4eddc"/>
+<text x="640" y="290" fill="#f7be83" font-size="26" font-weight="bold">4/24 gather</text>
+<text x="640" y="320" font-family="monospace" font-size="16">NNE → (WE) forever</text>
+<text x="640" y="344" font-size="14">The crowd bounces on the top row.</text>
+<text x="30" y="403" font-size="17" font-weight="bold">ALL 243 DOORWAY PROFILES ON A 3 × 6 BOARD</text>
+<text x="30" y="429" font-size="14">Winning priorities →</text>
+<text x="30" y="466" font-size="14">Number of profiles →</text>
+<text x="230" y="429" text-anchor="middle" font-size="15" fill="#b2bdca">0</text>
+<text x="230" y="466" text-anchor="middle" font-size="24" font-weight="bold">180</text>
+<text x="326" y="429" text-anchor="middle" font-size="15" fill="#b2bdca">2</text>
+<text x="326" y="466" text-anchor="middle" font-size="24" font-weight="bold">32</text>
+<text x="422" y="429" text-anchor="middle" font-size="15" fill="#b2bdca">3</text>
+<text x="422" y="466" text-anchor="middle" font-size="24" font-weight="bold">8</text>
+<text x="518" y="429" text-anchor="middle" font-size="15" fill="#b2bdca">4</text>
+<text x="518" y="466" text-anchor="middle" font-size="24" font-weight="bold">20</text>
+<text x="614" y="429" text-anchor="middle" font-size="15" fill="#b2bdca">12</text>
+<text x="614" y="466" text-anchor="middle" font-size="24" font-weight="bold">2</text>
+<text x="710" y="429" text-anchor="middle" font-size="15" fill="#9ddbc6">24</text>
+<text x="710" y="466" text-anchor="middle" font-size="24" font-weight="bold">1</text>
+<path d="M30 488H906" stroke="#556473"/>
+<text x="30" y="519" font-size="14">Greedy: among commands that change the occupied cells, choose one leaving the fewest groups.</text>
+</g>
+</svg>
