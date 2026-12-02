@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="638" viewBox="0 0 720 638" role="img" aria-labelledby="title desc">
+<title id="title">One Small Door</title>
+<desc id="desc">The same maze twice. Opening one wall cuts the detour from 11 steps to one. Bars compare detours for two walls across 2,415 mazes.</desc>
+<rect width="720" height="638" fill="#101b26"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="40" font-size="13" fill="#62dbc4" text-anchor="start">OPEN BENCH / MAZE STUDY</text>
+<text x="38" y="86" font-size="38" fill="#f0eee3" text-anchor="start">One Small Door</text>
+<text x="38" y="115" font-size="17" fill="#a8bbca" text-anchor="start">Two neighboring cells. One wall. A very long way around.</text>
+<text x="70" y="159" font-size="19" fill="#ffcb75" text-anchor="start">Closed / 11 steps</text>
+<text x="426" y="159" font-size="19" fill="#62dbc4" text-anchor="start">Open / 1 step</text>
+<rect x="70" y="176" width="224" height="168" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="126" y1="232" x2="182" y2="232" stroke="#5d7487" stroke-width="3" />
+<line x1="182" y1="232" x2="238" y2="232" stroke="#5d7487" stroke-width="3" />
+<line x1="126" y1="232" x2="126" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="182" y1="232" x2="182" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="238" y1="232" x2="238" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="182" y1="288" x2="182" y2="344" stroke="#5d7487" stroke-width="3" />
+<polyline id="detour" points="154,260 154,316 98,316 98,260 98,204 154,204 210,204 266,204 266,260 266,316 210,316 210,260" fill="none" stroke="#62dbc4" stroke-width="4" stroke-linejoin="round"/>
+<line x1="182" y1="247" x2="182" y2="273" stroke="#ffcb75" stroke-width="6" id="closed-door"/>
+<circle cx="154" cy="260" r="7" fill="#f0eee3"/>
+<circle cx="210" cy="260" r="7" fill="#f0eee3"/>
+<rect x="426" y="176" width="224" height="168" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="482" y1="232" x2="538" y2="232" stroke="#5d7487" stroke-width="3" />
+<line x1="538" y1="232" x2="594" y2="232" stroke="#5d7487" stroke-width="3" />
+<line x1="482" y1="232" x2="482" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="538" y1="232" x2="538" y2="247" stroke="#5d7487" stroke-width="3" />
+<line x1="538" y1="273" x2="538" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="594" y1="232" x2="594" y2="288" stroke="#5d7487" stroke-width="3" />
+<line x1="538" y1="288" x2="538" y2="344" stroke="#5d7487" stroke-width="3" />
+<line x1="510" y1="260" x2="566" y2="260" stroke="#62dbc4" stroke-width="4" id="shortcut"/>
+<circle cx="510" cy="260" r="7" fill="#f0eee3"/>
+<circle cx="566" cy="260" r="7" fill="#f0eee3"/>
+<text x="360" y="270" font-size="32" fill="#a8bbca" text-anchor="middle">→</text>
+<text x="38" y="392" font-size="24" fill="#f0eee3" text-anchor="start">How long is the way around?</text>
+<text x="38" y="421" font-size="15" fill="#a8bbca" text-anchor="start">All 2,415 perfect mazes on this grid; only count a maze if that wall is closed.</text>
+<text x="38" y="454" font-size="15" fill="#b6a5ff" text-anchor="start">Rim wall · 780 mazes</text>
+<text x="342" y="454" font-size="15" fill="#ffcb75" text-anchor="start">Middle wall · 1,050 mazes</text>
+<line x1="94" y1="562" x2="682" y2="562" stroke="#5d7487" stroke-width="1" />
+<line x1="94" y1="518.5" x2="682" y2="518.5" stroke="#5d7487" stroke-width="1" opacity=".5"/>
+<text x="84" y="523.5" font-size="12" fill="#a8bbca" text-anchor="end">30%</text>
+<line x1="94" y1="475.0" x2="682" y2="475.0" stroke="#5d7487" stroke-width="1" opacity=".5"/>
+<text x="84" y="480.0" font-size="12" fill="#a8bbca" text-anchor="end">60%</text>
+<text x="152" y="584" font-size="15" fill="#f0eee3" text-anchor="middle">3</text>
+<rect id="rim-3" x="127" y="506.788" width="23" height="55.212" fill="#b6a5ff"><title>rim, 3 steps: 297 of 780 (38.1%)</title></rect>
+<rect id="middle-3" x="154" y="479.971" width="23" height="82.029" fill="#ffcb75"><title>middle, 3 steps: 594 of 1050 (56.6%)</title></rect>
+<text x="270" y="584" font-size="15" fill="#f0eee3" text-anchor="middle">5</text>
+<rect id="rim-5" x="245" y="520.731" width="23" height="41.269" fill="#b6a5ff"><title>rim, 5 steps: 222 of 780 (28.5%)</title></rect>
+<rect id="middle-5" x="272" y="518.362" width="23" height="43.638" fill="#ffcb75"><title>middle, 5 steps: 316 of 1050 (30.1%)</title></rect>
+<text x="388" y="584" font-size="15" fill="#f0eee3" text-anchor="middle">7</text>
+<rect id="rim-7" x="363" y="527.237" width="23" height="34.763" fill="#b6a5ff"><title>rim, 7 steps: 187 of 780 (24.0%)</title></rect>
+<rect id="middle-7" x="390" y="545.705" width="23" height="16.295" fill="#ffcb75"><title>middle, 7 steps: 118 of 1050 (11.2%)</title></rect>
+<text x="506" y="584" font-size="15" fill="#f0eee3" text-anchor="middle">9</text>
+<rect id="rim-9" x="481" y="548.429" width="23" height="13.571" fill="#b6a5ff"><title>rim, 9 steps: 73 of 780 (9.4%)</title></rect>
+<rect id="middle-9" x="508" y="559.238" width="23" height="2.762" fill="#ffcb75"><title>middle, 9 steps: 20 of 1050 (1.9%)</title></rect>
+<text x="624" y="584" font-size="15" fill="#f0eee3" text-anchor="middle">11</text>
+<rect id="rim-11" x="599" y="561.814" width="23" height="0.186" fill="#b6a5ff"><title>rim, 11 steps: 1 of 780 (0.1%)</title></rect>
+<rect id="middle-11" x="626" y="561.724" width="23" height="0.276" fill="#ffcb75"><title>middle, 11 steps: 2 of 1050 (0.2%)</title></rect>
+<text x="388" y="611" font-size="14" fill="#a8bbca" text-anchor="middle">Steps between the two cells with the wall closed</text>
+</g></svg>
