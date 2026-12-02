@@ -12,3 +12,18 @@ No printer? Read four digits at a time around the big circle clockwise, starting
 The generator builds the ring one digit at a time. Each new digit must make a four-bit word it hasn't seen yet; if neither choice works, it backs up. At the end it checks the three windows that cross the seam, too.
 
 From the repository root, regenerate with `python3 -B four-bit-keyhole/keyhole.py` (SVG to stdout) and test with `python3 -B -m unittest discover -v -s four-bit-keyhole`. No packages required.
+
+## Opposite Keyholes
+
+The [two-notch print sheet](opposite.svg) uses a different wheel. Cut and assemble it the same way, following both notches. Read the top word left to right, then turn the whole assembly half a turn without moving the wheel against the mask. Read the new top word left to right. Turn the assembly back, advance just the wheel by one tick, and check the next pair. Without printing, read two clockwise groups of four digits starting eight slots apart.
+
+Regenerate with `python3 -B four-bit-keyhole/keyhole.py --opposite` (SVG to stdout).
+
+<details>
+<summary>What to look for (spoiler)</summary>
+
+The opposite words always differ in exactly one digit, but not always in the same position. Slide each window one place and the differing digit slides with it, wrapping to the other end when it falls out. The top window still visits all sixteen words.
+
+The test tries all 4,096 binary tails after `0000`. Every valid wheel has a unique `0000` window, so this counts each wheel once up to rotation (reflections aren't identified). Of sixteen valid wheels, four have exactly one differing digit at every stop. Across all sixteen wheels there are 128 unordered opposite pairs, counted with multiplicity: 56 differ in one digit, 48 in two, 24 in three, and none in all four.
+
+</details>
