@@ -58,3 +58,13 @@ Regenerate with `python3 -B four-bit-keyhole/mirror_family.py` (SVG to stdout).
 For the featured Five-Bit Mirror wheel, 34 of the 120 label pairs give a single new wheel. Swapping the exits at `0101` and `1100` preserves all 32 words but takes exact opposites across the rim from eight pairs to none. Each color tracks one intact strip of the original wheel. Read the digits across all strips in a loop and wrap to the start; each digit starts a five-bit word.
 
 Regenerate with `python3 -B four-bit-keyhole/splice.py` (SVG to stdout).
+
+## How Far Around the Wheel?
+
+[Open the distance plate](swap-distance.svg). A move swaps two joins and must leave a single loop. All 2,048 five-bit wheels are reachable from Five-Bit Mirror, and the farthest 13 take six moves. The plate shows one shortest walk. A tile gives the digit appended after `0` followed by that column's four-bit suffix; the digit after `1` followed by the same suffix is the other one. Gold marks joins that still differ from the target.
+
+**You never have to swap a join twice.** Mark the two cut points for each join that differs from the target. If no two marked pairs alternate, cutting and swapping any pair splits the loop and leaves every other pair entirely on one side or the other. The remaining pairs still don't alternate within either loop, so each remaining swap would split another loop. That can't give the target, which is one loop. So there is an alternating pair: swap it to get a new single loop with two fewer differences, then repeat. Since no move can fix more than two differences, this gives a shortest walk between *any* two wheels.
+
+Two joins (`0000` and `1111`) are fixed in every wheel: the other setting would trap the all-zero or all-one word by itself. That gives an upper bound of seven moves between any two wheels, and the tests check a pair that differs at all fourteen movable joins.
+
+Regenerate with `python3 -B four-bit-keyhole/swap_distance.py` (SVG to stdout).
