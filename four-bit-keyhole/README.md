@@ -50,3 +50,11 @@ Of the 2,048 wheels up to rotation, 1,622 have no exact complements across the r
 The plate splits each ring into two rows. Gold columns have different digits, and a dot marks the start of five consecutive gold columns. When reading off the end of one row, continue at the left of the other row.
 
 Regenerate with `python3 -B four-bit-keyhole/mirror_family.py` (SVG to stdout).
+
+## The Two-Swap Wheel
+
+[Open the splice plate](two-swap-wheel.svg). Each four-bit suffix appears at the end of two five-bit words. Both can pass to either of the same two next words, so swap where those two joins lead. One swap splits the wheel into two loops. A second swap rejoins the loops exactly when it cuts one join in each loop: the two labels have to appear in the order A, B, A, B around the original wheel. If both B joins are on the same loop, the second swap splits it again instead.
+
+For the featured Five-Bit Mirror wheel, 34 of the 120 label pairs give a single new wheel. Swapping the exits at `0101` and `1100` preserves all 32 words but takes exact opposites across the rim from eight pairs to none. Each color tracks one intact strip of the original wheel. Read the digits across all strips in a loop and wrap to the start; each digit starts a five-bit word.
+
+Regenerate with `python3 -B four-bit-keyhole/splice.py` (SVG to stdout).

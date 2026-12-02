@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="525" viewBox="0 0 920 525" role="img" aria-labelledby="title desc">
+<title id="title">The Two-Swap Wheel</title>
+<desc id="desc">Four colored segments make one 32-word loop. Swapping the exits at A splits it into two loops; also swapping the exits at B makes one loop in a different order.</desc>
+<rect width="920" height="525" fill="#f2f5ef"/>
+<g fill="#172a32" font-family="sans-serif">
+<text x="24.000" y="46.000" font-size="31" font-weight="800" letter-spacing="1">THE TWO-SWAP WHEEL</text>
+<text x="24.000" y="76.000" font-size="17" font-weight="400">A = 0101 and B = 1100. Each labels two joins with the same four-bit overlap.</text>
+<text x="24.000" y="119.000" font-size="20" font-weight="700">Original: one loop</text>
+<g class="loop" data-row="0">
+<g class="piece" data-id="1"><title>7 words; A → B</title>
+<rect x="24" y="130" width="168" height="49" rx="5" fill="#f6d17b"/>
+<text x="32.000" y="147.000" font-size="13" font-weight="700">1  /  A → B</text>
+<text x="36.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="60.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="84.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="108.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="132.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="156.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="180.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<g class="piece" data-id="2"><title>10 words; B → A</title>
+<rect x="196" y="130" width="240" height="49" rx="5" fill="#a8dbc8"/>
+<text x="204.000" y="147.000" font-size="13" font-weight="700">2  /  B → A</text>
+<text x="208.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="232.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="256.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="280.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="304.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="328.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="352.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="376.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="400.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="424.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<g class="piece" data-id="3"><title>6 words; A → B</title>
+<rect x="440" y="130" width="144" height="49" rx="5" fill="#bdc9f1"/>
+<text x="448.000" y="147.000" font-size="13" font-weight="700">3  /  A → B</text>
+<text x="452.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="476.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="500.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="524.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="548.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="572.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<g class="piece" data-id="4"><title>9 words; B → A</title>
+<rect x="588" y="130" width="216" height="49" rx="5" fill="#f4bca7"/>
+<text x="596.000" y="147.000" font-size="13" font-weight="700">4  /  B → A</text>
+<text x="600.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="624.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="648.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="672.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="696.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="720.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="744.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="768.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="792.000" y="170.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<text x="24.000" y="200.000" font-size="14" font-weight="400">↻  32 words</text>
+</g>
+<text x="24.000" y="230.000" font-size="20" font-weight="700">Swap the two exits at A: two separate loops</text>
+<g class="loop" data-row="1">
+<g class="piece" data-id="1"><title>7 words; A → B</title>
+<rect x="24" y="241" width="168" height="49" rx="5" fill="#f6d17b"/>
+<text x="32.000" y="258.000" font-size="13" font-weight="700">1  /  A → B</text>
+<text x="36.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="60.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="84.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="108.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="132.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="156.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="180.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<g class="piece" data-id="2"><title>10 words; B → A</title>
+<rect x="196" y="241" width="240" height="49" rx="5" fill="#a8dbc8"/>
+<text x="204.000" y="258.000" font-size="13" font-weight="700">2  /  B → A</text>
+<text x="208.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="232.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="256.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="280.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="304.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="328.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="352.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="376.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="400.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="424.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<text x="24.000" y="311.000" font-size="14" font-weight="400">↻  17 words</text>
+</g>
+<g class="loop" data-row="1">
+<g class="piece" data-id="3"><title>6 words; A → B</title>
+<rect x="472" y="241" width="144" height="49" rx="5" fill="#bdc9f1"/>
+<text x="480.000" y="258.000" font-size="13" font-weight="700">3  /  A → B</text>
+<text x="484.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="508.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="532.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="556.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="580.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="604.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<g class="piece" data-id="4"><title>9 words; B → A</title>
+<rect x="620" y="241" width="216" height="49" rx="5" fill="#f4bca7"/>
+<text x="628.000" y="258.000" font-size="13" font-weight="700">4  /  B → A</text>
+<text x="632.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="656.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="680.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="704.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="728.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="752.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="776.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="800.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="824.000" y="281.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<text x="472.000" y="311.000" font-size="14" font-weight="400">↻  15 words</text>
+</g>
+<text x="24.000" y="341.000" font-size="20" font-weight="700">Swap the two exits at B as well: one new loop</text>
+<g class="loop" data-row="2">
+<g class="piece" data-id="1"><title>7 words; A → B</title>
+<rect x="24" y="352" width="168" height="49" rx="5" fill="#f6d17b"/>
+<text x="32.000" y="369.000" font-size="13" font-weight="700">1  /  A → B</text>
+<text x="36.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="60.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="84.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="108.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="132.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="156.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="180.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<g class="piece" data-id="4"><title>9 words; B → A</title>
+<rect x="196" y="352" width="216" height="49" rx="5" fill="#f4bca7"/>
+<text x="204.000" y="369.000" font-size="13" font-weight="700">4  /  B → A</text>
+<text x="208.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="232.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="256.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="280.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="304.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="328.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="352.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="376.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="400.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+</g>
+<g class="piece" data-id="3"><title>6 words; A → B</title>
+<rect x="416" y="352" width="144" height="49" rx="5" fill="#bdc9f1"/>
+<text x="424.000" y="369.000" font-size="13" font-weight="700">3  /  A → B</text>
+<text x="428.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="452.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="476.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="500.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="524.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="548.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<g class="piece" data-id="2"><title>10 words; B → A</title>
+<rect x="564" y="352" width="240" height="49" rx="5" fill="#a8dbc8"/>
+<text x="572.000" y="369.000" font-size="13" font-weight="700">2  /  B → A</text>
+<text x="576.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="600.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="624.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="648.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="672.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="696.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="720.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="744.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">0</text>
+<text x="768.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+<text x="792.000" y="392.000" font-size="17" font-weight="700" class="digit" text-anchor="middle" font-family="monospace">1</text>
+</g>
+<text x="24.000" y="422.000" font-size="14" font-weight="400">↻  32 words</text>
+</g>
+<text x="24.000" y="462.000" font-size="16" font-weight="400">Read each loop left to right, then wrap to its start. Each digit begins a five-bit word.</text>
+<text x="24.000" y="487.000" font-size="16" font-weight="400">34 of 120 label pairs alternate around this wheel. Only those swaps rejoin it.</text>
+<text x="24.000" y="512.000" font-size="16" font-weight="400">This splice keeps all 32 words but takes exact opposite pairs from 8 to 0.</text>
+</g>
+</svg>
