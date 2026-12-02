@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="486" viewBox="0 0 880 486" role="img" aria-labelledby="title desc">
+<title id="title">The Greedy Detour</title>
+<desc id="desc">The same maze twice. Reducing the crowd to four groups instead of five on turn two leads to a longer rally.</desc>
+<rect width="880" height="486" fill="#191b2c"/>
+<g fill="#f2eadc" font-family="sans-serif">
+<text x="28" y="54" font-size="36" font-weight="bold">The Greedy Detour</text>
+<text x="29" y="83" font-size="16">Fewer groups now can mean more commands later.</text>
+<text x="29" y="128" font-size="20" fill="#80e7c7">Shortest possible · 5 commands</text>
+<rect x="30" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M52 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M74 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M74 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M52 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="41" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="63" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="85" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="41" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="63" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="85" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="41" cy="205" r="5" fill="#80e7c7"/>
+<circle cx="63" cy="205" r="5" fill="#80e7c7"/>
+<circle cx="85" cy="205" r="5" fill="#80e7c7"/>
+<text x="63" y="234" font-size="14" text-anchor="middle">Start</text>
+<text x="63" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">9 groups</text>
+<rect x="136" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M158 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M180 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M180 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M158 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="147" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="169" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="191" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="147" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="169" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="191" cy="205" r="5" fill="#80e7c7"/>
+<text x="169" y="234" font-size="14" text-anchor="middle">North</text>
+<text x="169" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">6 groups</text>
+<rect x="234" y="142" width="82" height="115" rx="7" fill="none" stroke="#80e7c7" stroke-width="2"/>
+<rect x="242" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M264 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M286 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M286 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M264 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="253" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="275" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="253" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="275" cy="183" r="5" fill="#80e7c7"/>
+<circle cx="275" cy="205" r="5" fill="#80e7c7"/>
+<text x="275" y="234" font-size="14" text-anchor="middle">West</text>
+<text x="275" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">5 groups</text>
+<rect x="348" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M370 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M392 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M392 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M370 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="359" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="381" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="381" cy="183" r="5" fill="#80e7c7"/>
+<text x="381" y="234" font-size="14" text-anchor="middle">North</text>
+<text x="381" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">3 groups</text>
+<rect x="454" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M476 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M498 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M498 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M476 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="465" cy="161" r="5" fill="#80e7c7"/>
+<circle cx="487" cy="161" r="5" fill="#80e7c7"/>
+<text x="487" y="234" font-size="14" text-anchor="middle">North</text>
+<text x="487" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">2 groups</text>
+<rect x="560" y="150" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M582 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M604 172l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M604 194l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M582 194l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="571" cy="161" r="5" fill="#80e7c7"/>
+<text x="593" y="234" font-size="14" text-anchor="middle">West</text>
+<text x="593" y="250" font-size="12" text-anchor="middle" fill="#80e7c7">1 group</text>
+<text x="29" y="277" font-size="20" fill="#ffb976">Best with the greedy rule · 7 commands</text>
+<rect x="30" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M52 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M74 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M74 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M52 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="41" cy="310" r="5" fill="#ffb976"/>
+<circle cx="63" cy="310" r="5" fill="#ffb976"/>
+<circle cx="85" cy="310" r="5" fill="#ffb976"/>
+<circle cx="41" cy="332" r="5" fill="#ffb976"/>
+<circle cx="63" cy="332" r="5" fill="#ffb976"/>
+<circle cx="85" cy="332" r="5" fill="#ffb976"/>
+<circle cx="41" cy="354" r="5" fill="#ffb976"/>
+<circle cx="63" cy="354" r="5" fill="#ffb976"/>
+<circle cx="85" cy="354" r="5" fill="#ffb976"/>
+<text x="63" y="383" font-size="14" text-anchor="middle">Start</text>
+<text x="63" y="399" font-size="12" text-anchor="middle" fill="#ffb976">9 groups</text>
+<rect x="136" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M158 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M180 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M180 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M158 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="147" cy="310" r="5" fill="#ffb976"/>
+<circle cx="169" cy="310" r="5" fill="#ffb976"/>
+<circle cx="191" cy="310" r="5" fill="#ffb976"/>
+<circle cx="147" cy="332" r="5" fill="#ffb976"/>
+<circle cx="169" cy="332" r="5" fill="#ffb976"/>
+<circle cx="191" cy="354" r="5" fill="#ffb976"/>
+<text x="169" y="383" font-size="14" text-anchor="middle">North</text>
+<text x="169" y="399" font-size="12" text-anchor="middle" fill="#ffb976">6 groups</text>
+<rect x="234" y="291" width="82" height="115" rx="7" fill="none" stroke="#ffb976" stroke-width="2"/>
+<rect x="242" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M264 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M286 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M286 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M264 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="253" cy="310" r="5" fill="#ffb976"/>
+<circle cx="275" cy="310" r="5" fill="#ffb976"/>
+<circle cx="297" cy="310" r="5" fill="#ffb976"/>
+<circle cx="297" cy="354" r="5" fill="#ffb976"/>
+<text x="275" y="383" font-size="14" text-anchor="middle">North</text>
+<text x="275" y="399" font-size="12" text-anchor="middle" fill="#ffb976">4 groups</text>
+<rect x="348" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M370 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M392 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M392 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M370 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="381" cy="310" r="5" fill="#ffb976"/>
+<circle cx="403" cy="310" r="5" fill="#ffb976"/>
+<circle cx="403" cy="354" r="5" fill="#ffb976"/>
+<text x="381" y="383" font-size="14" text-anchor="middle">East</text>
+<text x="381" y="399" font-size="12" text-anchor="middle" fill="#ffb976">3 groups</text>
+<rect x="454" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M476 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M498 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M498 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M476 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="509" cy="310" r="5" fill="#ffb976"/>
+<circle cx="509" cy="354" r="5" fill="#ffb976"/>
+<text x="487" y="383" font-size="14" text-anchor="middle">East</text>
+<text x="487" y="399" font-size="12" text-anchor="middle" fill="#ffb976">2 groups</text>
+<rect x="560" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M582 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M604 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M604 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M582 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="593" cy="310" r="5" fill="#ffb976"/>
+<circle cx="593" cy="354" r="5" fill="#ffb976"/>
+<text x="593" y="383" font-size="14" text-anchor="middle">West</text>
+<text x="593" y="399" font-size="12" text-anchor="middle" fill="#ffb976">2 groups</text>
+<rect x="666" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M688 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M710 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M710 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M688 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="699" cy="310" r="5" fill="#ffb976"/>
+<circle cx="699" cy="332" r="5" fill="#ffb976"/>
+<text x="699" y="383" font-size="14" text-anchor="middle">North</text>
+<text x="699" y="399" font-size="12" text-anchor="middle" fill="#ffb976">2 groups</text>
+<rect x="772" y="299" width="66" height="66" rx="1" fill="#292d43" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M794 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M816 321l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M816 343l22 0" stroke="#aaa8bb" stroke-width="2"/>
+<path d="M794 343l0 22" stroke="#aaa8bb" stroke-width="2"/>
+<circle cx="805" cy="310" r="5" fill="#ffb976"/>
+<text x="805" y="383" font-size="14" text-anchor="middle">North</text>
+<text x="805" y="399" font-size="12" text-anchor="middle" fill="#ffb976">1 group</text>
+<text x="29" y="437" font-size="15">After the first North, another North leaves four groups; West leaves five but gathers them sooner.</text>
+<text x="29" y="462" font-size="15">Best-case greedy across 192 mazes: 118 tie · 56 take one extra command · 18 take two.</text>
+</g>
+</svg>
