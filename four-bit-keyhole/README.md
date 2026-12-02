@@ -42,3 +42,11 @@ Start at `00000` and move the wheel two ticks. The first pair is `00010` / `1110
 Of the 2,048 wheels up to rotation, 1,622 have no exact complements across the rim. Four wheels tie for the maximum of eight opposite pairs, and in each the eight pairs are consecutive. The tests independently count the wheels by considering both possible orders of the two bits that can follow each four-bit suffix.
 
 </details>
+
+## One Wheel, Four Ways
+
+[Open the comparison plate](mirror-family.svg). All four record-setting wheels come from one: keep it as is, swap `0` and `1`, read backward, or do both. After each change, rotate the wheel to its unique `00000` window. Swapping the digits keeps opposite digits different wherever they already differed; reading backward reverses the order of the windows without changing which opposite words complement each other.
+
+The plate splits each ring into two rows. Gold columns have different digits, and a dot marks the start of five consecutive gold columns. When reading off the end of one row, continue at the left of the other row.
+
+Regenerate with `python3 -B four-bit-keyhole/mirror_family.py` (SVG to stdout).

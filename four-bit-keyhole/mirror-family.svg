@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="528" viewBox="0 0 984 528" role="img" aria-labelledby="title desc">
+<title id="title">One Wheel, Four Ways</title>
+<desc id="desc">The four best Five-Bit Mirror wheels, each split into two halves. Gold pairs are opposite digits that differ. A dot marks the start of five consecutive gold pairs.</desc>
+<rect width="984" height="528" fill="#f2f5ef"/>
+<g fill="#172a32" font-family="sans-serif">
+<text x="18.000" y="46.000" font-size="30" font-weight="800" letter-spacing="1">ONE WHEEL, FOUR WAYS</text>
+<text x="18.000" y="76.000" font-size="18" font-weight="400">The same record: eight opposite word pairs change every digit.</text>
+<g class="panel" transform="translate(18 98)">
+<rect width="466" height="158" rx="12" fill="#fffdf8" stroke="#d5ded8"/>
+<text x="18.000" y="30.000" font-size="19" font-weight="700">A / Original</text>
+<g class="pair" data-start="0"><title>Slots 0 and 16: 0 / 0</title>
+<rect x="62" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="73.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="73.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="1"><title>Slots 1 and 17: 0 / 0</title>
+<rect x="86" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="97.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="97.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="2"><title>Slots 2 and 18: 0 / 1</title>
+<rect x="110" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="121.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="121.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="121" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="3"><title>Slots 3 and 19: 0 / 1</title>
+<rect x="134" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="145.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="145.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="145" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="4"><title>Slots 4 and 20: 0 / 1</title>
+<rect x="158" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="169.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="169.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="169" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="5"><title>Slots 5 and 21: 1 / 0</title>
+<rect x="182" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="193.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="193.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="193" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="6"><title>Slots 6 and 22: 0 / 1</title>
+<rect x="206" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="217.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="217.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="217" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="7"><title>Slots 7 and 23: 0 / 1</title>
+<rect x="230" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="241.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="241.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="241" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="8"><title>Slots 8 and 24: 1 / 0</title>
+<rect x="254" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="265.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="265.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="265" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="9"><title>Slots 9 and 25: 0 / 1</title>
+<rect x="278" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="289.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="289.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="289" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="10"><title>Slots 10 and 26: 1 / 0</title>
+<rect x="302" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="313.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="313.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="11"><title>Slots 11 and 27: 0 / 1</title>
+<rect x="326" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="337.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="337.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="12"><title>Slots 12 and 28: 0 / 1</title>
+<rect x="350" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="361.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="361.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="13"><title>Slots 13 and 29: 0 / 1</title>
+<rect x="374" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="385.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="385.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="14"><title>Slots 14 and 30: 1 / 1</title>
+<rect x="398" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="409.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="409.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="15"><title>Slots 15 and 31: 1 / 1</title>
+<rect x="422" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="433.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="433.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<text x="18.000" y="70.000" font-size="13" font-weight="400">0–15</text>
+<text x="18.000" y="98.000" font-size="13" font-weight="400">16–31</text>
+<text x="18.000" y="136.000" font-size="13" font-weight="400">start</text>
+</g>
+<g class="panel" transform="translate(500 98)">
+<rect width="466" height="158" rx="12" fill="#fffdf8" stroke="#d5ded8"/>
+<text x="18.000" y="30.000" font-size="19" font-weight="700">B / Swap 0 and 1</text>
+<g class="pair" data-start="0"><title>Slots 0 and 16: 0 / 1</title>
+<rect x="62" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="73.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="73.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="1"><title>Slots 1 and 17: 0 / 1</title>
+<rect x="86" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="97.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="97.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="2"><title>Slots 2 and 18: 0 / 1</title>
+<rect x="110" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="121.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="121.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="3"><title>Slots 3 and 19: 0 / 0</title>
+<rect x="134" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="145.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="145.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="4"><title>Slots 4 and 20: 0 / 0</title>
+<rect x="158" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="169.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="169.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="5"><title>Slots 5 and 21: 1 / 1</title>
+<rect x="182" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="193.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="193.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="6"><title>Slots 6 and 22: 1 / 1</title>
+<rect x="206" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="217.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="217.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="7"><title>Slots 7 and 23: 1 / 0</title>
+<rect x="230" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="241.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="241.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="241" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="8"><title>Slots 8 and 24: 1 / 0</title>
+<rect x="254" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="265.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="265.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="265" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="9"><title>Slots 9 and 25: 1 / 0</title>
+<rect x="278" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="289.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="289.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="289" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="10"><title>Slots 10 and 26: 0 / 1</title>
+<rect x="302" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="313.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="313.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="313" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="11"><title>Slots 11 and 27: 1 / 0</title>
+<rect x="326" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="337.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="337.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="337" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="12"><title>Slots 12 and 28: 1 / 0</title>
+<rect x="350" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="361.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="361.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="361" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="13"><title>Slots 13 and 29: 0 / 1</title>
+<rect x="374" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="385.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="385.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="385" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="14"><title>Slots 14 and 30: 1 / 0</title>
+<rect x="398" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="409.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="409.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="409" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="15"><title>Slots 15 and 31: 0 / 1</title>
+<rect x="422" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="433.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="433.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<text x="18.000" y="70.000" font-size="13" font-weight="400">0–15</text>
+<text x="18.000" y="98.000" font-size="13" font-weight="400">16–31</text>
+<text x="18.000" y="136.000" font-size="13" font-weight="400">start</text>
+</g>
+<g class="panel" transform="translate(18 272)">
+<rect width="466" height="158" rx="12" fill="#fffdf8" stroke="#d5ded8"/>
+<text x="18.000" y="30.000" font-size="19" font-weight="700">C / Read backward</text>
+<g class="pair" data-start="0"><title>Slots 0 and 16: 0 / 1</title>
+<rect x="62" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="73.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="73.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="1"><title>Slots 1 and 17: 0 / 1</title>
+<rect x="86" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="97.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="97.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="2"><title>Slots 2 and 18: 0 / 1</title>
+<rect x="110" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="121.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="121.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="3"><title>Slots 3 and 19: 0 / 0</title>
+<rect x="134" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="145.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="145.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="4"><title>Slots 4 and 20: 0 / 0</title>
+<rect x="158" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="169.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="169.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="5"><title>Slots 5 and 21: 1 / 1</title>
+<rect x="182" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="193.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="193.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="6"><title>Slots 6 and 22: 1 / 1</title>
+<rect x="206" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="217.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="217.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="7"><title>Slots 7 and 23: 1 / 0</title>
+<rect x="230" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="241.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="241.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="241" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="8"><title>Slots 8 and 24: 1 / 0</title>
+<rect x="254" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="265.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="265.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="265" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="9"><title>Slots 9 and 25: 1 / 0</title>
+<rect x="278" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="289.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="289.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="289" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="10"><title>Slots 10 and 26: 0 / 1</title>
+<rect x="302" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="313.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="313.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="313" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="11"><title>Slots 11 and 27: 1 / 0</title>
+<rect x="326" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="337.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="337.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="337" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="12"><title>Slots 12 and 28: 0 / 1</title>
+<rect x="350" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="361.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="361.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="361" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="13"><title>Slots 13 and 29: 1 / 0</title>
+<rect x="374" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="385.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="385.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="385" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="14"><title>Slots 14 and 30: 1 / 0</title>
+<rect x="398" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="409.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="409.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="409" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="15"><title>Slots 15 and 31: 0 / 1</title>
+<rect x="422" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="433.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="433.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<text x="18.000" y="70.000" font-size="13" font-weight="400">0–15</text>
+<text x="18.000" y="98.000" font-size="13" font-weight="400">16–31</text>
+<text x="18.000" y="136.000" font-size="13" font-weight="400">start</text>
+</g>
+<g class="panel" transform="translate(500 272)">
+<rect width="466" height="158" rx="12" fill="#fffdf8" stroke="#d5ded8"/>
+<text x="18.000" y="30.000" font-size="19" font-weight="700">D / Swap and read backward</text>
+<g class="pair" data-start="0"><title>Slots 0 and 16: 0 / 0</title>
+<rect x="62" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="73.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="73.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="1"><title>Slots 1 and 17: 0 / 0</title>
+<rect x="86" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="97.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="97.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="2"><title>Slots 2 and 18: 0 / 1</title>
+<rect x="110" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="121.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="121.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="121" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="3"><title>Slots 3 and 19: 0 / 1</title>
+<rect x="134" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="145.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="145.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="145" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="4"><title>Slots 4 and 20: 0 / 1</title>
+<rect x="158" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="169.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="169.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="169" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="5"><title>Slots 5 and 21: 1 / 0</title>
+<rect x="182" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="193.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="193.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="193" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="6"><title>Slots 6 and 22: 0 / 1</title>
+<rect x="206" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="217.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="217.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="217" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="7"><title>Slots 7 and 23: 1 / 0</title>
+<rect x="230" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="241.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="241.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<circle class="start" cx="241" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="8"><title>Slots 8 and 24: 0 / 1</title>
+<rect x="254" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="265.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="265.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="265" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="9"><title>Slots 9 and 25: 0 / 1</title>
+<rect x="278" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="289.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="289.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<circle class="start" cx="289" cy="131" r="4" fill="#b05224"/>
+</g>
+<g class="pair" data-start="10"><title>Slots 10 and 26: 1 / 0</title>
+<rect x="302" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="313.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="313.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+</g>
+<g class="pair" data-start="11"><title>Slots 11 and 27: 0 / 1</title>
+<rect x="326" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="337.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="337.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="12"><title>Slots 12 and 28: 0 / 1</title>
+<rect x="350" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="361.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="361.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="13"><title>Slots 13 and 29: 0 / 1</title>
+<rect x="374" y="47" width="22" height="62" rx="4" fill="#f6d17b"/>
+<text x="385.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">0</text>
+<text x="385.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="14"><title>Slots 14 and 30: 1 / 1</title>
+<rect x="398" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="409.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="409.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<g class="pair" data-start="15"><title>Slots 15 and 31: 1 / 1</title>
+<rect x="422" y="47" width="22" height="62" rx="4" fill="#e9eeeb"/>
+<text x="433.000" y="70.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+<text x="433.000" y="98.000" font-size="17" font-weight="700" class="digit" text-anchor="middle">1</text>
+</g>
+<text x="18.000" y="70.000" font-size="13" font-weight="400">0–15</text>
+<text x="18.000" y="98.000" font-size="13" font-weight="400">16–31</text>
+<text x="18.000" y="136.000" font-size="13" font-weight="400">start</text>
+</g>
+<text x="18.000" y="463.000" font-size="16" font-weight="400">Each wheel is rotated to start at 00000, then split into two halves.</text>
+<text x="18.000" y="488.000" font-size="16" font-weight="400">Gold = opposite digits differ.  Dot = a five-digit window starts here and flips all five.</text>
+<text x="18.000" y="513.000" font-size="16" font-weight="400">Read columns cyclically: at the right edge, wrap to the left and swap rows.</text>
+</g>
+</svg>
