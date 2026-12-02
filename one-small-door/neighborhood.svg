@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+<title id="title">The Neighborhood Door</title>
+<desc id="desc">Six possible new doors in one maze. Compare the detour at each wall with the total savings across all cell pairs.</desc>
+<rect width="760" height="470" fill="#101b26"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="36" font-size="13" fill="#62dbc4" text-anchor="start">OPEN BENCH / MAZE STUDY</text>
+<text x="34" y="82" font-size="38" fill="#f0eee3" text-anchor="start">The Neighborhood Door</text>
+<text x="34" y="114" font-size="19" fill="#a8bbca" text-anchor="start">The biggest detour isn’t always the best shortcut.</text>
+<rect x="34" y="166" width="272" height="204" fill="#182835" stroke="#5d7487" stroke-width="3"/>
+<line x1="102" y1="166" x2="102" y2="234" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-A" cx="102" cy="200" r="12" fill="#b6a5ff"/>
+<text x="102" y="205" font-size="14" fill="#101b26" text-anchor="middle">A</text>
+<line x1="238" y1="166" x2="238" y2="234" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-B" cx="238" cy="200" r="12" fill="#b6a5ff"/>
+<text x="238" y="205" font-size="14" fill="#101b26" text-anchor="middle">B</text>
+<line x1="170" y1="234" x2="170" y2="302" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-C" cx="170" cy="268" r="12" fill="#62dbc4"/>
+<text x="170" y="273" font-size="14" fill="#101b26" text-anchor="middle">C</text>
+<line x1="102" y1="302" x2="102" y2="370" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-D" cx="102" cy="336" r="12" fill="#b6a5ff"/>
+<text x="102" y="341" font-size="14" fill="#101b26" text-anchor="middle">D</text>
+<line x1="170" y1="302" x2="170" y2="370" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-E" cx="170" cy="336" r="12" fill="#ffcb75"/>
+<text x="170" y="341" font-size="14" fill="#101b26" text-anchor="middle">E</text>
+<line x1="238" y1="302" x2="238" y2="370" stroke="#5d7487" stroke-width="3" />
+<circle id="wall-F" cx="238" cy="336" r="12" fill="#b6a5ff"/>
+<text x="238" y="341" font-size="14" fill="#101b26" text-anchor="middle">F</text>
+<text x="342" y="160" font-size="14" fill="#a8bbca" text-anchor="start">Wall</text>
+<text x="435" y="160" font-size="14" fill="#a8bbca" text-anchor="end">Detour</text>
+<text x="480" y="160" font-size="14" fill="#a8bbca" text-anchor="start">Total steps saved</text>
+<text x="726" y="160" font-size="14" fill="#a8bbca" text-anchor="end">Pairs helped</text>
+<text x="354" y="195" font-size="16" fill="#b6a5ff" text-anchor="middle">A</text>
+<text x="435" y="195" font-size="16" fill="#f0eee3" text-anchor="end">3</text>
+<rect id="saving-A" x="480" y="183" width="35.840" height="14" fill="#b6a5ff"><title>A: 14 steps saved across 7 pairs</title></rect>
+<text x="648" y="195" font-size="16" fill="#f0eee3" text-anchor="end">14</text>
+<text x="726" y="195" font-size="16" fill="#f0eee3" text-anchor="end">7</text>
+<text x="354" y="227" font-size="16" fill="#b6a5ff" text-anchor="middle">B</text>
+<text x="435" y="227" font-size="16" fill="#f0eee3" text-anchor="end">3</text>
+<rect id="saving-B" x="480" y="215" width="35.840" height="14" fill="#b6a5ff"><title>B: 14 steps saved across 7 pairs</title></rect>
+<text x="648" y="227" font-size="16" fill="#f0eee3" text-anchor="end">14</text>
+<text x="726" y="227" font-size="16" fill="#f0eee3" text-anchor="end">7</text>
+<text x="354" y="259" font-size="16" fill="#62dbc4" text-anchor="middle">C</text>
+<text x="435" y="259" font-size="16" fill="#f0eee3" text-anchor="end">3</text>
+<rect id="saving-C" x="480" y="247" width="128.000" height="14" fill="#62dbc4"><title>C: 50 steps saved across 25 pairs</title></rect>
+<text x="648" y="259" font-size="16" fill="#f0eee3" text-anchor="end">50</text>
+<text x="726" y="259" font-size="16" fill="#f0eee3" text-anchor="end">25</text>
+<text x="354" y="291" font-size="16" fill="#b6a5ff" text-anchor="middle">D</text>
+<text x="435" y="291" font-size="16" fill="#f0eee3" text-anchor="end">3</text>
+<rect id="saving-D" x="480" y="279" width="5.120" height="14" fill="#b6a5ff"><title>D: 2 steps saved across 1 pairs</title></rect>
+<text x="648" y="291" font-size="16" fill="#f0eee3" text-anchor="end">2</text>
+<text x="726" y="291" font-size="16" fill="#f0eee3" text-anchor="end">1</text>
+<text x="354" y="323" font-size="16" fill="#ffcb75" text-anchor="middle">E</text>
+<text x="435" y="323" font-size="16" fill="#f0eee3" text-anchor="end">5</text>
+<rect id="saving-E" x="480" y="311" width="51.200" height="14" fill="#ffcb75"><title>E: 20 steps saved across 9 pairs</title></rect>
+<text x="648" y="323" font-size="16" fill="#f0eee3" text-anchor="end">20</text>
+<text x="726" y="323" font-size="16" fill="#f0eee3" text-anchor="end">9</text>
+<text x="354" y="355" font-size="16" fill="#b6a5ff" text-anchor="middle">F</text>
+<text x="435" y="355" font-size="16" fill="#f0eee3" text-anchor="end">3</text>
+<rect id="saving-F" x="480" y="343" width="5.120" height="14" fill="#b6a5ff"><title>F: 2 steps saved across 1 pairs</title></rect>
+<text x="648" y="355" font-size="16" fill="#f0eee3" text-anchor="end">2</text>
+<text x="726" y="355" font-size="16" fill="#f0eee3" text-anchor="end">1</text>
+<text x="34" y="406" font-size="15" fill="#ffcb75" text-anchor="start">Gold: longest detour</text>
+<text x="232" y="406" font-size="15" fill="#62dbc4" text-anchor="start">Teal: most steps saved across all 66 unordered pairs</text>
+<text x="34" y="441" font-size="16" fill="#f0eee3" text-anchor="start">In 1,230 of 2,415 mazes, no longest-detour door is best overall.</text>
+</g></svg>
