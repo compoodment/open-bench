@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="515" viewBox="0 0 1000 515" role="img" aria-labelledby="title desc">
+<title id="title">The Mirror Detour</title>
+<desc id="desc">A 5-move route from Five-Bit Mirror to its bitwise complement keeps at least 3 exact opposite word pairs at every stop. Requiring four instead traps the starting wheel in a triangle.</desc>
+<rect width="1000" height="515" fill="#15242d"/>
+<g fill="#f3edda" font-family="sans-serif">
+<text x="30.000" y="55.000" font-size="38" font-weight="800" letter-spacing="2">THE MIRROR DETOUR</text>
+<text x="30.000" y="88.000" font-size="18" font-weight="400">Two extra moves are enough to keep some exact opposites all the way across.</text>
+<rect x="30" y="114" width="558" height="316" rx="12" fill="#223641"/>
+<rect x="606" y="114" width="364" height="316" rx="12" fill="#223641"/>
+<text x="50.000" y="148.000" font-size="16" font-weight="800">KEEP AT LEAST 3  /  SHORTEST DETOUR</text>
+<text x="51.000" y="178.000" font-size="12" font-weight="700">MOVE</text>
+<text x="110.000" y="178.000" font-size="12" font-weight="700">OPPOSITE STOPS</text>
+<text x="346.000" y="178.000" font-size="12" font-weight="700">PAIRS</text>
+<text x="419.000" y="178.000" font-size="12" font-weight="700">JOINS JUST SWAPPED</text>
+<text x="627.000" y="148.000" font-size="16" font-weight="800">KEEP AT LEAST 4  /  NO WAY OUT</text>
+<g class="stage" data-key="55569"><title>00000100101000110011101101011111</title>
+<text x="53.000" y="211.000" font-size="17" font-weight="700">0</text>
+<rect class="stop" x="110" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="124" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="138" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="152" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="166" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="180" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="194" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="208" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="222" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="236" y="200" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="250" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="264" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="278" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="292" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="306" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="320" y="200" width="11" height="12" rx="2" fill="#455b68"/>
+<text x="351.000" y="211.000" font-size="17" font-weight="800">8</text>
+<text x="419.000" y="211.000" font-size="15" font-weight="400" font-family="monospace">START</text>
+</g>
+<g class="stage" data-key="55641"><title>00000100101000111011001101011111</title>
+<text x="53.000" y="248.000" font-size="17" font-weight="700">1</text>
+<rect class="stop" x="110" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="124" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="138" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="152" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="166" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="180" y="237" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="194" y="237" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="208" y="237" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="222" y="237" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="236" y="237" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="250" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="264" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="278" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="292" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="306" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="320" y="237" width="11" height="12" rx="2" fill="#455b68"/>
+<text x="351.000" y="248.000" font-size="17" font-weight="800">5</text>
+<text x="419.000" y="248.000" font-size="15" font-weight="400" font-family="monospace">0011 · 0110</text>
+</g>
+<g class="stage" data-key="55417"><title>00000100101111100011101100110101</title>
+<text x="53.000" y="285.000" font-size="17" font-weight="700">2</text>
+<rect class="stop" x="110" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="124" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="138" y="274" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="152" y="274" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="166" y="274" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="180" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="194" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="208" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="222" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="236" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="250" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="264" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="278" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="292" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="306" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="320" y="274" width="11" height="12" rx="2" fill="#455b68"/>
+<text x="351.000" y="285.000" font-size="17" font-weight="800">3</text>
+<text x="419.000" y="285.000" font-size="15" font-weight="400" font-family="monospace">0101 · 1000</text>
+</g>
+<g class="stage" data-key="39035"><title>00000111000100101111101100110101</title>
+<text x="53.000" y="322.000" font-size="17" font-weight="700">3</text>
+<rect class="stop" x="110" y="311" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="124" y="311" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="138" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="152" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="166" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="180" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="194" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="208" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="222" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="236" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="250" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="264" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="278" y="311" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="292" y="311" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="306" y="311" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="320" y="311" width="11" height="12" rx="2" fill="#ffd279"/>
+<text x="351.000" y="322.000" font-size="17" font-weight="800">5</text>
+<text x="419.000" y="322.000" font-size="15" font-weight="400" font-family="monospace">0001 · 1110</text>
+</g>
+<g class="stage" data-key="39131"><title>00000111110110011010111000100101</title>
+<text x="53.000" y="359.000" font-size="17" font-weight="700">4</text>
+<rect class="stop" x="110" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="124" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="138" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="152" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="166" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="180" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="194" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="208" y="348" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="222" y="348" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="236" y="348" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="250" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="264" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="278" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="292" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="306" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="320" y="348" width="11" height="12" rx="2" fill="#455b68"/>
+<text x="351.000" y="359.000" font-size="17" font-weight="800">3</text>
+<text x="419.000" y="359.000" font-size="15" font-weight="400" font-family="monospace">0101 · 0111</text>
+</g>
+<g class="stage" data-key="34971"><title>00000111110110101110011000100101</title>
+<text x="53.000" y="396.000" font-size="17" font-weight="700">5</text>
+<rect class="stop" x="110" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="124" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="138" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="152" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="166" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="180" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="194" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<rect class="stop" x="208" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="222" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="236" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="250" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="264" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="278" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="292" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="306" y="385" width="11" height="12" rx="2" fill="#ffd279"/>
+<rect class="stop" x="320" y="385" width="11" height="12" rx="2" fill="#455b68"/>
+<text x="351.000" y="396.000" font-size="17" font-weight="800">8</text>
+<text x="419.000" y="396.000" font-size="15" font-weight="400" font-family="monospace">0110 · 1100</text>
+</g>
+<path class="edge" data-a="55569" data-b="55641" d="M691 219 L887 219" stroke="#82b3b1" stroke-width="2"/>
+<path class="edge" data-a="55569" data-b="63825" d="M691 219 L789 324" stroke="#82b3b1" stroke-width="2"/>
+<path class="edge" data-a="55641" data-b="63825" d="M887 219 L789 324" stroke="#82b3b1" stroke-width="2"/>
+<g class="blocked" data-key="55569"><title>00000100101000110011101101011111</title>
+<circle cx="691" cy="219" r="22" fill="#ffd279"/>
+<text x="691.000" y="225.000" font-size="20" font-weight="800" text-anchor="middle" fill="#15242d">8</text>
+</g>
+<g class="blocked" data-key="55641"><title>00000100101000111011001101011111</title>
+<circle cx="887" cy="219" r="22" fill="#82b3b1"/>
+<text x="887.000" y="225.000" font-size="20" font-weight="800" text-anchor="middle" fill="#15242d">5</text>
+</g>
+<g class="blocked" data-key="63825"><title>00000100101000110110011101011111</title>
+<circle cx="789" cy="324" r="22" fill="#82b3b1"/>
+<text x="789.000" y="330.000" font-size="20" font-weight="800" text-anchor="middle" fill="#15242d">4</text>
+</g>
+<text x="691.000" y="187.000" font-size="12" font-weight="800" text-anchor="middle">START</text>
+<text x="627.000" y="382.000" font-size="16" font-weight="400">Only 3 wheels reachable at this floor.</text>
+<text x="627.000" y="406.000" font-size="16" font-weight="400">The bit-flipped wheel is not one of them.</text>
+<text x="30.000" y="466.000" font-size="16" font-weight="400">Gold tiles mark stops where all five digits change across a half-turn.</text>
+<text x="30.000" y="491.000" font-size="16" font-weight="400">Each move swaps two joins and leaves a single wheel showing all 32 words.</text>
+</g>
+</svg>

@@ -76,3 +76,11 @@ Regenerate with `python3 -B four-bit-keyhole/swap_distance.py` (SVG to stdout).
 Follow the lines from left to right; a crossing isn't a junction. The tiles mark the 16 half-turn comparisons starting at `00000`. The generator tries just the swaps that fix two differences, since a shortest three-move route has no room to do anything else. The test checks all 90 ordered ways of pairing those six switches with a separate five-bit register walk.
 
 Regenerate with `python3 -B four-bit-keyhole/mirror_gap.py` (SVG to stdout).
+
+## The Mirror Detour
+
+[Open the detour plate](mirror-detour.svg). Take five moves instead of three and the exact-opposite count goes **8 → 5 → 3 → 5 → 3 → 8**. Under the same two-join move rule, five is the fewest moves that keep at least three pairs throughout. Four pairs throughout is impossible: the starting wheel and its two eligible neighbors form a closed triangle, and the bit-flipped wheel is outside it.
+
+The search keeps only wheels meeting the chosen minimum and explores them one move at a time. The plate shows the two join labels swapped on each move; hover a row or triangle node for its wheel's digits, starting at `00000`.
+
+Regenerate with `python3 -B four-bit-keyhole/mirror_detour.py` (SVG to stdout).
