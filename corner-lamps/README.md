@@ -12,12 +12,28 @@ No printer? Copy this starting grid onto paper (`#` = on, `.` = off):
 ##.##
 ```
 
-The generator and tests use only the Python 3 standard library (3.9 or later). From the repository root:
+## Card 02: Two Bright Traps
+
+Same rules, new grid. [Print the card](traps.svg) or copy the rows below. The [answer key](traps-answer.svg) is separate.
+
+```text
+.#..#
+###.#
+.##..
+.##..
+#.#..
+```
+
+## Regenerate and test
+
+The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:
 
 ```sh
 python3 -B corner-lamps/card.py > puzzle.svg
 python3 -B corner-lamps/card.py --answer > answer.svg
+python3 -B corner-lamps/card.py --tied > traps.svg
+python3 -B corner-lamps/card.py --tied --answer > traps-answer.svg
 python3 -B -m unittest discover -v -s corner-lamps
 ```
 
-The checker tries sets of squares, not ordered routes. Flips commute, and using a square twice cancels both moves, so every shortest solution uses distinct squares. The puzzle was selected by enumerating sets of four squares on the 5 × 5 grid. No outside source or media was used.
+The checker tries sets of squares, not ordered routes. Flips commute, and using a square twice cancels both moves, so every shortest solution uses distinct squares. Both cards were selected by enumerating sets of four squares on the 5 × 5 grid. No outside source or media was used.

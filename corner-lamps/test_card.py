@@ -41,23 +41,52 @@ class CornerLamps(unittest.TestCase):
         (route,) = card.solutions(card.bits(card.START), 4)
         self.assertEqual(set(map(frozenset, best)), {frozenset(card.corners(s)) for s in route})
 
+    def test_tied_openers(self):
+        # Build moves from diagonals, not the generator's coordinate routines.
+        grid = [(x, y) for y in range(5) for x in range(5)]
+        lamps = {p for p in grid if card.TIED[p[1]][p[0]] == '#'}
+        moves = {(a, b): {(x, y), (x, v), (u, y), (u, v)}
+                 for a, b in combinations(grid, 2)
+                 for (x, y), (u, v) in [(a, b)] if u-x == v-y > 0}
+        clean = [m for m, dots in moves.items() if dots <= lamps]
+        self.assertEqual(clean, [((1, 1), (2, 2)), ((1, 2), (2, 3))])
+        targets = [lamps, *(lamps ^ moves[m] for m in clean)]
+        matches = [[0] * 6 for _ in targets]
+        for k in range(6):
+            for batch in combinations(moves.values(), k):
+                result = set()
+                for dots in batch:
+                    result ^= dots
+                for target, counts in zip(targets, matches):
+                    if result == target:
+                        counts[k] += 1
+        self.assertEqual(matches[0][:5], [0, 0, 0, 0, 1])
+        self.assertEqual([next(k for k, n in enumerate(row) if n) for row in matches], [4, 4, 5])
+        # Both delays are attainable without taking back the opening move.
+        for first, total in [((1, 1, 1), 5), ((1, 2, 1), 6)]:
+            self.assertTrue(list(card.solutions(card.bits(card.TIED), total, first)))
+
     def test_plates(self):
-        for answer, name in [(False, 'puzzle.svg'), (True, 'answer.svg')]:
-            svg = card.draw(answer)
+        for answer, tied, name in [(False, False, 'puzzle.svg'), (True, False, 'answer.svg'),
+                                   (False, True, 'traps.svg'), (True, True, 'traps-answer.svg')]:
+            svg = card.draw(answer, tied)
             self.assertEqual(Path(__file__).with_name(name).read_bytes(), svg.encode())
             root = ET.fromstring(svg)
             ns = {'s': 'http://www.w3.org/2000/svg'}
             dots = root.findall('s:circle', ns)
+            state = card.bits(card.TIED if tied else card.START)
+            groups = [sum(1 << j for j, dot in enumerate(dots[i:i+25])
+                          if dot.attrib['class'] == 'on') for i in range(0, len(dots), 25)]
             if answer:
-                state = card.bits(card.START)
                 (route,) = card.solutions(state, 4)
+                self.assertEqual(len(groups), 4)
                 for i, square in enumerate(route):
                     state ^= card.flip(square)
-                    self.assertEqual(sum(1 << j for j, dot in enumerate(dots[i*25:(i+1)*25])
-                                         if dot.attrib['class'] == 'on'), state)
+                    self.assertEqual(groups[i], state)
                 self.assertEqual(state, 0)
                 self.assertEqual(len(dots), 100)
             else:
-                self.assertEqual(sum(1 for dot in dots if dot.attrib['class'] == 'on'), 12)
+                self.assertEqual(state.bit_count(), 12)
+                self.assertEqual(groups, [state, 0, 0, 0, 0])
                 self.assertEqual(len(dots), 125)
                 self.assertEqual(root.findall('s:rect[@class="outline"]', ns), [])

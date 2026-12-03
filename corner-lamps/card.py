@@ -6,6 +6,7 @@ from itertools import combinations
 
 N = 5
 START = ('...##', '...##', '.#..#', '#..#.', '##.##')
+TIED = ('.#..#', '###.#', '.##..', '.##..', '#.#..')
 Square = tuple[int, int, int]  # upper left column, upper left row, side length
 
 
@@ -71,15 +72,17 @@ def span(square):
     return f'{"ABCDE"[x]}{y+1} to {"ABCDE"[u]}{v+1}'
 
 
-def draw(answer=False):
+def draw(answer=False, tied=False):
     label = 'Answer key' if answer else 'Puzzle card'
+    rows = TIED if tied else START
+    name = 'Two Bright Traps' if tied else 'Corner Lamps'
     desc = ('The four moves that turn all the lamps off, with the grid after each move.' if answer
             else 'Switch off the twelve filled lamps in four moves. The starting rows are: '
-                 + ', '.join(START) + '. Four blank grids are provided for working.')
+                 + ', '.join(rows) + '. Four blank grids are provided for working.')
     out = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" '
         'viewBox="0 0 816 1056" role="img" aria-labelledby="title desc">',
-        f'<title id="title">Corner Lamps — {label}</title>', f'<desc id="desc">{desc}</desc>',
+        f'<title id="title">{name} — {label}</title>', f'<desc id="desc">{desc}</desc>',
         '''<style>
         text { font-family: sans-serif; fill: #182b36; }
         .hero { font-family: serif; font-size: 64px; }
@@ -95,13 +98,13 @@ def draw(answer=False):
         </style>''',
         '<rect width="816" height="1056" fill="white"/>',
         text(56, 70, f'OPEN BENCH / {label.upper()}', 'tag'),
-        text(54, 140, 'Corner Lamps', 'hero'),
+        text(54, 140, name, 'hero'),
         '<path class="rule" d="M56 163H760 M56 986H760"/>',
     ]
-    start = bits(START)
+    start = bits(rows)
     if answer:
         (route,) = solutions(start, 4)
-        (bait,) = (s for s in SQUARES if start & flip(s) == flip(s))
+        baits = tuple(s for s in SQUARES if start & flip(s) == flip(s))
         out += [text(56, 207, 'These are the only four squares that work together.'),
                 text(56, 238, 'Play them in any order. The grids show the lamps after each move.')]
         state = start
@@ -110,9 +113,16 @@ def draw(answer=False):
             state ^= flip(square)
             out += [text(x-38, y-62, f'{i+1} / {span(square)}', 'tag'),
                     *board(x, y, 44, state, square)]
-        out += [text(56, 895, 'THE TEMPTING SQUARE', 'tag'),
-                text(56, 928, f'{span(bait)} turns off four lamps at once. But if you start there,'),
-                text(56, 955, 'you need at least five moves total, not four.')]
+        if tied:
+            a, b = baits
+            out += [text(56, 895, 'SAME FIRST GAIN, DIFFERENT COST', 'tag'),
+                    text(56, 928, 'Both squares turn off four lamps, but neither fits the solution.'),
+                    text(56, 955, f'{span(a)} needs five moves total; {span(b)} needs six.')]
+        else:
+            (bait,) = baits
+            out += [text(56, 895, 'THE TEMPTING SQUARE', 'tag'),
+                    text(56, 928, f'{span(bait)} turns off four lamps at once. But if you start there,'),
+                    text(56, 955, 'you need at least five moves total, not four.')]
     else:
         out += [text(56, 209, 'Turn off all twelve filled lamps in four moves.'),
                 text(56, 270, 'START', 'tag'), *board(85, 314, 46, start),
@@ -128,11 +138,13 @@ def draw(answer=False):
         for i in range(4):
             x = 81 + i*179
             out += [text(x-25, 705, f'MOVE {i+1}', 'tag'), *board(x, 771, 30)]
-    out += [text(56, 1020, 'CORNER LAMPS / 01', 'tag'), '</svg>']
+    out += [text(56, 1020, 'CORNER LAMPS / 02' if tied else 'CORNER LAMPS / 01', 'tag'), '</svg>']
     return '\n'.join(out) + '\n'
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--answer', action='store_true', help='draw the spoiler instead of the card')
-    print(draw(parser.parse_args().answer), end='')
+    parser.add_argument('--tied', action='store_true', help='draw the Two Bright Traps card')
+    args = parser.parse_args()
+    print(draw(args.answer, args.tied), end='')
