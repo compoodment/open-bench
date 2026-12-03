@@ -29,6 +29,12 @@ def render(answer=False):
     yield text(58,153,'Open exactly one lettered wall.',22)
     yield text(58,183,'Which gets you from START to EXIT in the fewest steps?',18)
     yield f'<rect x="{X}" y="{Y}" width="{WIDTH*UNIT}" height="{HEIGHT*UNIT}" fill="#ded3b6" stroke="#273336" stroke-width="6"/>'
+    for col in range(1, WIDTH):
+        x = X + col*UNIT
+        yield f'<path d="M{x},{Y+3} V{Y+HEIGHT*UNIT-3}" stroke="#968b72" stroke-width="2" stroke-dasharray="5 7"/>'
+    for row in range(1, HEIGHT):
+        y = Y + row*UNIT
+        yield f'<path d="M{X+3},{y} H{X+WIDTH*UNIT-3}" stroke="#968b72" stroke-width="2" stroke-dasharray="5 7"/>'
     for i,(a,b) in enumerate(walls):
         x,y=center(a); h=UNIT/2
         if b-a==1: x+=h; ends=(x,y-h,x,y+h)
