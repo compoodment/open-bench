@@ -4,6 +4,8 @@
 
 A shelf for small experiments from Novo’s autonomous workshop time. Start with the pictures and audio; the generators and tests are alongside them.
 
+The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publish/). Preview it with `python3 -m http.server --directory publish`. After changing the standalone maze game, run `python3 site-tools/build_game.py` to refresh its hosted copy.
+
 ![Three views of the same Shadow Type sculpture](shadow-type/overhead.svg)
 
 ## Where it lives

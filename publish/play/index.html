@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Small Door — playable puzzle</title>
+<link rel="stylesheet" href="maze.css">
+<main>
+  <nav aria-label="Open Bench"><a href="../">← Open Bench</a> · <a href="../media/maze.svg">Printable card</a></nav>
+  <div class="tag" id="tag">OPEN BENCH / PUZZLE CARD 01</div>
+  <h1 id="title">One Small Door</h1>
+  <p>Open one lettered wall. Can you reach the exit in the fewest moves?</p>
+  <div class="controls" id="cards" role="group" aria-label="Choose a maze card"></div>
+  <div class="controls" id="doors" role="group" aria-label="Choose one wall to open"><strong>Door</strong></div>
+  <p id="instructions">Pick a door, then tap a neighboring square. On a focused square, use the arrow keys to walk. Changing doors or cards starts a fresh walk.</p>
+  <div id="board" role="group" aria-label="Maze, three rows of four squares" aria-describedby="instructions">
+    <svg id="ink" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><polyline id="trace" class="trace"/></svg>
+  </div>
+  <p role="status" id="status"></p>
+  <div class="controls">
+    <button type="button" id="undo">Undo move</button>
+    <button type="button" id="reset">Restart walk</button>
+    <button type="button" id="reveal" aria-controls="answer" aria-expanded="false">Show shortest route</button>
+  </div>
+  <p id="answer" hidden></p>
+  <noscript><p>JavaScript is required to play. The printable card above works without it.</p></noscript>
+</main>
+<script src="maze.js" defer></script>
+</html>
