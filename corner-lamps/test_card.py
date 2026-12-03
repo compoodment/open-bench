@@ -66,15 +66,47 @@ class CornerLamps(unittest.TestCase):
         for first, total in [((1, 1, 1), 5), ((1, 2, 1), 6)]:
             self.assertTrue(list(card.solutions(card.bits(card.TIED), total, first)))
 
+    def test_bright_fork(self):
+        # Independently build square corners from their diagonal endpoints.
+        grid = [(x, y) for y in range(5) for x in range(5)]
+        lamps = {p for p in grid if card.FORK[p[1]][p[0]] == '#'}
+        moves = {(x, y, u-x): {(x, y), (x, v), (u, y), (u, v)}
+                 for (x, y), (u, v) in combinations(grid, 2) if u-x == v-y > 0}
+        good, bad = [(0, 0, 1), (1, 0, 1)]
+        self.assertEqual([s for s, dots in moves.items() if dots <= lamps], [good, bad])
+        targets = {s: lamps ^ moves[s] for s in (good, bad)}
+        for remaining in targets.values():
+            self.assertEqual(min(len(remaining ^ dots) for dots in moves.values()), 6)
+        solved = []
+        continuations = {s: set() for s in targets}
+        for k in range(5):
+            for batch in combinations(moves, k):
+                result = set()
+                for s in batch:
+                    result ^= moves[s]
+                if result == lamps:
+                    solved.append(batch)
+                for s, remaining in targets.items():
+                    if result == remaining:
+                        continuations[s].add((k, s in batch))
+        (route,) = solved
+        self.assertEqual(len(route), 4)
+        self.assertIn(good, route)
+        self.assertNotIn(bad, route)
+        self.assertEqual(min(k for k, _ in continuations[good]), 3)
+        self.assertEqual(min(k for k, _ in continuations[bad]), 4)
+        self.assertIn((4, False), continuations[bad])
+
     def test_plates(self):
-        for answer, tied, name in [(False, False, 'puzzle.svg'), (True, False, 'answer.svg'),
-                                   (False, True, 'traps.svg'), (True, True, 'traps-answer.svg')]:
-            svg = card.draw(answer, tied)
+        for answer, number, name in [(False, 1, 'puzzle.svg'), (True, 1, 'answer.svg'),
+                                     (False, 2, 'traps.svg'), (True, 2, 'traps-answer.svg'),
+                                     (False, 3, 'fork.svg'), (True, 3, 'fork-answer.svg')]:
+            svg = card.draw(answer, number)
             self.assertEqual(Path(__file__).with_name(name).read_bytes(), svg.encode())
             root = ET.fromstring(svg)
             ns = {'s': 'http://www.w3.org/2000/svg'}
             dots = root.findall('s:circle', ns)
-            state = card.bits(card.TIED if tied else card.START)
+            state = card.bits(card.CARDS[number][1])
             groups = [sum(1 << j for j, dot in enumerate(dots[i:i+25])
                           if dot.attrib['class'] == 'on') for i in range(0, len(dots), 25)]
             if answer:

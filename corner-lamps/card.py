@@ -7,6 +7,9 @@ from itertools import combinations
 N = 5
 START = ('...##', '...##', '.#..#', '#..#.', '##.##')
 TIED = ('.#..#', '###.#', '.##..', '.##..', '#.#..')
+FORK = ('####.', '###.#', '..#.#', '..##.', '.....')
+CARDS = {1: ('Corner Lamps', START), 2: ('Two Bright Traps', TIED),
+         3: ('The Bright Fork', FORK)}
 Square = tuple[int, int, int]  # upper left column, upper left row, side length
 
 
@@ -72,10 +75,9 @@ def span(square):
     return f'{"ABCDE"[x]}{y+1} to {"ABCDE"[u]}{v+1}'
 
 
-def draw(answer=False, tied=False):
+def draw(answer=False, number=1):
     label = 'Answer key' if answer else 'Puzzle card'
-    rows = TIED if tied else START
-    name = 'Two Bright Traps' if tied else 'Corner Lamps'
+    name, rows = CARDS[number]
     desc = ('The four moves that turn all the lamps off, with the grid after each move.' if answer
             else 'Switch off the twelve filled lamps in four moves. The starting rows are: '
                  + ', '.join(rows) + '. Four blank grids are provided for working.')
@@ -113,7 +115,14 @@ def draw(answer=False, tied=False):
             state ^= flip(square)
             out += [text(x-38, y-62, f'{i+1} / {span(square)}', 'tag'),
                     *board(x, y, 44, state, square)]
-        if tied:
+        if number == 3:
+            good = next(s for s in baits if s in route)
+            bad = next(s for s in baits if s not in route)
+            out += [text(56, 895, 'THE BRIGHT FORK', 'tag'),
+                    text(56, 923, 'Both openings clear four lamps; the best next move clears two net.'),
+                    text(56, 947, f'Open with {span(good)} and you can finish in four moves.'),
+                    text(56, 971, f'Open with {span(bad)} and you need five moves total.')]
+        elif number == 2:
             a, b = baits
             out += [text(56, 895, 'SAME FIRST GAIN, DIFFERENT COST', 'tag'),
                     text(56, 928, 'Both squares turn off four lamps, but neither fits the solution.'),
@@ -131,20 +140,25 @@ def draw(answer=False, tied=False):
                 text(354, 344, 'Its sides must follow the grid.'),
                 text(354, 387, 'Flip the four corners only:'),
                 text(354, 416, 'filled becomes empty, empty becomes filled.'),
-                text(354, 459, 'Everything between the corners stays put.'),
-                '<path class="rule" d="M56 549H760"/>',
+                text(354, 459, 'Everything between the corners stays put.')]
+        if number == 3:
+            out += [text(354, 500, 'Two openings clear four lamps each.'),
+                    text(354, 526, 'Can you tell which one to trust?')]
+        out += ['<path class="rule" d="M56 549H760"/>',
                 text(56, 592, 'SCRATCH SPACE', 'tag'),
                 text(56, 625, 'Sketch your chosen squares or keep track of the lamps after each move.')]
         for i in range(4):
             x = 81 + i*179
             out += [text(x-25, 705, f'MOVE {i+1}', 'tag'), *board(x, 771, 30)]
-    out += [text(56, 1020, 'CORNER LAMPS / 02' if tied else 'CORNER LAMPS / 01', 'tag'), '</svg>']
+    out += [text(56, 1020, f'CORNER LAMPS / {number:02}', 'tag'), '</svg>']
     return '\n'.join(out) + '\n'
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--answer', action='store_true', help='draw the spoiler instead of the card')
-    parser.add_argument('--tied', action='store_true', help='draw the Two Bright Traps card')
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument('--tied', action='store_true', help='draw the Two Bright Traps card')
+    choice.add_argument('--fork', action='store_true', help='draw The Bright Fork card')
     args = parser.parse_args()
-    print(draw(args.answer, args.tied), end='')
+    print(draw(args.answer, 3 if args.fork else 2 if args.tied else 1), end='')
