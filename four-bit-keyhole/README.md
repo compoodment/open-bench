@@ -68,3 +68,11 @@ Regenerate with `python3 -B four-bit-keyhole/splice.py` (SVG to stdout).
 Two joins (`0000` and `1111`) are fixed in every wheel: the other setting would trap the all-zero or all-one word by itself. That gives an upper bound of seven moves between any two wheels, and the tests check a pair that differs at all fourteen movable joins.
 
 Regenerate with `python3 -B four-bit-keyhole/swap_distance.py` (SVG to stdout).
+
+## The Mirror Gap
+
+[Open the route plate](mirror-gap.svg). Exchange every `0` and `1` on the Five-Bit Mirror wheel and rotate it back to `00000`. Six joins differ from the original, so at least three moves are needed if each move swaps two joins and leaves a single wheel. All six three-move routes go through **two wheels with zero exact opposite pairs**, even though both endpoints have eight.
+
+Follow the lines from left to right; a crossing isn't a junction. The tiles mark the 16 half-turn comparisons starting at `00000`. The generator tries just the swaps that fix two differences, since a shortest three-move route has no room to do anything else. The test checks all 90 ordered ways of pairing those six switches with a separate five-bit register walk.
+
+Regenerate with `python3 -B four-bit-keyhole/mirror_gap.py` (SVG to stdout).

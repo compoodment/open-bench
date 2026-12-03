@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="528" viewBox="0 0 1100 528" role="img" aria-labelledby="title desc">
+<title id="title">The Mirror Gap</title>
+<desc id="desc">Six shortest paths lead from Five-Bit Mirror to its bitwise complement. Both ends have eight exact opposite word pairs. Every intermediate wheel has none.</desc>
+<rect width="1100" height="528" fill="#151f29"/>
+<g fill="#f5ebd6" font-family="sans-serif">
+<text x="26.000" y="47.000" font-size="35" font-weight="800" letter-spacing="2">THE MIRROR GAP</text>
+<text x="26.000" y="80.000" font-size="17" font-weight="400">6 shortest routes to the wheel with 0 and 1 exchanged. Every route loses all its exact opposites on both middle wheels.</text>
+<text x="26.000" y="116.000" font-size="14" font-weight="700" letter-spacing="1">START</text>
+<text x="306.000" y="116.000" font-size="14" font-weight="700" letter-spacing="1">AFTER ONE MOVE</text>
+<text x="586.000" y="116.000" font-size="14" font-weight="700" letter-spacing="1">AFTER TWO MOVES</text>
+<text x="866.000" y="116.000" font-size="14" font-weight="700" letter-spacing="1">BITS FLIPPED</text>
+<path class="move" data-from="35225" data-to="34971" d="M794 170 C829 170 831 274 866 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="39059" data-to="34971" d="M794 274 C829 274 831 274 866 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="39313" data-to="35225" d="M514 170 C549 170 551 170 586 170" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="39313" data-to="39059" d="M514 170 C549 170 551 274 586 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="51227" data-to="34971" d="M794 378 C829 378 831 274 866 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="51481" data-to="35225" d="M514 274 C549 274 551 170 586 170" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="51481" data-to="51227" d="M514 274 C549 274 551 378 586 378" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="55315" data-to="39059" d="M514 378 C549 378 551 274 586 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="55315" data-to="51227" d="M514 378 C549 378 551 378 586 378" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="55569" data-to="39313" d="M234 274 C269 274 271 170 306 170" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="55569" data-to="51481" d="M234 274 C269 274 271 274 306 274" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<path class="move" data-from="55569" data-to="55315" d="M234 274 C269 274 271 378 306 378" fill="none" stroke="#7dabb4" stroke-width="2"/>
+<g class="wheel" data-key="55569">
+<rect x="26" y="236" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="38.000" y="259.000" font-size="14" font-weight="700">8 exact opposite pairs</text>
+<rect class="stop" x="38" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="49.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="61" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="72.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="84" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="95.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="107" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="118.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="130" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="141.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="153" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="164.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="176" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="187.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="199" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="210.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<text x="38.000" y="297.000" font-size="9.5" font-weight="400" font-family="monospace">00000100101000110011101101011111</text>
+</g>
+<g class="wheel" data-key="39313">
+<rect x="306" y="132" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="318.000" y="155.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="318" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="329.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="341" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="352.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="364" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="375.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="387" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="398.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="410" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="421.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="433" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="444.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="456" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="467.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="479" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="490.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<text x="318.000" y="193.000" font-size="9.5" font-weight="400" font-family="monospace">00000100101000110011111011010111</text>
+</g>
+<g class="wheel" data-key="51481">
+<rect x="306" y="236" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="318.000" y="259.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="318" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="329.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="341" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="352.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="364" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="375.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="387" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="398.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="410" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="421.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="433" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="444.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="456" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="467.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="479" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="490.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<text x="318.000" y="297.000" font-size="9.5" font-weight="400" font-family="monospace">00000100101000111011010111110011</text>
+</g>
+<g class="wheel" data-key="55315">
+<rect x="306" y="340" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="318.000" y="363.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="318" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="329.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="341" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="352.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="364" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="375.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="387" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="398.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="410" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="421.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="433" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="444.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="456" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="467.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="479" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="490.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<text x="318.000" y="401.000" font-size="9.5" font-weight="400" font-family="monospace">00000110011101101011111000100101</text>
+</g>
+<g class="wheel" data-key="35225">
+<rect x="586" y="132" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="598.000" y="155.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="598" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="609.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="621" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="632.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="644" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="655.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="667" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="678.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="690" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="701.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="713" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="724.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="736" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="747.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="759" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="770.5" y="165" width="9" height="8" rx="2" fill="#526877"/>
+<text x="598.000" y="193.000" font-size="9.5" font-weight="400" font-family="monospace">00000100101000111110110101110011</text>
+</g>
+<g class="wheel" data-key="39059">
+<rect x="586" y="236" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="598.000" y="259.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="598" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="609.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="621" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="632.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="644" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="655.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="667" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="678.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="690" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="701.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="713" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="724.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="736" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="747.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="759" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="770.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<text x="598.000" y="297.000" font-size="9.5" font-weight="400" font-family="monospace">00000110011111011010111000100101</text>
+</g>
+<g class="wheel" data-key="51227">
+<rect x="586" y="340" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="598.000" y="363.000" font-size="14" font-weight="700">0 exact opposite pairs</text>
+<rect class="stop" x="598" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="609.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="621" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="632.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="644" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="655.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="667" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="678.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="690" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="701.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="713" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="724.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="736" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="747.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="759" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="770.5" y="373" width="9" height="8" rx="2" fill="#526877"/>
+<text x="598.000" y="401.000" font-size="9.5" font-weight="400" font-family="monospace">00000111011010111110011000100101</text>
+</g>
+<g class="wheel" data-key="34971">
+<rect x="866" y="236" width="208" height="76" rx="8" fill="#243441" stroke="#7dabb4"/>
+<text x="878.000" y="259.000" font-size="14" font-weight="700">8 exact opposite pairs</text>
+<rect class="stop" x="878" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="889.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="901" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="912.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="924" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="935.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="947" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<rect class="stop" x="958.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="970" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="981.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="993" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="1004.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="1016" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="1027.5" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="1039" y="269" width="9" height="8" rx="2" fill="#ffcb75"/>
+<rect class="stop" x="1050.5" y="269" width="9" height="8" rx="2" fill="#526877"/>
+<text x="878.000" y="297.000" font-size="9.5" font-weight="400" font-family="monospace">00000111110110101110011000100101</text>
+</g>
+<path d="M26 443 H1074" stroke="#526877"/>
+<text x="26.000" y="474.000" font-size="16" font-weight="400">Each line swaps two joins. A crossing without a card is not a stop.</text>
+<text x="26.000" y="502.000" font-size="16" font-weight="400">Each tile marks one half-turn comparison, starting at 00000. Gold means all five digits change.</text>
+</g>
+</svg>
