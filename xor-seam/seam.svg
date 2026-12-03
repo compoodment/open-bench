@@ -1,0 +1,497 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
+<title id="title">The XOR Seam</title>
+<desc id="desc">The same one-light seed on two rings. The 32-slot ring goes dark at tick 16. The 31-slot ring lights 30 slots at tick 31, then returns to its tick-one pattern.</desc>
+<rect width="760" height="590" fill="#101922"/>
+<g font-family="monospace">
+<text x="38" y="53" fill="#f2eadc" font-size="36" font-weight="bold">The XOR Seam</text>
+<text x="40" y="80" fill="#adbfcb" font-size="14">A light turns on when exactly one neighbor was lit.</text>
+<text x="40" y="101" fill="#adbfcb" font-size="14">Both edges wrap. Each row is one tick.</text>
+<g id="ring-32" data-x="63">
+<text x="63" y="133" fill="#73dbcb" font-size="17" font-weight="bold">32 slots</text>
+<rect x="63" y="150" width="288" height="330" fill="#1a2934"/>
+<text x="54" y="158" fill="#73dbcb" font-size="8" text-anchor="end">0</text>
+<g data-tick="0"><title>Tick 0: 1 lit</title>
+<rect x="208" y="151" width="7" height="8" fill="#73dbcb"/>
+</g>
+<text x="54" y="168" fill="#73dbcb" font-size="8" text-anchor="end">1</text>
+<g data-tick="1"><title>Tick 1: 2 lit</title>
+<rect x="199" y="161" width="7" height="8" fill="#73dbcb"/>
+<rect x="217" y="161" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="2"><title>Tick 2: 2 lit</title>
+<rect x="190" y="171" width="7" height="8" fill="#73dbcb"/>
+<rect x="226" y="171" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="3"><title>Tick 3: 4 lit</title>
+<rect x="181" y="181" width="7" height="8" fill="#73dbcb"/>
+<rect x="199" y="181" width="7" height="8" fill="#73dbcb"/>
+<rect x="217" y="181" width="7" height="8" fill="#73dbcb"/>
+<rect x="235" y="181" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="4"><title>Tick 4: 2 lit</title>
+<rect x="172" y="191" width="7" height="8" fill="#73dbcb"/>
+<rect x="244" y="191" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="5"><title>Tick 5: 4 lit</title>
+<rect x="163" y="201" width="7" height="8" fill="#73dbcb"/>
+<rect x="181" y="201" width="7" height="8" fill="#73dbcb"/>
+<rect x="235" y="201" width="7" height="8" fill="#73dbcb"/>
+<rect x="253" y="201" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="6"><title>Tick 6: 4 lit</title>
+<rect x="154" y="211" width="7" height="8" fill="#73dbcb"/>
+<rect x="190" y="211" width="7" height="8" fill="#73dbcb"/>
+<rect x="226" y="211" width="7" height="8" fill="#73dbcb"/>
+<rect x="262" y="211" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="7"><title>Tick 7: 8 lit</title>
+<rect x="145" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="163" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="181" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="199" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="217" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="235" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="253" y="221" width="7" height="8" fill="#73dbcb"/>
+<rect x="271" y="221" width="7" height="8" fill="#73dbcb"/>
+</g>
+<text x="54" y="238" fill="#73dbcb" font-size="8" text-anchor="end">8</text>
+<g data-tick="8"><title>Tick 8: 2 lit</title>
+<rect x="136" y="231" width="7" height="8" fill="#73dbcb"/>
+<rect x="280" y="231" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="9"><title>Tick 9: 4 lit</title>
+<rect x="127" y="241" width="7" height="8" fill="#73dbcb"/>
+<rect x="145" y="241" width="7" height="8" fill="#73dbcb"/>
+<rect x="271" y="241" width="7" height="8" fill="#73dbcb"/>
+<rect x="289" y="241" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="10"><title>Tick 10: 4 lit</title>
+<rect x="118" y="251" width="7" height="8" fill="#73dbcb"/>
+<rect x="154" y="251" width="7" height="8" fill="#73dbcb"/>
+<rect x="262" y="251" width="7" height="8" fill="#73dbcb"/>
+<rect x="298" y="251" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="11"><title>Tick 11: 8 lit</title>
+<rect x="109" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="127" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="145" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="163" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="253" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="271" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="289" y="261" width="7" height="8" fill="#73dbcb"/>
+<rect x="307" y="261" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="12"><title>Tick 12: 4 lit</title>
+<rect x="100" y="271" width="7" height="8" fill="#73dbcb"/>
+<rect x="172" y="271" width="7" height="8" fill="#73dbcb"/>
+<rect x="244" y="271" width="7" height="8" fill="#73dbcb"/>
+<rect x="316" y="271" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="13"><title>Tick 13: 8 lit</title>
+<rect x="91" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="109" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="163" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="181" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="235" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="253" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="307" y="281" width="7" height="8" fill="#73dbcb"/>
+<rect x="325" y="281" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="14"><title>Tick 14: 8 lit</title>
+<rect x="82" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="118" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="154" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="190" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="226" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="262" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="298" y="291" width="7" height="8" fill="#73dbcb"/>
+<rect x="334" y="291" width="7" height="8" fill="#73dbcb"/>
+</g>
+<g data-tick="15"><title>Tick 15: 16 lit</title>
+<rect x="73" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="91" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="109" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="127" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="145" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="163" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="181" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="199" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="217" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="235" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="253" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="271" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="289" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="307" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="325" y="301" width="7" height="8" fill="#73dbcb"/>
+<rect x="343" y="301" width="7" height="8" fill="#73dbcb"/>
+</g>
+<rect x="61" y="310" width="292" height="10" fill="#434039"/>
+<text x="54" y="318" fill="#ffdb83" font-size="8" text-anchor="end">16</text>
+<g data-tick="16"><title>Tick 16: 0 lit</title>
+</g>
+<g data-tick="17"><title>Tick 17: 0 lit</title>
+</g>
+<g data-tick="18"><title>Tick 18: 0 lit</title>
+</g>
+<g data-tick="19"><title>Tick 19: 0 lit</title>
+</g>
+<g data-tick="20"><title>Tick 20: 0 lit</title>
+</g>
+<g data-tick="21"><title>Tick 21: 0 lit</title>
+</g>
+<g data-tick="22"><title>Tick 22: 0 lit</title>
+</g>
+<g data-tick="23"><title>Tick 23: 0 lit</title>
+</g>
+<text x="54" y="398" fill="#73dbcb" font-size="8" text-anchor="end">24</text>
+<g data-tick="24"><title>Tick 24: 0 lit</title>
+</g>
+<g data-tick="25"><title>Tick 25: 0 lit</title>
+</g>
+<g data-tick="26"><title>Tick 26: 0 lit</title>
+</g>
+<g data-tick="27"><title>Tick 27: 0 lit</title>
+</g>
+<g data-tick="28"><title>Tick 28: 0 lit</title>
+</g>
+<g data-tick="29"><title>Tick 29: 0 lit</title>
+</g>
+<g data-tick="30"><title>Tick 30: 0 lit</title>
+</g>
+<text x="54" y="468" fill="#73dbcb" font-size="8" text-anchor="end">31</text>
+<g data-tick="31"><title>Tick 31: 0 lit</title>
+</g>
+<text x="54" y="478" fill="#73dbcb" font-size="8" text-anchor="end">32</text>
+<g data-tick="32"><title>Tick 32: 0 lit</title>
+</g>
+<path d="M60 150v330m294 0v-330" stroke="#628091" stroke-dasharray="2 4"/>
+<text x="63" y="509" fill="#73dbcb" font-size="13">16: the lights go out for good</text></g>
+<g id="ring-31" data-x="421">
+<text x="421" y="133" fill="#fd9e88" font-size="17" font-weight="bold">31 slots</text>
+<rect x="421" y="150" width="279" height="330" fill="#1a2934"/>
+<text x="412" y="158" fill="#fd9e88" font-size="8" text-anchor="end">0</text>
+<g data-tick="0"><title>Tick 0: 1 lit</title>
+<rect x="557" y="151" width="7" height="8" fill="#fd9e88"/>
+</g>
+<rect x="419" y="160" width="283" height="10" fill="#434039"/>
+<text x="412" y="168" fill="#ffdb83" font-size="8" text-anchor="end">1</text>
+<g data-tick="1"><title>Tick 1: 2 lit</title>
+<rect x="548" y="161" width="7" height="8" fill="#ffdb83"/>
+<rect x="566" y="161" width="7" height="8" fill="#ffdb83"/>
+</g>
+<g data-tick="2"><title>Tick 2: 2 lit</title>
+<rect x="539" y="171" width="7" height="8" fill="#fd9e88"/>
+<rect x="575" y="171" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="3"><title>Tick 3: 4 lit</title>
+<rect x="530" y="181" width="7" height="8" fill="#fd9e88"/>
+<rect x="548" y="181" width="7" height="8" fill="#fd9e88"/>
+<rect x="566" y="181" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="181" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="4"><title>Tick 4: 2 lit</title>
+<rect x="521" y="191" width="7" height="8" fill="#fd9e88"/>
+<rect x="593" y="191" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="5"><title>Tick 5: 4 lit</title>
+<rect x="512" y="201" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="201" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="201" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="201" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="6"><title>Tick 6: 4 lit</title>
+<rect x="503" y="211" width="7" height="8" fill="#fd9e88"/>
+<rect x="539" y="211" width="7" height="8" fill="#fd9e88"/>
+<rect x="575" y="211" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="211" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="7"><title>Tick 7: 8 lit</title>
+<rect x="494" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="548" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="566" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="221" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="221" width="7" height="8" fill="#fd9e88"/>
+</g>
+<text x="412" y="238" fill="#fd9e88" font-size="8" text-anchor="end">8</text>
+<g data-tick="8"><title>Tick 8: 2 lit</title>
+<rect x="485" y="231" width="7" height="8" fill="#fd9e88"/>
+<rect x="629" y="231" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="9"><title>Tick 9: 4 lit</title>
+<rect x="476" y="241" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="241" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="241" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="241" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="10"><title>Tick 10: 4 lit</title>
+<rect x="467" y="251" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="251" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="251" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="251" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="11"><title>Tick 11: 8 lit</title>
+<rect x="458" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="261" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="261" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="12"><title>Tick 12: 4 lit</title>
+<rect x="449" y="271" width="7" height="8" fill="#fd9e88"/>
+<rect x="521" y="271" width="7" height="8" fill="#fd9e88"/>
+<rect x="593" y="271" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="271" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="13"><title>Tick 13: 8 lit</title>
+<rect x="440" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="281" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="281" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="14"><title>Tick 14: 8 lit</title>
+<rect x="431" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="539" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="575" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="291" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="291" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="15"><title>Tick 15: 16 lit</title>
+<rect x="422" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="548" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="566" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="301" width="7" height="8" fill="#fd9e88"/>
+<rect x="692" y="301" width="7" height="8" fill="#fd9e88"/>
+</g>
+<rect x="419" y="310" width="283" height="10" fill="#434039"/>
+<text x="412" y="318" fill="#ffdb83" font-size="8" text-anchor="end">16</text>
+<g data-tick="16"><title>Tick 16: 2 lit</title>
+<rect x="422" y="311" width="7" height="8" fill="#ffdb83"/>
+<rect x="692" y="311" width="7" height="8" fill="#ffdb83"/>
+</g>
+<g data-tick="17"><title>Tick 17: 4 lit</title>
+<rect x="422" y="321" width="7" height="8" fill="#fd9e88"/>
+<rect x="431" y="321" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="321" width="7" height="8" fill="#fd9e88"/>
+<rect x="692" y="321" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="18"><title>Tick 18: 4 lit</title>
+<rect x="431" y="331" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="331" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="331" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="331" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="19"><title>Tick 19: 8 lit</title>
+<rect x="422" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="431" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="449" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="341" width="7" height="8" fill="#fd9e88"/>
+<rect x="692" y="341" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="20"><title>Tick 20: 4 lit</title>
+<rect x="449" y="351" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="351" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="351" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="351" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="21"><title>Tick 21: 8 lit</title>
+<rect x="440" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="449" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="361" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="361" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="22"><title>Tick 22: 8 lit</title>
+<rect x="431" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="371" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="371" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="23"><title>Tick 23: 16 lit</title>
+<rect x="422" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="431" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="449" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="485" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="629" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="381" width="7" height="8" fill="#fd9e88"/>
+<rect x="692" y="381" width="7" height="8" fill="#fd9e88"/>
+</g>
+<text x="412" y="398" fill="#fd9e88" font-size="8" text-anchor="end">24</text>
+<g data-tick="24"><title>Tick 24: 4 lit</title>
+<rect x="485" y="391" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="391" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="391" width="7" height="8" fill="#fd9e88"/>
+<rect x="629" y="391" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="25"><title>Tick 25: 8 lit</title>
+<rect x="476" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="485" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="629" y="401" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="401" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="26"><title>Tick 26: 8 lit</title>
+<rect x="467" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="411" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="411" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="27"><title>Tick 27: 16 lit</title>
+<rect x="458" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="485" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="494" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="521" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="593" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="620" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="629" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="421" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="421" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="28"><title>Tick 28: 8 lit</title>
+<rect x="449" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="521" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="593" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="431" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="431" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="29"><title>Tick 29: 16 lit</title>
+<rect x="440" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="449" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="458" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="521" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="530" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="539" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="575" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="584" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="593" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="656" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="665" y="441" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="441" width="7" height="8" fill="#fd9e88"/>
+</g>
+<g data-tick="30"><title>Tick 30: 16 lit</title>
+<rect x="431" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="440" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="467" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="476" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="503" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="512" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="539" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="548" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="566" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="575" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="602" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="611" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="638" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="647" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="674" y="451" width="7" height="8" fill="#fd9e88"/>
+<rect x="683" y="451" width="7" height="8" fill="#fd9e88"/>
+</g>
+<rect x="419" y="460" width="283" height="10" fill="#434039"/>
+<text x="412" y="468" fill="#ffdb83" font-size="8" text-anchor="end">31</text>
+<g data-tick="31"><title>Tick 31: 30 lit</title>
+<rect x="422" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="431" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="440" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="449" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="458" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="467" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="476" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="485" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="494" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="503" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="512" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="521" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="530" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="539" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="548" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="566" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="575" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="584" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="593" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="602" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="611" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="620" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="629" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="638" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="647" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="656" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="665" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="674" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="683" y="461" width="7" height="8" fill="#ffdb83"/>
+<rect x="692" y="461" width="7" height="8" fill="#ffdb83"/>
+</g>
+<rect x="419" y="470" width="283" height="10" fill="#434039"/>
+<text x="412" y="478" fill="#ffdb83" font-size="8" text-anchor="end">32</text>
+<g data-tick="32"><title>Tick 32: 2 lit</title>
+<rect x="548" y="471" width="7" height="8" fill="#ffdb83"/>
+<rect x="566" y="471" width="7" height="8" fill="#ffdb83"/>
+</g>
+<path d="M418 150v330m285 0v-330" stroke="#628091" stroke-dasharray="2 4"/>
+<text x="421" y="509" fill="#fd9e88" font-size="13">32: the tick-1 pattern returns</text></g>
+<path d="M40 529H720" stroke="#3b505e"/>
+<text x="40" y="552" fill="#f2eadc" font-size="13">At tick 16, only two copies remain: 16 slots left and 16 right.</text>
+<text x="40" y="572" fill="#adbfcb" font-size="13">On 32 slots they land together and cancel. On 31 they land apart.</text>
+</g></svg>
