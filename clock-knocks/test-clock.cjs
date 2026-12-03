@@ -8,6 +8,27 @@ const html = readFileSync(join(__dirname, 'listen.html'), 'utf8');
 const {pattern, wave} = runInNewContext(html.match(/<script id="engine">([\s\S]*?)<\/script>/)[1] + '\n({pattern, wave})');
 const low = [0, 6, 12, 18], on = [0, 8, 16], late = [1, 9, 17];
 
+test('seven-slot taps meet in both phases, and the WAV follows the longer score', () => {
+  const knocks = [0, 6, 12, 18, 24, 30, 36];
+  for (const [phase, taps, meeting] of [[0, [0, 7, 14, 21, 28, 35], 0], [1, [1, 8, 15, 22, 29, 36], 36]]) {
+    const slots = pattern(phase, 7);
+    assert.deepEqual(Array.from(slots, ([a]) => a), Array.from({length: 42}, (_, i) => knocks.includes(i)));
+    assert.deepEqual(Array.from(slots, ([, b]) => b), Array.from({length: 42}, (_, i) => taps.includes(i)));
+    assert.deepEqual(Array.from(slots, ([a, b], i) => a && b ? i : -1).filter(i => i >= 0), [meeting]);
+    const wav = Buffer.from(wave(phase, 7)), reference = Buffer.from(wave(1));
+    const sample = (file, slot, frame) => file.readInt16LE(44 + 2 * (1560 * slot + frame));
+    assert.equal(wav.readUInt32LE(40), 42 * 1560 * 2);
+    assert.equal(wav.length, 44 + wav.readUInt32LE(40));
+    for (let slot = 0; slot < 42; slot++) {
+      for (let frame = 0; frame < 1560; frame++) {
+        const knock = knocks.includes(slot) ? sample(reference, 0, frame) : 0;
+        const tap = taps.includes(slot) ? sample(reference, 1, frame) : 0;
+        assert.ok(Math.abs(sample(wav, slot, frame) - knock - tap) <= Number(slot === meeting));
+      }
+    }
+  }
+});
+
 test('one full loop retains both speeds, but only the unshifted clocks meet', () => {
   for (const [phase, high] of [[0, on], [1, late]]) {
     const slots = pattern(phase);

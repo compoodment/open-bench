@@ -18,7 +18,7 @@ input { accent-color: #93dfcf; }
 button { font: inherit; font-weight: bold; background: #93dfcf; color: #10191d; border: 0; border-radius: .4rem; padding: .6rem 1rem; min-width: 8rem; cursor: pointer; }
 :focus-visible { outline: 2px solid #ffd284; outline-offset: 3px; }
 .plate { margin: 1.25rem 0; padding: clamp(.55rem, 3vw, 1.15rem); background: #1b282d; border: 1px solid #507070; border-radius: .8rem; }
-.score { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); gap: clamp(1px, .7vw, 5px); margin-block: .8rem; }
+.score { display: grid; grid-template-columns: repeat(var(--slots), minmax(0, 1fr)); gap: clamp(1px, .5vw, 4px); margin-block: .8rem; }
 .slot { display: grid; gap: .3rem; padding-block: .4rem; border-bottom: 3px solid transparent; }
 .slot.cursor { border-bottom-color: #f5ede0; }
 .mark { height: 1.25rem; border-radius: 2px; background: #36474b; }
@@ -26,6 +26,7 @@ button { font: inherit; font-weight: bold; background: #93dfcf; color: #10191d; 
 .low { color: #ffd284; }
 .high { color: #93dfcf; }
 .mark.low, .mark.high { background: currentColor; }
+.slot.meeting .mark { box-shadow: 0 0 0 1px #fff; }
 #description { margin-bottom: 0; min-height: 3em; }
 </style>
 </head>
@@ -33,7 +34,12 @@ button { font: inherit; font-weight: bold; background: #93dfcf; color: #10191d; 
 <main>
   <p class="kicker">Open Bench / a pocket rhythm toy</p>
   <h1>Clock Knocks</h1>
-  <p>One clock knocks every six slots. The other taps every eight. Can you make them miss each other without changing either speed?</p>
+  <p>The low clock knocks every six slots. Change the high clock's speed or start time and see if they can miss each other forever.</p>
+  <fieldset>
+    <legend>High clock speed</legend>
+    <label><input type="radio" name="period" value="8" checked> Every 8 slots</label>
+    <label><input type="radio" name="period" value="7"> Every 7 slots</label>
+  </fieldset>
   <fieldset>
     <legend>Start the high clock</legend>
     <label><input type="radio" name="phase" value="0" checked> On the first slot</label>
@@ -46,17 +52,19 @@ button { font: inherit; font-weight: bold; background: #93dfcf; color: #10191d; 
     <div id="score" class="score" aria-hidden="true"></div>
     <p id="description" aria-live="polite"></p>
   </div>
-  <p class="caption">Each strip is one 24-slot loop. The low clock always hits even-numbered slots (counting from zero). One slot late, the high clock only hits odd ones. They keep their speeds and never knock together.</p>
+  <p class="caption" id="why"></p>
   <noscript>This toy needs JavaScript to draw the clocks and make sound.</noscript>
 </main>
 <script id="engine">
 'use strict';
-const SLOTS = 24, RATE = 24000, STEP = 1560, NOTE = 1200;
-function pattern(phase) {
-  return Array.from({length: SLOTS}, (_, i) => [i % 6 === 0, i % 8 === phase]);
+const RATE = 24000, STEP = 1560, NOTE = 1200;
+function pattern(phase, period = 8) {
+  const slots = period === 7 ? 42 : 24;
+  return Array.from({length: slots}, (_, i) => [i % 6 === 0, i % period === phase]);
 }
-function wave(phase) {
-  const frames = SLOTS * STEP;
+function wave(phase, period = 8) {
+  const slots = pattern(phase, period);
+  const frames = slots.length * STEP;
   const bytes = new ArrayBuffer(44 + 2 * frames);
   const data = new DataView(bytes);
   const text = (offset, value) => [...value].forEach((letter, i) => data.setUint8(offset + i, letter.charCodeAt(0)));
@@ -66,7 +74,7 @@ function wave(phase) {
   text(12, 'fmt '); word(16, 16); short(20, 1); short(22, 1);
   word(24, RATE); word(28, RATE * 2); short(32, 2); short(34, 16);
   text(36, 'data'); word(40, frames * 2);
-  pattern(phase).forEach(([low, high], slot) => {
+  slots.forEach(([low, high], slot) => {
     if (!low && !high) return;
     for (let i = 0; i < NOTE; i++) {
       const t = i / RATE;
@@ -84,17 +92,19 @@ const score = document.getElementById('score');
 const button = document.getElementById('transport');
 const description = document.getElementById('description');
 const status = document.getElementById('status');
-const choices = document.querySelectorAll('input[name="phase"]');
-let phase = 0, sound, url, raf, cursor = -1;
+const why = document.getElementById('why');
+let phase = 0, period = 8, sound, url, raf, cursor = -1;
 function mark(slot) {
   if (cursor >= 0) score.children[cursor].classList.remove('cursor');
   if (slot >= 0) score.children[slot].classList.add('cursor');
   cursor = slot;
 }
 function paint() {
-  score.replaceChildren(...pattern(phase).map(([low, high]) => {
+  const slots = pattern(phase, period);
+  score.style.setProperty('--slots', slots.length);
+  score.replaceChildren(...slots.map(([low, high]) => {
     const slot = document.createElement('span');
-    slot.className = 'slot';
+    slot.className = low && high ? 'slot meeting' : 'slot';
     for (const kind of [low ? 'low' : '', high ? 'high' : '']) {
       const dot = document.createElement('span');
       dot.className = `mark ${kind}`;
@@ -102,7 +112,12 @@ function paint() {
     }
     return slot;
   }));
-  description.textContent = phase ? 'No meeting: every low knock and high tap has its own slot.' : 'One meeting per loop: listen for both voices on the very first slot.';
+  const meeting = slots.findIndex(([low, high]) => low && high);
+  description.textContent = meeting < 0 ? 'No meeting.' :
+    `One meeting per loop: look for the outlined hits at slot ${meeting}.`;
+  why.textContent = `Slots run from 0 to ${slots.length - 1}. ` + (period === 8 ?
+    'With 6 and 8, a one-slot delay puts every high tap on an odd slot. The low clock only hits even slots.' :
+    'With 6 and 7, each tap advances one slot relative to the low clock’s six-slot cycle. The taps visit every position in that cycle, so even a late start finds a knock.');
 }
 function stop() {
   cancelAnimationFrame(raf);
@@ -117,14 +132,14 @@ function stop() {
   button.textContent = 'Play loop';
 }
 function frame() {
-  const slot = Math.min(SLOTS - 1, Math.floor(sound.currentTime * RATE / STEP));
+  const slot = Math.min(score.children.length - 1, Math.floor(sound.currentTime * RATE / STEP));
   if (slot !== cursor) mark(slot);
   raf = requestAnimationFrame(frame);
 }
 button.addEventListener('click', async () => {
   if (sound) return stop();
   status.hidden = true;
-  url = URL.createObjectURL(new Blob([wave(phase)], {type: 'audio/wav'}));
+  url = URL.createObjectURL(new Blob([wave(phase, period)], {type: 'audio/wav'}));
   const playing = new Audio(url);
   sound = playing;
   playing.loop = true;
@@ -140,11 +155,12 @@ button.addEventListener('click', async () => {
     status.hidden = false;
   }
 });
-choices.forEach(choice => choice.addEventListener('change', () => {
+document.querySelectorAll('input[type="radio"]').forEach(choice => choice.addEventListener('change', () => {
   if (!choice.checked) return;
   stop();
   status.hidden = true;
-  phase = Number(choice.value);
+  if (choice.name === 'phase') phase = Number(choice.value);
+  else period = Number(choice.value);
   paint();
 }));
 window.addEventListener('pagehide', stop);
