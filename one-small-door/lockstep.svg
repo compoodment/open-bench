@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1060" viewBox="0 0 960 1060" role="img" aria-labelledby="title desc">
+<title id="title">Lockstep</title><desc id="desc">Maze puzzle: open three lettered walls and find the shortest walk through the key square to the exit.</desc>
+<rect width="960" height="1060" fill="#161f24"/><rect x="22" y="22" width="916" height="1016" rx="25" fill="#eee2c3"/>
+<text x="61" y="67" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#45655d" font-weight="bold" text-anchor="start">OPEN BENCH / PUZZLE CARD 04</text>
+<text x="59" y="134" font-family="DejaVu Sans,sans-serif" font-size="64" fill="#29383a" font-weight="bold" text-anchor="start">Lockstep</text>
+<text x="62" y="183" font-family="DejaVu Sans,sans-serif" font-size="27" fill="#29383a" font-weight="normal" text-anchor="start">Open exactly three lettered walls before you start.</text>
+<text x="62" y="222" font-family="DejaVu Sans,sans-serif" font-size="24" fill="#29383a" font-weight="normal" text-anchor="start">Grab the key, then reach EXIT in as few steps as possible.</text>
+<rect x="80" y="262" width="800" height="720" fill="#f7efd8" stroke="#29383a" stroke-width="6"/>
+<path d="M160,262 L160,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M240,262 L240,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M320,262 L320,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M400,262 L400,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M480,262 L480,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M560,262 L560,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M640,262 L640,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M720,262 L720,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M800,262 L800,982" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,342 L880,342" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,422 L880,422" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,502 L880,502" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,582 L880,582" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,662 L880,662" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,742 L880,742" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,822 L880,822" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,902 L880,902" stroke="#ae9d7c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M80,342 L160,342" stroke="#29383a" stroke-width="6" />
+<path d="M160,342 L240,342" stroke="#29383a" stroke-width="6" />
+<circle cx="200" cy="342" r="18" fill="#9c3e2d"/>
+<text x="200" y="349" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">B</text>
+<path d="M320,262 L320,342" stroke="#29383a" stroke-width="6" />
+<circle cx="320" cy="302" r="18" fill="#9c3e2d"/>
+<text x="320" y="309" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">A</text>
+<path d="M480,262 L480,342" stroke="#29383a" stroke-width="6" />
+<path d="M480,342 L560,342" stroke="#29383a" stroke-width="6" />
+<path d="M560,342 L640,342" stroke="#29383a" stroke-width="6" />
+<path d="M640,342 L720,342" stroke="#29383a" stroke-width="6" />
+<path d="M720,342 L800,342" stroke="#29383a" stroke-width="6" />
+<path d="M160,422 L240,422" stroke="#29383a" stroke-width="6" />
+<path d="M320,342 L320,422" stroke="#29383a" stroke-width="6" />
+<path d="M240,422 L320,422" stroke="#29383a" stroke-width="6" />
+<path d="M400,342 L400,422" stroke="#29383a" stroke-width="6" />
+<path d="M400,422 L480,422" stroke="#29383a" stroke-width="6" />
+<circle cx="440" cy="422" r="18" fill="#9c3e2d"/>
+<text x="440" y="429" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">C</text>
+<path d="M480,422 L560,422" stroke="#29383a" stroke-width="6" />
+<path d="M560,422 L640,422" stroke="#29383a" stroke-width="6" />
+<path d="M720,342 L720,422" stroke="#29383a" stroke-width="6" />
+<path d="M800,422 L880,422" stroke="#29383a" stroke-width="6" />
+<circle cx="840" cy="422" r="18" fill="#9c3e2d"/>
+<text x="840" y="429" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">D</text>
+<path d="M160,422 L160,502" stroke="#29383a" stroke-width="6" />
+<path d="M160,502 L240,502" stroke="#29383a" stroke-width="6" />
+<path d="M240,502 L320,502" stroke="#29383a" stroke-width="6" />
+<path d="M400,422 L400,502" stroke="#29383a" stroke-width="6" />
+<path d="M480,502 L560,502" stroke="#29383a" stroke-width="6" />
+<path d="M640,422 L640,502" stroke="#29383a" stroke-width="6" />
+<circle cx="640" cy="462" r="18" fill="#9c3e2d"/>
+<text x="640" y="469" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">E</text>
+<path d="M560,502 L640,502" stroke="#29383a" stroke-width="6" />
+<path d="M720,422 L720,502" stroke="#29383a" stroke-width="6" />
+<path d="M80,582 L160,582" stroke="#29383a" stroke-width="6" />
+<path d="M240,502 L240,582" stroke="#29383a" stroke-width="6" />
+<path d="M400,502 L400,582" stroke="#29383a" stroke-width="6" />
+<circle cx="400" cy="542" r="18" fill="#9c3e2d"/>
+<text x="400" y="549" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">F</text>
+<path d="M320,582 L400,582" stroke="#29383a" stroke-width="6" />
+<circle cx="360" cy="582" r="18" fill="#9c3e2d"/>
+<text x="360" y="589" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">G</text>
+<path d="M480,582 L560,582" stroke="#29383a" stroke-width="6" />
+<path d="M640,502 L640,582" stroke="#29383a" stroke-width="6" />
+<path d="M720,502 L720,582" stroke="#29383a" stroke-width="6" />
+<path d="M800,502 L800,582" stroke="#29383a" stroke-width="6" />
+<path d="M720,582 L800,582" stroke="#29383a" stroke-width="6" />
+<path d="M160,582 L160,662" stroke="#29383a" stroke-width="6" />
+<path d="M160,662 L240,662" stroke="#29383a" stroke-width="6" />
+<path d="M320,582 L320,662" stroke="#29383a" stroke-width="6" />
+<path d="M240,662 L320,662" stroke="#29383a" stroke-width="6" />
+<circle cx="280" cy="662" r="18" fill="#9c3e2d"/>
+<text x="280" y="669" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">I</text>
+<path d="M400,582 L400,662" stroke="#29383a" stroke-width="6" />
+<circle cx="400" cy="622" r="18" fill="#9c3e2d"/>
+<text x="400" y="629" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">H</text>
+<path d="M480,582 L480,662" stroke="#29383a" stroke-width="6" />
+<path d="M560,582 L560,662" stroke="#29383a" stroke-width="6" />
+<path d="M560,662 L640,662" stroke="#29383a" stroke-width="6" />
+<path d="M720,582 L720,662" stroke="#29383a" stroke-width="6" />
+<path d="M640,662 L720,662" stroke="#29383a" stroke-width="6" />
+<path d="M160,662 L160,742" stroke="#29383a" stroke-width="6" />
+<path d="M320,662 L320,742" stroke="#29383a" stroke-width="6" />
+<path d="M480,662 L480,742" stroke="#29383a" stroke-width="6" />
+<path d="M400,742 L480,742" stroke="#29383a" stroke-width="6" />
+<path d="M640,662 L640,742" stroke="#29383a" stroke-width="6" />
+<path d="M800,662 L800,742" stroke="#29383a" stroke-width="6" />
+<circle cx="800" cy="702" r="18" fill="#9c3e2d"/>
+<text x="800" y="709" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">J</text>
+<path d="M720,742 L800,742" stroke="#29383a" stroke-width="6" />
+<path d="M80,822 L160,822" stroke="#29383a" stroke-width="6" />
+<path d="M240,742 L240,822" stroke="#29383a" stroke-width="6" />
+<path d="M160,822 L240,822" stroke="#29383a" stroke-width="6" />
+<path d="M320,742 L320,822" stroke="#29383a" stroke-width="6" />
+<path d="M400,742 L400,822" stroke="#29383a" stroke-width="6" />
+<path d="M400,822 L480,822" stroke="#29383a" stroke-width="6" />
+<path d="M560,742 L560,822" stroke="#29383a" stroke-width="6" />
+<circle cx="560" cy="782" r="18" fill="#9c3e2d"/>
+<text x="560" y="789" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">K</text>
+<path d="M640,742 L640,822" stroke="#29383a" stroke-width="6" />
+<path d="M720,742 L720,822" stroke="#29383a" stroke-width="6" />
+<path d="M800,742 L800,822" stroke="#29383a" stroke-width="6" />
+<path d="M160,902 L240,902" stroke="#29383a" stroke-width="6" />
+<path d="M320,822 L320,902" stroke="#29383a" stroke-width="6" />
+<path d="M240,902 L320,902" stroke="#29383a" stroke-width="6" />
+<path d="M320,902 L400,902" stroke="#29383a" stroke-width="6" />
+<path d="M400,902 L480,902" stroke="#29383a" stroke-width="6" />
+<path d="M560,822 L560,902" stroke="#29383a" stroke-width="6" />
+<path d="M480,902 L560,902" stroke="#29383a" stroke-width="6" />
+<path d="M640,822 L640,902" stroke="#29383a" stroke-width="6" />
+<path d="M720,822 L720,902" stroke="#29383a" stroke-width="6" />
+<circle cx="720" cy="862" r="18" fill="#9c3e2d"/>
+<text x="720" y="869" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#fff6e2" font-weight="bold" text-anchor="middle">L</text>
+<path d="M800,822 L800,902" stroke="#29383a" stroke-width="6" />
+<path d="M720,902 L720,982" stroke="#29383a" stroke-width="6" />
+<rect x="86" y="285" width="68" height="34" rx="8" fill="#296b5f"/>
+<text x="120" y="308" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#fff6e2" font-weight="bold" text-anchor="middle">START</text>
+<rect x="486" y="445" width="68" height="34" rx="8" fill="#875b19"/>
+<text x="520" y="468" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#fff6e2" font-weight="bold" text-anchor="middle">KEY</text>
+<rect x="806" y="925" width="68" height="34" rx="8" fill="#344c70"/>
+<text x="840" y="948" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#fff6e2" font-weight="bold" text-anchor="middle">EXIT</text>
+<text x="80" y="1019" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#29383a" font-weight="normal" text-anchor="start">One square per step. No diagonals. You may revisit squares.</text>
+</svg>
