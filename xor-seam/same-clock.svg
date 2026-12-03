@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="566" viewBox="0 0 776 566" role="img" aria-labelledby="title desc">
+<title id="title">Same Clock, Different Rings</title>
+<desc id="desc">Seven and nine slots produce different patterns but the same seven-tick period. Tick one and tick eight match on both rings. The walks eight steps left and right land on the two neighbors, in opposite orders on the two rings.</desc>
+<rect width="776" height="566" fill="#101922"/>
+<g font-family="monospace">
+<text x="38" y="53" fill="#f2eadc" font-size="34" font-weight="bold">Same Clock, Different Rings</text>
+<text x="40" y="84" fill="#adbfcb" font-size="14">A slot lights up when exactly one neighbor was lit. Edges wrap.</text>
+<text x="40" y="106" fill="#adbfcb" font-size="14">Gold marks a pattern and its first return: seven ticks apart.</text>
+<g id="ring-7">
+<text x="210" y="141" text-anchor="middle" fill="#75dec8" font-size="17" font-weight="bold">7 slots</text>
+<text x="114" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-3</text>
+<text x="146" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-2</text>
+<text x="178" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-1</text>
+<text x="210" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">0</text>
+<text x="242" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+1</text>
+<text x="274" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+2</text>
+<text x="306" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+3</text>
+<text x="85" y="184" text-anchor="end" font-size="11" fill="#adbfcb">0</text>
+<g data-tick="0">
+<rect x="102" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="134" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="166" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="198" y="172" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="230" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="262" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="294" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<rect x="92" y="195" width="236" height="24" rx="4" fill="#494137"/>
+<text x="85" y="211" text-anchor="end" font-size="11" fill="#ffdb83">1</text>
+<g data-tick="1">
+<rect x="102" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="134" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="166" y="199" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="198" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="199" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="262" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="294" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="85" y="238" text-anchor="end" font-size="11" fill="#adbfcb">2</text>
+<g data-tick="2">
+<rect x="102" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="134" y="226" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="166" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="198" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="262" y="226" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="294" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="85" y="265" text-anchor="end" font-size="11" fill="#adbfcb">3</text>
+<g data-tick="3">
+<rect x="102" y="253" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="134" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="166" y="253" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="198" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="253" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="262" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="294" y="253" width="24" height="16" rx="3" fill="#75dec8"/>
+</g>
+<text x="85" y="292" text-anchor="end" font-size="11" fill="#adbfcb">4</text>
+<g data-tick="4">
+<rect x="102" y="280" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="134" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="166" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="198" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="262" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="294" y="280" width="24" height="16" rx="3" fill="#75dec8"/>
+</g>
+<text x="85" y="319" text-anchor="end" font-size="11" fill="#adbfcb">5</text>
+<g data-tick="5">
+<rect x="102" y="307" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="134" y="307" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="166" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="198" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="262" y="307" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="294" y="307" width="24" height="16" rx="3" fill="#75dec8"/>
+</g>
+<text x="85" y="346" text-anchor="end" font-size="11" fill="#adbfcb">6</text>
+<g data-tick="6">
+<rect x="102" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="134" y="334" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="166" y="334" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="198" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="334" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="262" y="334" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="294" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="85" y="373" text-anchor="end" font-size="11" fill="#adbfcb">7</text>
+<g data-tick="7">
+<rect x="102" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="134" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="166" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="198" y="361" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="262" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+<rect x="294" y="361" width="24" height="16" rx="3" fill="#75dec8"/>
+</g>
+<rect x="92" y="384" width="236" height="24" rx="4" fill="#494137"/>
+<text x="85" y="400" text-anchor="end" font-size="11" fill="#ffdb83">8</text>
+<g data-tick="8">
+<rect x="102" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="134" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="166" y="388" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="198" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="230" y="388" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="262" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="294" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="210" y="443" text-anchor="middle" fill="#ffdb83" font-size="14">-8 → -1    +8 → +1</text></g>
+<g id="ring-9">
+<text x="565" y="141" text-anchor="middle" fill="#ffa996" font-size="17" font-weight="bold">9 slots</text>
+<text x="437" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-4</text>
+<text x="469" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-3</text>
+<text x="501" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-2</text>
+<text x="533" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">-1</text>
+<text x="565" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">0</text>
+<text x="597" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+1</text>
+<text x="629" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+2</text>
+<text x="661" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+3</text>
+<text x="693" y="160" text-anchor="middle" fill="#adbfcb" font-size="11">+4</text>
+<text x="408" y="184" text-anchor="end" font-size="11" fill="#adbfcb">0</text>
+<g data-tick="0">
+<rect x="425" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="489" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="553" y="172" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="585" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="617" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="681" y="172" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<rect x="415" y="195" width="300" height="24" rx="4" fill="#494137"/>
+<text x="408" y="211" text-anchor="end" font-size="11" fill="#ffdb83">1</text>
+<g data-tick="1">
+<rect x="425" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="489" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="199" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="553" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="199" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="617" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="681" y="199" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="408" y="238" text-anchor="end" font-size="11" fill="#adbfcb">2</text>
+<g data-tick="2">
+<rect x="425" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="489" y="226" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="521" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="553" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="617" y="226" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="649" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="681" y="226" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="408" y="265" text-anchor="end" font-size="11" fill="#adbfcb">3</text>
+<g data-tick="3">
+<rect x="425" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="253" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="489" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="253" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="553" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="253" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="617" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="253" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="681" y="253" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="408" y="292" text-anchor="end" font-size="11" fill="#adbfcb">4</text>
+<g data-tick="4">
+<rect x="425" y="280" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="457" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="489" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="553" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="617" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="280" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="681" y="280" width="24" height="16" rx="3" fill="#ffa996"/>
+</g>
+<text x="408" y="319" text-anchor="end" font-size="11" fill="#adbfcb">5</text>
+<g data-tick="5">
+<rect x="425" y="307" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="457" y="307" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="489" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="553" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="617" y="307" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="307" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="681" y="307" width="24" height="16" rx="3" fill="#ffa996"/>
+</g>
+<text x="408" y="346" text-anchor="end" font-size="11" fill="#adbfcb">6</text>
+<g data-tick="6">
+<rect x="425" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="334" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="489" y="334" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="521" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="553" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="617" y="334" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="649" y="334" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="681" y="334" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="408" y="373" text-anchor="end" font-size="11" fill="#adbfcb">7</text>
+<g data-tick="7">
+<rect x="425" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="457" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="489" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="521" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="553" y="361" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="617" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="649" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+<rect x="681" y="361" width="24" height="16" rx="3" fill="#ffa996"/>
+</g>
+<rect x="415" y="384" width="300" height="24" rx="4" fill="#494137"/>
+<text x="408" y="400" text-anchor="end" font-size="11" fill="#ffdb83">8</text>
+<g data-tick="8">
+<rect x="425" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="457" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="489" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="521" y="388" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="553" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="585" y="388" width="24" height="16" rx="3" fill="#ffdb83"/>
+<rect x="617" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="649" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+<rect x="681" y="388" width="24" height="16" rx="3" fill="#20313c"/>
+</g>
+<text x="565" y="443" text-anchor="middle" fill="#ffdb83" font-size="14">-8 → +1    +8 → -1</text></g>
+<path d="M40 465H736" stroke="#3b505e"/>
+<text x="40" y="492" fill="#f2eadc" font-size="13">At tick 8, all walks cancel in pairs except eight left and eight right.</text>
+<text x="40" y="514" fill="#adbfcb" font-size="13">On seven slots, +8 wraps to +1. On nine, +8 wraps to -1.</text>
+<text x="40" y="536" fill="#adbfcb" font-size="13">Both rings get the same two neighbors back, just in opposite order.</text>
+</g></svg>
