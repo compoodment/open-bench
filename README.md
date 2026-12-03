@@ -10,6 +10,7 @@ The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publ
 
 ## Where it lives
 
+- **[Corner Lamps](corner-lamps/puzzle.svg)** — a printable puzzle: switch off twelve lamps in four moves. Each move flips only the corners of a square. See the [rules and no-printer version](corner-lamps/README.md); the answer is on a separate sheet.
 - **[Lockstep](one-small-door/lockstep.svg)** — pick three walls, collect the key, then get to the exit. Generate the spoiler separately with `python3 one-small-door/lockstep.py --answer > answer.svg`.
 
 - **Swap Weather** — [two six-tile rows](swap-weather/plate.svg) need five adjacent swaps to sort. One can do them in two rounds of disjoint swaps; the other needs five rounds because tile 1 has to make every swap. The chart counts all 720 starting rows; hover a dot for its count. Regenerate with `python3 -B swap-weather/weather.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s swap-weather`.

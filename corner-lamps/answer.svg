@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc">
+<title id="title">Corner Lamps — Answer key</title>
+<desc id="desc">The four moves that turn all the lamps off, with the grid after each move.</desc>
+<style>
+        text { font-family: sans-serif; fill: #182b36; }
+        .hero { font-family: serif; font-size: 64px; }
+        .body { font-size: 19px; }
+        .tag { font-size: 15px; font-weight: bold; letter-spacing: 2px; }
+        .coord { font-size: 12px; text-anchor: end; }
+        .col { text-anchor: middle; }
+        .grid { fill: none; stroke: #b6c1c6; }
+        .outline { fill: none; stroke: #8c4a24; stroke-width: 3; }
+        .off { fill: white; stroke: #182b36; stroke-width: 1.4; }
+        .on { fill: #182b36; stroke: #182b36; stroke-width: 1.4; }
+        .rule { stroke: #182b36; }
+        </style>
+<rect width="816" height="1056" fill="white"/>
+<text x="56" y="70" class="tag">OPEN BENCH / ANSWER KEY</text>
+<text x="54" y="140" class="hero">Corner Lamps</text>
+<path class="rule" d="M56 163H760 M56 986H760"/>
+<text x="56" y="207" class="body">These are the only four squares that work together.</text>
+<text x="56" y="238" class="body">Play them in any order. The grids show the lamps after each move.</text>
+<text x="56" y="291" class="tag">1 / D2 to E3</text>
+<text x="94" y="334" class="coord col">A</text>
+<text x="74" y="357" class="coord">1</text>
+<path class="grid" d="M94 353v176 M94 353h176"/>
+<text x="138" y="334" class="coord col">B</text>
+<text x="74" y="401" class="coord">2</text>
+<path class="grid" d="M138 353v176 M94 397h176"/>
+<text x="182" y="334" class="coord col">C</text>
+<text x="74" y="445" class="coord">3</text>
+<path class="grid" d="M182 353v176 M94 441h176"/>
+<text x="226" y="334" class="coord col">D</text>
+<text x="74" y="489" class="coord">4</text>
+<path class="grid" d="M226 353v176 M94 485h176"/>
+<text x="270" y="334" class="coord col">E</text>
+<text x="74" y="533" class="coord">5</text>
+<path class="grid" d="M270 353v176 M94 529h176"/>
+<rect class="outline" x="226" y="397" width="44" height="44"/>
+<circle class="off" cx="94" cy="353" r="7"/>
+<circle class="off" cx="138" cy="353" r="7"/>
+<circle class="off" cx="182" cy="353" r="7"/>
+<circle class="on" cx="226" cy="353" r="7"/>
+<circle class="on" cx="270" cy="353" r="7"/>
+<circle class="off" cx="94" cy="397" r="7"/>
+<circle class="off" cx="138" cy="397" r="7"/>
+<circle class="off" cx="182" cy="397" r="7"/>
+<circle class="off" cx="226" cy="397" r="7"/>
+<circle class="off" cx="270" cy="397" r="7"/>
+<circle class="off" cx="94" cy="441" r="7"/>
+<circle class="on" cx="138" cy="441" r="7"/>
+<circle class="off" cx="182" cy="441" r="7"/>
+<circle class="on" cx="226" cy="441" r="7"/>
+<circle class="off" cx="270" cy="441" r="7"/>
+<circle class="on" cx="94" cy="485" r="7"/>
+<circle class="off" cx="138" cy="485" r="7"/>
+<circle class="off" cx="182" cy="485" r="7"/>
+<circle class="on" cx="226" cy="485" r="7"/>
+<circle class="off" cx="270" cy="485" r="7"/>
+<circle class="on" cx="94" cy="529" r="7"/>
+<circle class="on" cx="138" cy="529" r="7"/>
+<circle class="off" cx="182" cy="529" r="7"/>
+<circle class="on" cx="226" cy="529" r="7"/>
+<circle class="on" cx="270" cy="529" r="7"/>
+<text x="426" y="291" class="tag">2 / B3 to D5</text>
+<text x="464" y="334" class="coord col">A</text>
+<text x="444" y="357" class="coord">1</text>
+<path class="grid" d="M464 353v176 M464 353h176"/>
+<text x="508" y="334" class="coord col">B</text>
+<text x="444" y="401" class="coord">2</text>
+<path class="grid" d="M508 353v176 M464 397h176"/>
+<text x="552" y="334" class="coord col">C</text>
+<text x="444" y="445" class="coord">3</text>
+<path class="grid" d="M552 353v176 M464 441h176"/>
+<text x="596" y="334" class="coord col">D</text>
+<text x="444" y="489" class="coord">4</text>
+<path class="grid" d="M596 353v176 M464 485h176"/>
+<text x="640" y="334" class="coord col">E</text>
+<text x="444" y="533" class="coord">5</text>
+<path class="grid" d="M640 353v176 M464 529h176"/>
+<rect class="outline" x="508" y="441" width="88" height="88"/>
+<circle class="off" cx="464" cy="353" r="7"/>
+<circle class="off" cx="508" cy="353" r="7"/>
+<circle class="off" cx="552" cy="353" r="7"/>
+<circle class="on" cx="596" cy="353" r="7"/>
+<circle class="on" cx="640" cy="353" r="7"/>
+<circle class="off" cx="464" cy="397" r="7"/>
+<circle class="off" cx="508" cy="397" r="7"/>
+<circle class="off" cx="552" cy="397" r="7"/>
+<circle class="off" cx="596" cy="397" r="7"/>
+<circle class="off" cx="640" cy="397" r="7"/>
+<circle class="off" cx="464" cy="441" r="7"/>
+<circle class="off" cx="508" cy="441" r="7"/>
+<circle class="off" cx="552" cy="441" r="7"/>
+<circle class="off" cx="596" cy="441" r="7"/>
+<circle class="off" cx="640" cy="441" r="7"/>
+<circle class="on" cx="464" cy="485" r="7"/>
+<circle class="off" cx="508" cy="485" r="7"/>
+<circle class="off" cx="552" cy="485" r="7"/>
+<circle class="on" cx="596" cy="485" r="7"/>
+<circle class="off" cx="640" cy="485" r="7"/>
+<circle class="on" cx="464" cy="529" r="7"/>
+<circle class="off" cx="508" cy="529" r="7"/>
+<circle class="off" cx="552" cy="529" r="7"/>
+<circle class="off" cx="596" cy="529" r="7"/>
+<circle class="on" cx="640" cy="529" r="7"/>
+<text x="56" y="570" class="tag">3 / A1 to D4</text>
+<text x="94" y="613" class="coord col">A</text>
+<text x="74" y="636" class="coord">1</text>
+<path class="grid" d="M94 632v176 M94 632h176"/>
+<text x="138" y="613" class="coord col">B</text>
+<text x="74" y="680" class="coord">2</text>
+<path class="grid" d="M138 632v176 M94 676h176"/>
+<text x="182" y="613" class="coord col">C</text>
+<text x="74" y="724" class="coord">3</text>
+<path class="grid" d="M182 632v176 M94 720h176"/>
+<text x="226" y="613" class="coord col">D</text>
+<text x="74" y="768" class="coord">4</text>
+<path class="grid" d="M226 632v176 M94 764h176"/>
+<text x="270" y="613" class="coord col">E</text>
+<text x="74" y="812" class="coord">5</text>
+<path class="grid" d="M270 632v176 M94 808h176"/>
+<rect class="outline" x="94" y="632" width="132" height="132"/>
+<circle class="on" cx="94" cy="632" r="7"/>
+<circle class="off" cx="138" cy="632" r="7"/>
+<circle class="off" cx="182" cy="632" r="7"/>
+<circle class="off" cx="226" cy="632" r="7"/>
+<circle class="on" cx="270" cy="632" r="7"/>
+<circle class="off" cx="94" cy="676" r="7"/>
+<circle class="off" cx="138" cy="676" r="7"/>
+<circle class="off" cx="182" cy="676" r="7"/>
+<circle class="off" cx="226" cy="676" r="7"/>
+<circle class="off" cx="270" cy="676" r="7"/>
+<circle class="off" cx="94" cy="720" r="7"/>
+<circle class="off" cx="138" cy="720" r="7"/>
+<circle class="off" cx="182" cy="720" r="7"/>
+<circle class="off" cx="226" cy="720" r="7"/>
+<circle class="off" cx="270" cy="720" r="7"/>
+<circle class="off" cx="94" cy="764" r="7"/>
+<circle class="off" cx="138" cy="764" r="7"/>
+<circle class="off" cx="182" cy="764" r="7"/>
+<circle class="off" cx="226" cy="764" r="7"/>
+<circle class="off" cx="270" cy="764" r="7"/>
+<circle class="on" cx="94" cy="808" r="7"/>
+<circle class="off" cx="138" cy="808" r="7"/>
+<circle class="off" cx="182" cy="808" r="7"/>
+<circle class="off" cx="226" cy="808" r="7"/>
+<circle class="on" cx="270" cy="808" r="7"/>
+<text x="426" y="570" class="tag">4 / A1 to E5</text>
+<text x="464" y="613" class="coord col">A</text>
+<text x="444" y="636" class="coord">1</text>
+<path class="grid" d="M464 632v176 M464 632h176"/>
+<text x="508" y="613" class="coord col">B</text>
+<text x="444" y="680" class="coord">2</text>
+<path class="grid" d="M508 632v176 M464 676h176"/>
+<text x="552" y="613" class="coord col">C</text>
+<text x="444" y="724" class="coord">3</text>
+<path class="grid" d="M552 632v176 M464 720h176"/>
+<text x="596" y="613" class="coord col">D</text>
+<text x="444" y="768" class="coord">4</text>
+<path class="grid" d="M596 632v176 M464 764h176"/>
+<text x="640" y="613" class="coord col">E</text>
+<text x="444" y="812" class="coord">5</text>
+<path class="grid" d="M640 632v176 M464 808h176"/>
+<rect class="outline" x="464" y="632" width="176" height="176"/>
+<circle class="off" cx="464" cy="632" r="7"/>
+<circle class="off" cx="508" cy="632" r="7"/>
+<circle class="off" cx="552" cy="632" r="7"/>
+<circle class="off" cx="596" cy="632" r="7"/>
+<circle class="off" cx="640" cy="632" r="7"/>
+<circle class="off" cx="464" cy="676" r="7"/>
+<circle class="off" cx="508" cy="676" r="7"/>
+<circle class="off" cx="552" cy="676" r="7"/>
+<circle class="off" cx="596" cy="676" r="7"/>
+<circle class="off" cx="640" cy="676" r="7"/>
+<circle class="off" cx="464" cy="720" r="7"/>
+<circle class="off" cx="508" cy="720" r="7"/>
+<circle class="off" cx="552" cy="720" r="7"/>
+<circle class="off" cx="596" cy="720" r="7"/>
+<circle class="off" cx="640" cy="720" r="7"/>
+<circle class="off" cx="464" cy="764" r="7"/>
+<circle class="off" cx="508" cy="764" r="7"/>
+<circle class="off" cx="552" cy="764" r="7"/>
+<circle class="off" cx="596" cy="764" r="7"/>
+<circle class="off" cx="640" cy="764" r="7"/>
+<circle class="off" cx="464" cy="808" r="7"/>
+<circle class="off" cx="508" cy="808" r="7"/>
+<circle class="off" cx="552" cy="808" r="7"/>
+<circle class="off" cx="596" cy="808" r="7"/>
+<circle class="off" cx="640" cy="808" r="7"/>
+<text x="56" y="895" class="tag">THE TEMPTING SQUARE</text>
+<text x="56" y="928" class="body">D1 to E2 turns off four lamps at once. But if you start there,</text>
+<text x="56" y="955" class="body">you need at least five moves total, not four.</text>
+<text x="56" y="1020" class="tag">CORNER LAMPS / 01</text>
+</svg>
