@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will They Knock Together?</title>
+<style>
+:root { color-scheme: dark; font: 1rem/1.5 system-ui, sans-serif; background: #10191d; color: #f5ede0; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 39rem; margin: 7vh auto; padding: 1rem; }
+h1 { font-size: clamp(2.4rem, 9vw, 4.1rem); line-height: 1; letter-spacing: -.05em; margin: .2em 0; }
+.kicker { text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; color: #c0cbc9; }
+.card { margin-top: 1.5rem; border: 1px solid #507070; border-radius: .8rem; background: #1b282d; padding: 1rem; }
+h2 { margin: 0; }
+.choices { display: flex; flex-wrap: wrap; gap: .45rem; }
+button { font: inherit; font-weight: bold; cursor: pointer; border: 1px solid #7eb3ae; background: #243a40; color: inherit; border-radius: .35rem; padding: .5rem .7rem; min-width: 2.75rem; min-height: 2.75rem; }
+button[data-correct] { color: #10191d; background: #ffd284; }
+button:disabled { cursor: default; }
+#next { background: #93dfcf; color: #10191d; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #ffd284; outline-offset: 3px; }
+details { margin-top: 1rem; }
+summary { cursor: pointer; }
+a { color: #93dfcf; }
+</style>
+<main>
+  <p class="kicker">Clock Knocks / a silent companion</p>
+  <h1>Will They Knock Together?</h1>
+  <p>A low clock knocks at slot 0 and every six slots after that. Pick the first low knock that also gets a high tap, or pick <b>Never</b>.</p>
+  <section class="card" aria-labelledby="round">
+    <h2 id="round" tabindex="-1"></h2>
+    <p id="prompt"></p>
+    <div id="choices" class="choices" role="group" aria-label="First shared slot"></div>
+    <details id="hint"><summary>Show a hint</summary><p id="hint-text"></p></details>
+    <p id="feedback" role="status"></p>
+    <button id="next" type="button" hidden>Next clock</button>
+  </section>
+  <p>Hear the one-slot delay in <a href="listen.html">Clock Knocks</a> (download that file too if playing offline).</p>
+  <noscript>This puzzle needs JavaScript to show the choices and check your answer.</noscript>
+</main>
+<script id="engine">
+'use strict';
+const puzzles = [[8, 2], [8, 1], [7, 1]];
+function makeRound(period, start) {
+  let loop = 6;
+  while (loop % period !== 0) loop += 6;
+  const knocks = Array.from({length: loop / 6}, (_, i) => 6 * i);
+  const meeting = knocks.find(slot => slot >= start && (slot - start) % period === 0) ?? null;
+  return {loop, knocks, meeting};
+}
+function reply(guess, period, start, round) {
+  if (guess !== round.meeting) {
+    return guess === null ? 'They do meet. Try one of the slots.' : `No high tap at slot ${guess}. Try again.`;
+  }
+  if (guess === null) return 'Right: the high clock taps only on odd slots, while every low knock is even.';
+  const earlier = [];
+  for (let tap = start; tap < guess; tap += period) earlier.push(tap);
+  return `Right: they meet at ${guess}. ` + (earlier.length ?
+    `Earlier high taps (${earlier.join(', ')}) miss the low clock.` : 'That is the first high tap.');
+}
+</script>
+<script>
+const byId = id => document.getElementById(id);
+const heading = byId('round'), choices = byId('choices'), next = byId('next'), feedback = byId('feedback');
+let index = 0;
+function paint(moveFocus) {
+  const [period, start] = puzzles[index];
+  const round = makeRound(period, start);
+  heading.textContent = `Clock ${index + 1} of ${puzzles.length}`;
+  byId('prompt').textContent = `The high clock starts at slot ${start}, then taps every ${period} slots.`;
+  byId('hint').open = false;
+  byId('hint-text').textContent = `The first high taps are ${start} and ${start + period}. After ${round.loop} slots the two patterns repeat, so you only have to check slots 0–${round.loop - 1}.`;
+  feedback.textContent = '';
+  next.hidden = true;
+  next.textContent = index + 1 === puzzles.length ? 'Play again' : 'Next clock';
+  choices.replaceChildren(...[...round.knocks, null].map(guess => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = guess ?? 'Never';
+    button.addEventListener('click', () => {
+      feedback.textContent = reply(guess, period, start, round);
+      if (guess !== round.meeting) return;
+      button.dataset.correct = '';
+      next.hidden = false;
+      next.focus();
+      for (const choice of choices.children) choice.disabled = true;
+    });
+    return button;
+  }));
+  if (moveFocus) heading.focus();
+}
+next.addEventListener('click', () => {
+  index = (index + 1) % puzzles.length;
+  paint(true);
+});
+paint(false);
+</script>
+</html>
