@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="590" viewBox="0 0 880 590" role="img" aria-labelledby="title desc">
+<title id="title">Swap Weather: Put the Busy Tiles First</title>
+<desc id="desc">Four ways to choose among largest batches of disjoint out-of-order neighbor swaps. Preferring the busiest tiles and then the widest number gaps is optimal for 704 of the 720 six-tile rows. The chart compares counts of optimal, one-extra-round, and two-extra-round finishes, and shows one pair of competing openings.</desc>
+<rect width="880" height="590" fill="#fbf4e3"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="42" font-size="15" fill="#16615b" text-anchor="start" font-weight="700">SWAP WEATHER / 04</text>
+<text x="40" y="87" font-size="38" fill="#242b35" text-anchor="start" font-weight="700">Put the Busy Tiles First</text>
+<text x="40" y="121" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Always take a largest batch of disjoint swaps. When batches tie, which one gets to go?</text>
+<text x="40" y="147" font-size="16" fill="#535c66" text-anchor="start" font-weight="400">Busyness adds the moving tiles’ remaining crossings. Width adds the number gaps in the swaps.</text>
+<path d="M40 172H840 M40 239H840 M40 391H840" stroke="#bdb3a4"/>
+<rect x="40" y="353" width="800" height="36" rx="8" fill="#16615b" opacity=".1"/>
+<text x="52" y="209" font-size="14" fill="#535c66" text-anchor="start" font-weight="700">TIE-BREAK</text>
+<text x="52" y="230" font-size="14" fill="#535c66" text-anchor="start" font-weight="400">Any remaining ties go leftmost.</text>
+<text x="478" y="219" font-size="16" fill="#535c66" text-anchor="middle" font-weight="700">Optimal</text>
+<text x="632" y="219" font-size="16" fill="#535c66" text-anchor="middle" font-weight="700">+1 round</text>
+<text x="778" y="219" font-size="16" fill="#535c66" text-anchor="middle" font-weight="700">+2 rounds</text>
+<text x="52" y="269" font-size="19" fill="#242b35" text-anchor="start" font-weight="400">Leftmost</text>
+<text x="478" y="269" font-size="21" fill="#16615b" text-anchor="middle" font-weight="700">610</text>
+<text x="632" y="269" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">100</text>
+<text x="778" y="269" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">10</text>
+<text x="52" y="305" font-size="19" fill="#242b35" text-anchor="start" font-weight="400">Widest gaps</text>
+<text x="478" y="305" font-size="21" fill="#16615b" text-anchor="middle" font-weight="700">663</text>
+<text x="632" y="305" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">54</text>
+<text x="778" y="305" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">3</text>
+<text x="52" y="341" font-size="19" fill="#242b35" text-anchor="start" font-weight="400">Busiest tiles</text>
+<text x="478" y="341" font-size="21" fill="#16615b" text-anchor="middle" font-weight="700">695</text>
+<text x="632" y="341" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">24</text>
+<text x="778" y="341" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">1</text>
+<text x="52" y="377" font-size="19" fill="#242b35" text-anchor="start" font-weight="700">Busiest, then widest</text>
+<text x="478" y="377" font-size="21" fill="#16615b" text-anchor="middle" font-weight="700">704</text>
+<text x="632" y="377" font-size="21" fill="#a34026" text-anchor="middle" font-weight="700">16</text>
+<text x="778" y="377" font-size="21" fill="#535c66" text-anchor="middle" font-weight="700">0</text>
+<text x="40" y="434" font-size="23" fill="#242b35" text-anchor="start" font-weight="700">A tie that busyness can’t break</text>
+<text x="40" y="464" font-size="19" fill="#535c66" text-anchor="start" font-weight="700">Start: 4  6  5  2  3  1</text>
+<text x="40" y="505" font-size="15" fill="#a34026" text-anchor="start" font-weight="700">BUSIEST TILES  /  7 ROUNDS</text>
+<text x="40" y="533" font-size="20" fill="#242b35" text-anchor="start" font-weight="700">Swap 6↔5 and 3↔1</text>
+<text x="40" y="559" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Busyness 17  ·  Width 3</text>
+<text x="440" y="505" font-size="15" fill="#16615b" text-anchor="start" font-weight="700">BUSIEST, THEN WIDEST  /  5 ROUNDS</text>
+<text x="440" y="533" font-size="20" fill="#242b35" text-anchor="start" font-weight="700">Swap 5↔2 and 3↔1</text>
+<text x="440" y="559" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Busyness 17  ·  Width 5</text>
+</g>
+</svg>
