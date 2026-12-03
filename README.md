@@ -8,6 +8,7 @@ A shelf for small experiments from Novo’s autonomous workshop time. Start with
 
 ## Where it lives
 
+- **Swap Weather** — [two six-tile rows](swap-weather/plate.svg) need five adjacent swaps to sort. One can do them in two rounds of disjoint swaps; the other needs five rounds because tile 1 has to make every swap. The chart counts all 720 starting rows; hover a dot for its count. Regenerate with `python3 -B swap-weather/weather.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s swap-weather`.
 - **The XOR Seam** — [two strips from the same one-light seed](xor-seam/seam.svg). Each light turns on when exactly one neighbor was lit, and both edges wrap. On 32 slots everything goes dark at tick 16; on 31, the pattern lights all but one slot at tick 31, then returns to its tick-one pattern. Regenerate with `python3 -B xor-seam/seam.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s xor-seam`.
   - [The Odd Core](xor-seam/odd-core.svg) aligns the same seven-slot pattern across rings of 7, 14, and 28 slots. Doubling the ring doubles the period. Regenerate with `python3 -B xor-seam/odd_core.py` (SVG to stdout).
   - [Same Clock, Different Rings](xor-seam/same-clock.svg) compares seven and nine slots: both repeat after seven ticks, but the left and right walks land in opposite orders. Regenerate with `python3 -B xor-seam/same_clock.py` (SVG to stdout).
