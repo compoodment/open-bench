@@ -9,10 +9,13 @@ from xml.sax.saxutils import escape
 HOME = (1, 2, 3, 4, 5, 6)
 FAST = (2, 4, 1, 6, 3, 5)
 SLOW = (2, 3, 4, 5, 6, 1)
-MATCHINGS = tuple(
-    tuple(i for i in range(5) if mask & (1 << i))
-    for mask in range(1, 32) if not mask & (mask << 1)
-)
+
+@lru_cache(maxsize=None)
+def matchings(edges):
+    return tuple(
+        tuple(i for i in range(edges) if mask & (1 << i))
+        for mask in range(1, 1 << edges) if not mask & (mask << 1)
+    )
 
 
 def inversions(row):
@@ -20,7 +23,7 @@ def inversions(row):
 
 
 def next_rows(row):
-    for pairs in MATCHINGS:
+    for pairs in matchings(len(row) - 1):
         if all(row[i] > row[i + 1] for i in pairs):
             moved = list(row)
             for i in pairs:

@@ -38,7 +38,8 @@ def choose(row, criteria):
 
 def finish(row, criteria):
     elapsed = 0
-    while row != HOME:
+    home = tuple(sorted(row))
+    while row != home:
         row = choose(row, criteria)
         elapsed += 1
     return elapsed

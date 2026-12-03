@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="604" viewBox="0 0 900 604" role="img" aria-labelledby="title desc">
+<title id="title">Swap Weather: The Wider Row</title>
+<desc id="desc">The widest and busiest rule still beats the other fixed tie-breaks as rows grow from six to eight tiles, but it no longer always comes within one round of optimal. The seven-tile example has two largest openings tied on busyness and width. Picking the leftmost sorts in eight rounds; the other opening sorts in six.</desc>
+<rect width="900" height="604" fill="#fbf4e3"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="42" font-size="15" fill="#16615b" text-anchor="start" font-weight="700">SWAP WEATHER / 05</text>
+<text x="40" y="87" font-size="38" fill="#242b35" text-anchor="start" font-weight="700">The Wider Row</text>
+<text x="40" y="122" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Always take a largest batch of disjoint out-of-order neighbor swaps.</text>
+<text x="40" y="150" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">How often does each tie-break finish in the fewest rounds?</text>
+<path d="M40 172H860 M40 220H860 M40 411H860" stroke="#bdb3a4"/>
+<rect x="40" y="365" width="820" height="34" rx="8" fill="#16615b" opacity=".1"/>
+<text x="52" y="200" font-size="13" fill="#535c66" text-anchor="start" font-weight="700">SHARE OF STARTS THAT FINISH OPTIMALLY</text>
+<text x="500" y="200" font-size="17" fill="#535c66" text-anchor="middle" font-weight="700">6 tiles</text>
+<text x="650" y="200" font-size="17" fill="#535c66" text-anchor="middle" font-weight="700">7 tiles</text>
+<text x="800" y="200" font-size="17" fill="#535c66" text-anchor="middle" font-weight="700">8 tiles</text>
+<text x="52" y="247" font-size="18" fill="#535c66" text-anchor="start" font-weight="400">Best possible tie-break (with foresight)</text>
+<g data-size="6" data-policy="0"><title>719 at +0, 1 at +1 rounds; 720 starts</title>
+<text x="500" y="247" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">99.86%</text>
+</g>
+<g data-size="7" data-policy="0"><title>5,016 at +0, 24 at +1 rounds; 5,040 starts</title>
+<text x="650" y="247" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">99.52%</text>
+</g>
+<g data-size="8" data-policy="0"><title>39,994 at +0, 326 at +1 rounds; 40,320 starts</title>
+<text x="800" y="247" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">99.19%</text>
+</g>
+<text x="52" y="283" font-size="18" fill="#242b35" text-anchor="start" font-weight="400">Leftmost</text>
+<g data-size="6" data-policy="1"><title>610 at +0, 100 at +1, 10 at +2 rounds; 720 starts</title>
+<text x="500" y="283" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">84.72%</text>
+</g>
+<g data-size="7" data-policy="1"><title>4,022 at +0, 910 at +1, 108 at +2 rounds; 5,040 starts</title>
+<text x="650" y="283" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">79.80%</text>
+</g>
+<g data-size="8" data-policy="1"><title>29,737 at +0, 8,675 at +1, 1,908 at +2 rounds; 40,320 starts</title>
+<text x="800" y="283" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">73.75%</text>
+</g>
+<text x="52" y="319" font-size="18" fill="#242b35" text-anchor="start" font-weight="400">Widest gaps</text>
+<g data-size="6" data-policy="2"><title>663 at +0, 54 at +1, 3 at +2 rounds; 720 starts</title>
+<text x="500" y="319" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">92.08%</text>
+</g>
+<g data-size="7" data-policy="2"><title>4,447 at +0, 560 at +1, 33 at +2 rounds; 5,040 starts</title>
+<text x="650" y="319" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">88.23%</text>
+</g>
+<g data-size="8" data-policy="2"><title>33,634 at +0, 6,071 at +1, 615 at +2 rounds; 40,320 starts</title>
+<text x="800" y="319" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">83.42%</text>
+</g>
+<text x="52" y="355" font-size="18" fill="#242b35" text-anchor="start" font-weight="400">Busiest tiles</text>
+<g data-size="6" data-policy="3"><title>695 at +0, 24 at +1, 1 at +2 rounds; 720 starts</title>
+<text x="500" y="355" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">96.53%</text>
+</g>
+<g data-size="7" data-policy="3"><title>4,740 at +0, 288 at +1, 12 at +2 rounds; 5,040 starts</title>
+<text x="650" y="355" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">94.05%</text>
+</g>
+<g data-size="8" data-policy="3"><title>37,434 at +0, 2,676 at +1, 210 at +2 rounds; 40,320 starts</title>
+<text x="800" y="355" font-size="19" fill="#535c66" text-anchor="middle" font-weight="700">92.84%</text>
+</g>
+<text x="52" y="391" font-size="18" fill="#16615b" text-anchor="start" font-weight="700">Busiest, then widest</text>
+<g data-size="6" data-policy="4"><title>704 at +0, 16 at +1 rounds; 720 starts</title>
+<text x="500" y="391" font-size="19" fill="#16615b" text-anchor="middle" font-weight="700">97.78%</text>
+</g>
+<g data-size="7" data-policy="4"><title>4,850 at +0, 188 at +1, 2 at +2 rounds; 5,040 starts</title>
+<text x="650" y="391" font-size="19" fill="#16615b" text-anchor="middle" font-weight="700">96.23%</text>
+</g>
+<g data-size="8" data-policy="4"><title>38,140 at +0, 2,101 at +1, 79 at +2 rounds; 40,320 starts</title>
+<text x="800" y="391" font-size="19" fill="#16615b" text-anchor="middle" font-weight="700">94.59%</text>
+</g>
+<text x="40" y="444" font-size="23" fill="#242b35" text-anchor="start" font-weight="700">Same scores, two rounds apart</text>
+<text x="40" y="474" font-size="19" fill="#535c66" text-anchor="start" font-weight="700">Start: 6  5  4  7  2  3  1</text>
+<text x="40" y="517" font-size="15" fill="#a34026" text-anchor="start" font-weight="700">LEFTMOST WINS THE TIE</text>
+<text x="40" y="546" font-size="20" fill="#242b35" text-anchor="start" font-weight="700">Swap 6↔5 · 7↔2 · 3↔1  →  8 rounds</text>
+<text x="40" y="575" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Busyness 29  ·  Width 8</text>
+<text x="440" y="517" font-size="15" fill="#16615b" text-anchor="start" font-weight="700">CHOOSE THE OTHER OPENING</text>
+<text x="440" y="546" font-size="20" fill="#242b35" text-anchor="start" font-weight="700">Swap 5↔4 · 7↔2 · 3↔1  →  6 rounds</text>
+<text x="440" y="575" font-size="17" fill="#535c66" text-anchor="start" font-weight="400">Busyness 29  ·  Width 8</text>
+</g>
+</svg>
