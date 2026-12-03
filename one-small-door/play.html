@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Small Door — playable puzzle</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #182327; color: #f9edd3; }
+  body { margin: 0; }
+  main { max-width: 34rem; margin: auto; padding: 1.2rem; }
+  h1 { margin: .2rem 0; font-size: clamp(2rem, 8vw, 3.4rem); line-height: 1; }
+  p { line-height: 1.45; }
+  .tag { color: #99cabc; letter-spacing: .14em; font-size: .75rem; font-weight: bold; }
+  .controls { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin: .8rem 0; }
+  button { font: inherit; border: 1px solid #879491; border-radius: .4rem; background: #263638; color: inherit; padding: .5rem .75rem; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #fcd06d; outline-offset: 2px; z-index: 3; }
+  button[aria-pressed=true] { background: #fcd06d; color: #182327; border-color: #fcd06d; }
+  button:disabled { opacity: .55; cursor: default; }
+  #board { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); border: 4px solid #d5c9a9; border-radius: .45rem; }
+  .cell { position: relative; display: grid; place-items: center; aspect-ratio: 1.28; border-radius: 0; border: 1px dashed #9b927e; padding: 0; background: #e8dbbd; color: #243131; font-size: clamp(.67rem, 3.1vw, 1rem); }
+  .cell[aria-current=true] { background: #b6dccb; }
+  .cell span { padding: .16em .4em; border-radius: .3em; background: #e8dbbd; font-weight: bold; }
+  .cell[aria-current=true] span { background: #16604e; color: white; }
+  #ink { position: absolute; width: 100%; height: 100%; inset: 0; pointer-events: none; overflow: visible; }
+  .wall { stroke: #243131; stroke-width: 5px; }
+  .trace { fill: none; stroke: #147461; stroke-width: 4px; stroke-linecap: round; stroke-linejoin: round; }
+  .wall, .trace { vector-effect: non-scaling-stroke; }
+  .badge { position: absolute; transform: translate(-50%, -50%); pointer-events: none; z-index: 2; background: #8d3525; color: white; border-radius: 50%; width: 1.45rem; line-height: 1.45rem; text-align: center; font-size: .8rem; font-weight: bold; }
+  .badge.open { color: #182327; background: #fcd06d; outline: 2px solid #182327; }
+  #status { min-height: 3em; }
+  #answer { background: #263638; padding: .75rem; border-radius: .4rem; }
+</style>
+<main>
+  <div class="tag">OPEN BENCH / PUZZLE CARD 01</div>
+  <h1>One Small Door</h1>
+  <p>Open one lettered wall. Can you reach the exit in the fewest moves?</p>
+  <div class="controls" id="doors" role="group" aria-label="Choose one wall to open"><strong>Door</strong></div>
+  <p id="instructions">Pick a door, then tap a neighboring square. On a focused square, use the arrow keys to walk. Trying another door starts a fresh walk.</p>
+  <div id="board" role="group" aria-label="Maze, three rows of four squares" aria-describedby="instructions">
+    <svg id="ink" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><polyline id="trace" class="trace"/></svg>
+  </div>
+  <p role="status" id="status"></p>
+  <div class="controls">
+    <button type="button" id="undo">Undo move</button>
+    <button type="button" id="reset">Restart walk</button>
+    <button type="button" id="reveal" aria-controls="answer" aria-expanded="false">Show shortest route</button>
+  </div>
+  <p id="answer" hidden></p>
+  <noscript><p>JavaScript is required to play. The printable edition works without it.</p></noscript>
+</main>
+<script>
+'use strict';
+const width = 4, height = 3, start = 0, exit = 6;
+// The same passages and A–F wall order as the printable puzzle card.
+const passages = [[0,1],[0,4],[1,2],[2,3],[3,7],[4,8],[5,9],[6,10],[7,11],[8,9],[10,11]];
+const walls = [[1,5],[2,6],[4,5],[5,6],[6,7],[9,10]];
+const letters = 'ABCDEF';
+const coords = cell => [cell % width, Math.floor(cell / width)];
+const neighbors = cell => {
+  const [x,y] = coords(cell);
+  return [x > 0 ? cell-1 : -1, x < width-1 ? cell+1 : -1,
+          y > 0 ? cell-width : -1, y < height-1 ? cell+width : -1];
+};
+const key = (a,b) => a < b ? `${a},${b}` : `${b},${a}`;
+const open = new Set(passages.map(([a,b]) => key(a,b)));
+const passable = (a,b,door) => b >= 0 && neighbors(a).includes(b) &&
+  (open.has(key(a,b)) || (door >= 0 && key(a,b) === key(...walls[door])));
+function shortest(door) {
+  const queue = [[start]], seen = new Set([start]);
+  for (const route of queue) {
+    const from = route.at(-1);
+    if (from === exit) return route;
+    for (const to of neighbors(from)) {
+      if (!seen.has(to) && passable(from,to,door)) {
+        queue.push([...route,to]);
+        seen.add(to);
+      }
+    }
+  }
+}
+const best = walls.map((_, door) => ({door, route: shortest(door)}))
+  .reduce((a,b) => a.route.length <= b.route.length ? a : b);
+let door = -1, walk = [start];
+const $ = id => document.getElementById(id);
+const board = $('board'), ink = $('ink'), trace = $('trace'), status = $('status');
+const directions = ['left','right','up','down'];
+const arrow = ['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'];
+const center = cell => coords(cell).map(v => 100*v+50);
+function label(cell) {
+  const [x,y] = coords(cell);
+  return `row ${y+1}, column ${x+1}${cell === start ? ', Start' : cell === exit ? ', Exit' : ''}`;
+}
+function button(text, parent) {
+  const element = document.createElement('button');
+  element.type = 'button';
+  if (text) element.textContent = text;
+  parent.append(element);
+  return element;
+}
+const tiles = Array.from({length: width*height}, (_, cell) => {
+  const element = button('', board);
+  element.className = 'cell';
+  element.setAttribute('aria-label', label(cell));
+  element.addEventListener('click', () => move(cell));
+  element.addEventListener('keydown', event => {
+    const direction = arrow.indexOf(event.key);
+    if (direction === -1) return;
+    event.preventDefault();
+    move(neighbors(walk.at(-1))[direction]);
+  });
+  return element;
+});
+const picks = walls.map(([a,b], index) => {
+  const [ax,ay] = center(a), [bx,by] = center(b);
+  const x = (ax+bx)/2, y = (ay+by)/2;
+  const dx = ax === bx ? 50 : 0, dy = ay === by ? 50 : 0;
+  const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+  for (const [k,v] of Object.entries({x1:x-dx, y1:y-dy, x2:x+dx, y2:y+dy, class:'wall'})) line.setAttribute(k,v);
+  ink.prepend(line);
+  const badge = document.createElement('span');
+  badge.className = 'badge';
+  badge.style.left = `${x/width}%`;
+  badge.style.top = `${y/height}%`;
+  badge.setAttribute('aria-hidden', 'true');
+  badge.textContent = letters[index];
+  board.append(badge);
+  const pick = button(letters[index], $('doors'));
+  pick.setAttribute('aria-label', `Open door ${letters[index]}`);
+  pick.addEventListener('click', () => {
+    if (door !== index) { door = index; walk = [start]; update(); }
+    tiles[walk.at(-1)].focus();
+  });
+  return {line,badge,pick};
+});
+function move(to) {
+  const from = walk.at(-1);
+  if (door < 0) { status.textContent = 'Choose a lettered door first.'; return; }
+  if (from === exit) { status.textContent = 'You reached the exit. Undo a move or restart to walk again.'; return; }
+  if (!passable(from,to,door)) {
+    tiles[from].focus();
+    status.textContent = `${to >= 0 && neighbors(from).includes(to) ? 'That wall is closed.' : 'Move one square at a time, inside the maze.'} ${progress()}`;
+    return;
+  }
+  walk.push(to);
+  update();
+  tiles[to].focus();
+}
+function progress() {
+  const steps = walk.length-1, cell = walk.at(-1);
+  const where = `Door ${letters[door]} · ${steps} ${steps === 1 ? 'move' : 'moves'}.`;
+  if (cell === exit) return `${where} ${steps === best.route.length-1 ? 'You found the shortest route!' : 'You made it! Can you get there in fewer moves?'}`;
+  const moves = directions.filter((_, i) => passable(cell, neighbors(cell)[i], door));
+  return `${where} From here: ${moves.join(', ')}.`;
+}
+function update() {
+  const cell = walk.at(-1);
+  tiles.forEach((tile, i) => {
+    tile.tabIndex = i === cell ? 0 : -1;
+    tile.setAttribute('aria-current', i === cell ? 'true' : 'false');
+    const token = i === start ? 'START' : i === exit ? 'EXIT' : i === cell ? 'YOU' : '';
+    tile.replaceChildren();
+    if (token) {
+      const marker = document.createElement('span');
+      marker.textContent = token;
+      tile.append(marker);
+    }
+  });
+  picks.forEach(({line,badge,pick}, i) => {
+    const selected = i === door;
+    line.style.display = selected ? 'none' : '';
+    badge.classList.toggle('open',selected);
+    pick.setAttribute('aria-pressed',String(selected));
+  });
+  trace.setAttribute('points',walk.map(i => center(i).join(',')).join(' '));
+  $('undo').disabled = $('reset').disabled = walk.length === 1;
+  status.textContent = door < 0 ? 'All six lettered walls are closed.' : progress();
+}
+$('undo').addEventListener('click', () => { if (walk.length > 1) walk.pop(); update(); tiles[walk.at(-1)].focus(); });
+$('reset').addEventListener('click', () => { walk = [start]; update(); tiles[start].focus(); });
+$('reveal').addEventListener('click', () => {
+  const answer = $('answer'), show = answer.hidden;
+  answer.hidden = !show;
+  $('reveal').setAttribute('aria-expanded',String(show));
+  $('reveal').textContent = show ? 'Hide shortest route' : 'Show shortest route';
+  if (show) {
+    const steps = best.route.slice(1).map((cell,i) => directions[neighbors(best.route[i]).indexOf(cell)]);
+    answer.textContent = `Door ${letters[best.door]} in ${steps.length} moves: ${steps.join(' → ')}.`;
+  } else answer.textContent = '';
+});
+update();
+</script>
+</html>
