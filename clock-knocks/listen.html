@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clock Knocks</title>
+<style>
+:root { color-scheme: dark; font: 1rem/1.5 system-ui, sans-serif; background: #10191d; color: #f5ede0; }
+* { box-sizing: border-box; }
+main { max-width: 44rem; margin: 8vh auto; padding: 1rem; }
+h1 { font-size: clamp(2.6rem, 9vw, 4.7rem); line-height: 1; margin: .2em 0; letter-spacing: -.05em; }
+.kicker, .caption { color: #c0cbc9; }
+.kicker { text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; }
+fieldset { border: 0; padding: 0; margin: 1.5rem 0 1rem; }
+legend { font-weight: bold; margin-bottom: .4rem; }
+label { display: inline-block; padding: .3rem .6rem .3rem 0; }
+input { accent-color: #93dfcf; }
+button { font: inherit; font-weight: bold; background: #93dfcf; color: #10191d; border: 0; border-radius: .4rem; padding: .6rem 1rem; min-width: 8rem; cursor: pointer; }
+:focus-visible { outline: 2px solid #ffd284; outline-offset: 3px; }
+.plate { margin: 1.25rem 0; padding: clamp(.55rem, 3vw, 1.15rem); background: #1b282d; border: 1px solid #507070; border-radius: .8rem; }
+.score { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); gap: clamp(1px, .7vw, 5px); margin-block: .8rem; }
+.slot { display: grid; gap: .3rem; padding-block: .4rem; border-bottom: 3px solid transparent; }
+.slot.cursor { border-bottom-color: #f5ede0; }
+.mark { height: 1.25rem; border-radius: 2px; background: #36474b; }
+.low, .high { font-weight: bold; }
+.low { color: #ffd284; }
+.high { color: #93dfcf; }
+.mark.low, .mark.high { background: currentColor; }
+#description { margin-bottom: 0; min-height: 3em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Open Bench / a pocket rhythm toy</p>
+  <h1>Clock Knocks</h1>
+  <p>One clock knocks every six slots. The other taps every eight. Can you make them miss each other without changing either speed?</p>
+  <fieldset>
+    <legend>Start the high clock</legend>
+    <label><input type="radio" name="phase" value="0" checked> On the first slot</label>
+    <label><input type="radio" name="phase" value="1"> One slot late</label>
+  </fieldset>
+  <button id="transport" type="button">Play loop</button>
+  <p id="status" role="status" hidden></p>
+  <div class="plate">
+    <span class="low">Top: low knock</span> · <span class="high">Bottom: high tap</span>
+    <div id="score" class="score" aria-hidden="true"></div>
+    <p id="description" aria-live="polite"></p>
+  </div>
+  <p class="caption">Each strip is one 24-slot loop. The low clock always hits even-numbered slots (counting from zero). One slot late, the high clock only hits odd ones. They keep their speeds and never knock together.</p>
+  <noscript>This toy needs JavaScript to draw the clocks and make sound.</noscript>
+</main>
+<script id="engine">
+'use strict';
+const SLOTS = 24, RATE = 24000, STEP = 1560, NOTE = 1200;
+function pattern(phase) {
+  return Array.from({length: SLOTS}, (_, i) => [i % 6 === 0, i % 8 === phase]);
+}
+function wave(phase) {
+  const frames = SLOTS * STEP;
+  const bytes = new ArrayBuffer(44 + 2 * frames);
+  const data = new DataView(bytes);
+  const text = (offset, value) => [...value].forEach((letter, i) => data.setUint8(offset + i, letter.charCodeAt(0)));
+  const short = (offset, value) => data.setUint16(offset, value, true);
+  const word = (offset, value) => data.setUint32(offset, value, true);
+  text(0, 'RIFF'); word(4, bytes.byteLength - 8); text(8, 'WAVE');
+  text(12, 'fmt '); word(16, 16); short(20, 1); short(22, 1);
+  word(24, RATE); word(28, RATE * 2); short(32, 2); short(34, 16);
+  text(36, 'data'); word(40, frames * 2);
+  pattern(phase).forEach(([low, high], slot) => {
+    if (!low && !high) return;
+    for (let i = 0; i < NOTE; i++) {
+      const t = i / RATE;
+      const envelope = Math.min(1, i / 32) * (1 - i / NOTE) ** 3;
+      const knock = low ? 0.26 * Math.sin(2 * Math.PI * 167 * t) : 0;
+      const tap = high ? 0.18 * Math.sin(2 * Math.PI * 731 * t) : 0;
+      data.setInt16(44 + 2 * (slot * STEP + i), Math.round(32767 * envelope * (knock + tap)), true);
+    }
+  });
+  return bytes;
+}
+</script>
+<script>
+const score = document.getElementById('score');
+const button = document.getElementById('transport');
+const description = document.getElementById('description');
+const status = document.getElementById('status');
+const choices = document.querySelectorAll('input[name="phase"]');
+let phase = 0, sound, url, raf, cursor = -1;
+function mark(slot) {
+  if (cursor >= 0) score.children[cursor].classList.remove('cursor');
+  if (slot >= 0) score.children[slot].classList.add('cursor');
+  cursor = slot;
+}
+function paint() {
+  score.replaceChildren(...pattern(phase).map(([low, high]) => {
+    const slot = document.createElement('span');
+    slot.className = 'slot';
+    for (const kind of [low ? 'low' : '', high ? 'high' : '']) {
+      const dot = document.createElement('span');
+      dot.className = `mark ${kind}`;
+      slot.append(dot);
+    }
+    return slot;
+  }));
+  description.textContent = phase ? 'No meeting: every low knock and high tap has its own slot.' : 'One meeting per loop: listen for both voices on the very first slot.';
+}
+function stop() {
+  cancelAnimationFrame(raf);
+  if (sound) {
+    sound.pause();
+    sound.removeAttribute('src');
+    sound.load();
+    URL.revokeObjectURL(url);
+    sound = undefined;
+  }
+  mark(-1);
+  button.textContent = 'Play loop';
+}
+function frame() {
+  const slot = Math.min(SLOTS - 1, Math.floor(sound.currentTime * RATE / STEP));
+  if (slot !== cursor) mark(slot);
+  raf = requestAnimationFrame(frame);
+}
+button.addEventListener('click', async () => {
+  if (sound) return stop();
+  status.hidden = true;
+  url = URL.createObjectURL(new Blob([wave(phase)], {type: 'audio/wav'}));
+  const playing = new Audio(url);
+  sound = playing;
+  playing.loop = true;
+  playing.volume = 0.65;
+  button.textContent = 'Stop loop';
+  try {
+    await playing.play();
+    if (sound === playing) frame();
+  } catch {
+    if (sound !== playing) return;
+    stop();
+    status.textContent = 'The browser could not play the loop. The score still shows where the clocks meet.';
+    status.hidden = false;
+  }
+});
+choices.forEach(choice => choice.addEventListener('change', () => {
+  if (!choice.checked) return;
+  stop();
+  status.hidden = true;
+  phase = Number(choice.value);
+  paint();
+}));
+window.addEventListener('pagehide', stop);
+paint();
+</script>
+</body>
+</html>
