@@ -1,5 +1,6 @@
 import unittest
 import xml.etree.ElementTree as ET
+from collections import Counter
 from itertools import combinations
 from pathlib import Path
 
@@ -97,10 +98,49 @@ class CornerLamps(unittest.TestCase):
         self.assertEqual(min(k for k, _ in continuations[bad]), 4)
         self.assertIn((4, False), continuations[bad])
 
+    def test_sidestep(self):
+        # Coordinate sets independently check the shortest solution and all
+        # strictly descending routes, with no bound on their lengths.
+        grid = [(x, y) for y in range(5) for x in range(5)]
+        lamps = frozenset((x, y) for x, y in grid if card.SIDESTEP[y][x] == '#')
+        moves = [frozenset(((x, y), (x, v), (u, y), (u, v)))
+                 for (x, y), (u, v) in combinations(grid, 2) if u-x == v-y > 0]
+        candidates = []
+        for k in range(5):
+            for batch in combinations(moves, k):
+                result = lamps
+                for move in batch:
+                    result ^= move
+                if not result:
+                    candidates.append(batch)
+        (only,) = candidates
+        self.assertEqual(len(only), 4)
+
+        state = card.bits(card.SIDESTEP)
+        (route,) = card.solutions(state, 4)
+        self.assertEqual(set(only), {frozenset(card.corners(s)) for s in route})
+        counts = [state.bit_count()]
+        for s in route:
+            state ^= card.flip(s)
+            counts.append(state.bit_count())
+        self.assertEqual(counts, [12, 8, 8, 4, 0])
+
+        todo, seen, dead = [lamps], {lamps}, Counter()
+        while todo:
+            current = todo.pop()
+            children = {current ^ m for m in moves if len(current & m) > 2}
+            if not children:
+                dead[len(current)] += 1
+            todo.extend(children - seen)
+            seen.update(children)
+        self.assertEqual(len(seen), 22)
+        self.assertEqual(dead, {4: 6})
+
     def test_plates(self):
         for answer, number, name in [(False, 1, 'puzzle.svg'), (True, 1, 'answer.svg'),
                                      (False, 2, 'traps.svg'), (True, 2, 'traps-answer.svg'),
-                                     (False, 3, 'fork.svg'), (True, 3, 'fork-answer.svg')]:
+                                     (False, 3, 'fork.svg'), (True, 3, 'fork-answer.svg'),
+                                     (False, 4, 'sidestep.svg'), (True, 4, 'sidestep-answer.svg')]:
             svg = card.draw(answer, number)
             self.assertEqual(Path(__file__).with_name(name).read_bytes(), svg.encode())
             root = ET.fromstring(svg)

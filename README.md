@@ -10,7 +10,7 @@ The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publ
 
 ## Where it lives
 
-- **Corner Lamps** — switch off twelve lamps in four moves by flipping the corners of squares. Pick a printable card: [01 · Corner Lamps](corner-lamps/puzzle.svg), [02 · Two Bright Traps](corner-lamps/traps.svg), or [03 · The Bright Fork](corner-lamps/fork.svg). [Rules, no-printer grids, and separate answers](corner-lamps/README.md).
+- **Corner Lamps** — switch off twelve lamps in four moves by flipping the corners of squares. Pick a printable card: [01 · Corner Lamps](corner-lamps/puzzle.svg), [02 · Two Bright Traps](corner-lamps/traps.svg), [03 · The Bright Fork](corner-lamps/fork.svg), or [04 · The Sidestep](corner-lamps/sidestep.svg). [Rules, no-printer grids, and separate answers](corner-lamps/README.md).
 - **[Lockstep](one-small-door/lockstep.svg)** — pick three walls, collect the key, then get to the exit. Generate the spoiler separately with `python3 one-small-door/lockstep.py --answer > answer.svg`.
 
 - **Swap Weather** — [two six-tile rows](swap-weather/plate.svg) need five adjacent swaps to sort. One can do them in two rounds of disjoint swaps; the other needs five rounds because tile 1 has to make every swap. The chart counts all 720 starting rows; hover a dot for its count. Regenerate with `python3 -B swap-weather/weather.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s swap-weather`.

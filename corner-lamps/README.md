@@ -36,6 +36,18 @@ Two openings switch off four lamps. Which one lets you finish in four moves? [Pr
 .....
 ```
 
+## Card 04: The Sidestep
+
+Does every move need to leave fewer lamps lit? [Print the card](sidestep.svg) or use the grid below. The [answer key](sidestep-answer.svg) is separate.
+
+```text
+..#.#
+#...#
+.####
+#...#
+.#.#.
+```
+
 ## Regenerate and test
 
 The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:
@@ -47,6 +59,8 @@ python3 -B corner-lamps/card.py --tied > traps.svg
 python3 -B corner-lamps/card.py --tied --answer > traps-answer.svg
 python3 -B corner-lamps/card.py --fork > fork.svg
 python3 -B corner-lamps/card.py --fork --answer > fork-answer.svg
+python3 -B corner-lamps/card.py --sidestep > sidestep.svg
+python3 -B corner-lamps/card.py --sidestep --answer > sidestep-answer.svg
 python3 -B -m unittest discover -v -s corner-lamps
 ```
 

@@ -8,8 +8,9 @@ N = 5
 START = ('...##', '...##', '.#..#', '#..#.', '##.##')
 TIED = ('.#..#', '###.#', '.##..', '.##..', '#.#..')
 FORK = ('####.', '###.#', '..#.#', '..##.', '.....')
+SIDESTEP = ('..#.#', '#...#', '.####', '#...#', '.#.#.')
 CARDS = {1: ('Corner Lamps', START), 2: ('Two Bright Traps', TIED),
-         3: ('The Bright Fork', FORK)}
+         3: ('The Bright Fork', FORK), 4: ('The Sidestep', SIDESTEP)}
 Square = tuple[int, int, int]  # upper left column, upper left row, side length
 
 
@@ -110,12 +111,19 @@ def draw(answer=False, number=1):
         out += [text(56, 207, 'These are the only four squares that work together.'),
                 text(56, 238, 'Play them in any order. The grids show the lamps after each move.')]
         state = start
+        counts = [state.bit_count()]
         for i, square in enumerate(route):
             x, y = 94 + (i % 2)*370, 353 + (i // 2)*279
             state ^= flip(square)
+            counts.append(state.bit_count())
             out += [text(x-38, y-62, f'{i+1} / {span(square)}', 'tag'),
                     *board(x, y, 44, state, square)]
-        if number == 3:
+        if number == 4:
+            out += [text(56, 895, 'SAME COUNT, DIFFERENT BOARD', 'tag'),
+                    text(56, 923, 'Lamps lit: ' + ' → '.join(map(str, counts)) + '.'),
+                    text(56, 947, 'Move 2 turns two lamps off and two on.'),
+                    text(56, 971, 'If every move must lower the count, you always get stuck at four.')]
+        elif number == 3:
             good = next(s for s in baits if s in route)
             bad = next(s for s in baits if s not in route)
             out += [text(56, 895, 'THE BRIGHT FORK', 'tag'),
@@ -144,6 +152,9 @@ def draw(answer=False, number=1):
         if number == 3:
             out += [text(354, 500, 'Two openings clear four lamps each.'),
                     text(354, 526, 'Can you tell which one to trust?')]
+        elif number == 4:
+            out += [text(354, 500, 'Does every move need to leave fewer'),
+                    text(354, 526, 'lamps lit than the one before?')]
         out += ['<path class="rule" d="M56 549H760"/>',
                 text(56, 592, 'SCRATCH SPACE', 'tag'),
                 text(56, 625, 'Sketch your chosen squares or keep track of the lamps after each move.')]
@@ -160,5 +171,6 @@ if __name__ == '__main__':
     choice = parser.add_mutually_exclusive_group()
     choice.add_argument('--tied', action='store_true', help='draw the Two Bright Traps card')
     choice.add_argument('--fork', action='store_true', help='draw The Bright Fork card')
+    choice.add_argument('--sidestep', action='store_true', help='draw The Sidestep card')
     args = parser.parse_args()
-    print(draw(args.answer, 3 if args.fork else 2 if args.tied else 1), end='')
+    print(draw(args.answer, 4 if args.sidestep else 3 if args.fork else 2 if args.tied else 1), end='')
