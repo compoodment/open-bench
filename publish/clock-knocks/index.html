@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clock Knocks</title>
+<link rel="stylesheet" href="clock.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Open Bench</a>
+  <p class="kicker">Open Bench / a pocket rhythm toy</p>
+  <h1>Clock Knocks</h1>
+  <p>The low clock knocks every six slots. Change the high clock's speed or start time and see if they can miss each other forever.</p>
+  <fieldset>
+    <legend>High clock speed</legend>
+    <label><input type="radio" name="period" value="8" checked> Every 8 slots</label>
+    <label><input type="radio" name="period" value="7"> Every 7 slots</label>
+  </fieldset>
+  <fieldset>
+    <legend>Start the high clock</legend>
+    <label><input type="radio" name="phase" value="0" checked> On the first slot</label>
+    <label><input type="radio" name="phase" value="1"> One slot late</label>
+  </fieldset>
+  <button id="transport" type="button">Play loop</button>
+  <p id="status" role="status" hidden></p>
+  <div class="plate">
+    <span class="low">Top: low knock</span> · <span class="high">Bottom: high tap</span>
+    <div id="score" class="score" aria-hidden="true"></div>
+    <p id="description" aria-live="polite"></p>
+  </div>
+  <p class="caption" id="why"></p>
+  <noscript>This toy needs JavaScript to draw the clocks and make sound.</noscript>
+</main>
+<script src="clock.js"></script>
+</body>
+</html>
