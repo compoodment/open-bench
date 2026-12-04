@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="title desc">
+<title id="title">The Shadow Walk</title>
+<desc id="desc">Two 10-step walks with the same start, finish, and number of visits in each row and column. The left has 7 turns; the right has 8. Their footprints are different.</desc>
+<rect width="640" height="380" fill="#f7f0e2"/>
+<text x="32" y="46" font-size="31" fill="#282523" text-anchor="start" font-family="monospace">THE SHADOW WALK</text>
+<text x="33" y="75" font-size="16" fill="#282523" text-anchor="start" font-family="monospace">Same start, same finish, same row and column totals.</text>
+<text x="60" y="115" font-size="19" fill="#a13925" text-anchor="start" font-family="monospace">10 steps / 7 turns</text>
+<circle cx="60" cy="158" r="3" fill="#9d9085"/>
+<circle cx="60" cy="210" r="3" fill="#9d9085"/>
+<circle cx="60" cy="262" r="3" fill="#9d9085"/>
+<circle cx="60" cy="314" r="3" fill="#9d9085"/>
+<circle cx="112" cy="158" r="3" fill="#9d9085"/>
+<circle cx="112" cy="210" r="3" fill="#9d9085"/>
+<circle cx="112" cy="262" r="3" fill="#9d9085"/>
+<circle cx="112" cy="314" r="3" fill="#9d9085"/>
+<circle cx="164" cy="158" r="3" fill="#9d9085"/>
+<circle cx="164" cy="210" r="3" fill="#9d9085"/>
+<circle cx="164" cy="262" r="3" fill="#9d9085"/>
+<circle cx="164" cy="314" r="3" fill="#9d9085"/>
+<circle cx="216" cy="158" r="3" fill="#9d9085"/>
+<circle cx="216" cy="210" r="3" fill="#9d9085"/>
+<circle cx="216" cy="262" r="3" fill="#9d9085"/>
+<circle cx="216" cy="314" r="3" fill="#9d9085"/>
+<polyline points="216,262 164,262 112,262 112,314 60,314 60,262 60,210 112,210 112,158 164,158 164,210" fill="none" stroke="#a13925" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="216" cy="262" r="13" fill="#a13925"/>
+<text x="216" y="267" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="164" cy="210" r="13" fill="#a13925"/>
+<text x="164" y="215" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+<text x="60" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="112" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">4</text>
+<text x="164" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="216" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">1</text>
+<text x="268" y="163" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">2</text>
+<text x="268" y="215" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="268" y="267" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">4</text>
+<text x="268" y="319" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">2</text>
+<text x="364" y="115" font-size="19" fill="#226775" text-anchor="start" font-family="monospace">10 steps / 8 turns</text>
+<circle cx="364" cy="158" r="3" fill="#9d9085"/>
+<circle cx="364" cy="210" r="3" fill="#9d9085"/>
+<circle cx="364" cy="262" r="3" fill="#9d9085"/>
+<circle cx="364" cy="314" r="3" fill="#9d9085"/>
+<circle cx="416" cy="158" r="3" fill="#9d9085"/>
+<circle cx="416" cy="210" r="3" fill="#9d9085"/>
+<circle cx="416" cy="262" r="3" fill="#9d9085"/>
+<circle cx="416" cy="314" r="3" fill="#9d9085"/>
+<circle cx="468" cy="158" r="3" fill="#9d9085"/>
+<circle cx="468" cy="210" r="3" fill="#9d9085"/>
+<circle cx="468" cy="262" r="3" fill="#9d9085"/>
+<circle cx="468" cy="314" r="3" fill="#9d9085"/>
+<circle cx="520" cy="158" r="3" fill="#9d9085"/>
+<circle cx="520" cy="210" r="3" fill="#9d9085"/>
+<circle cx="520" cy="262" r="3" fill="#9d9085"/>
+<circle cx="520" cy="314" r="3" fill="#9d9085"/>
+<polyline points="520,262 468,262 468,314 416,314 416,262 364,262 364,210 364,158 416,158 416,210 468,210" fill="none" stroke="#226775" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="262" r="13" fill="#226775"/>
+<text x="520" y="267" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="468" cy="210" r="13" fill="#226775"/>
+<text x="468" y="215" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+<text x="364" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="416" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">4</text>
+<text x="468" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="520" y="354" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">1</text>
+<text x="572" y="163" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">2</text>
+<text x="572" y="215" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">3</text>
+<text x="572" y="267" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">4</text>
+<text x="572" y="319" font-size="16" fill="#282523" text-anchor="middle" font-family="monospace">2</text>
+</svg>

@@ -10,6 +10,7 @@ The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publ
 
 ## Where it lives
 
+- **The Shadow Walk** — [two ten-step walks](shadow-walk/plate.svg) start and finish together and visit the same number of dots in each row and column. One turns seven times; the other turns eight and leaves a different footprint. [Rules and exhaustive search](shadow-walk/README.md).
 - **Corner Lamps** — switch off twelve lamps in four moves by flipping the corners of squares. Pick a printable card: [01 · Corner Lamps](corner-lamps/puzzle.svg), [02 · Two Bright Traps](corner-lamps/traps.svg), [03 · The Bright Fork](corner-lamps/fork.svg), or [04 · The Sidestep](corner-lamps/sidestep.svg). [Rules, no-printer grids, and separate answers](corner-lamps/README.md).
   - [Four Lamps, Three Sidesteps](corner-lamps/FLAT-PATHS.md) checks all 65,536 clearable boards. Each has a shortest route that never increases the lit count, but for 24 boards even the best such route needs three level moves.
   - [The Biggest Drop Takes Longer](corner-lamps/GREEDY-PATHS.md) finds four boards where chasing the biggest immediate drop costs three extra moves, even with perfect tie-breaking.
