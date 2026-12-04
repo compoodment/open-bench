@@ -50,6 +50,8 @@ At eleven steps, a rectangle of twelve dots admits four routes between the marke
 
 The search counts 32 bridges among 120,292 oriented eleven-step walks: 16 have six changed edges between their outer routes, and 16 have eight. A bridge counts an unordered pair of routes with unequal turn counts, plus a specific middle route one square flip away from both. The tests redo the search with relative direction strings and check each flip by its four corner points. No outside source or media was used.
 
+The arcade edition in `publish/shadow-walk/` lets you try all six squares. A move is applied only if toggling its four edges leaves a single route that visits every dot once, with the original endpoints. Open `publish/shadow-walk/index.html` directly for an offline copy. Run `node --test shadow-walk/test_flip.cjs` to check all 24 route/square combinations.
+
 ```sh
 python3 -B shadow-walk/stepping.py
 python3 -B shadow-walk/stepping.py --svg > shadow-walk/stepping.svg

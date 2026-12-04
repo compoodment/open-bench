@@ -5,3 +5,14 @@
 .walk figure img{display:block;max-width:100%;height:auto}
 .walk figcaption,.walk>p{margin-top:1rem;max-width:57ch;line-height:1.55}
 .walk figcaption{color:var(--muted)}
+.walk details{margin-top:1.5rem}
+.walk summary{cursor:pointer;width:fit-content;margin-bottom:.75rem}
+#flip-game p{line-height:1.5;margin:.65rem 0;max-width:57ch}
+.flip-board{position:relative;width:min(100%,26rem);background:#f7f0e2;color:#292621;border-radius:.25rem}
+.flip-board svg{display:block;width:100%;height:auto}
+#flip-squares{position:absolute;inset:9.26% 6.58%;display:grid;grid-template:repeat(2,1fr)/repeat(3,1fr);justify-items:center;align-items:center}
+.flip-board button{border:1px solid #6f614e;border-radius:50%;width:44px;height:44px;padding:0;background:#f7f0e2;color:#292621;font:700 1rem/1 sans-serif;cursor:pointer}
+.flip-board button:hover{background:#e8d4a9}
+.walk button:focus-visible,.walk summary:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
+#flip-reset{min-height:44px;padding:.4rem .8rem;font:inherit;cursor:pointer}
+#flip-status{min-height:3em}
