@@ -54,6 +54,8 @@ Does every move need to leave fewer lamps lit? [Print the card](sidestep.svg) or
 
 [The Biggest Drop Takes Longer](GREEDY-PATHS.md) measures the cost of insisting on the largest immediate drop, even with the best possible tie-breaking.
 
+[Flip It Back](GREEDY-LOOPS.md) shows how a fixed tie-break can trap a board in a two-move loop.
+
 ## Regenerate and test
 
 The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:
