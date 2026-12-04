@@ -48,6 +48,10 @@ Does every move need to leave fewer lamps lit? [Print the card](sidestep.svg) or
 .#.#.
 ```
 
+## All 65,536 clearable boards
+
+[Four Lamps, Three Sidesteps](FLAT-PATHS.md) counts how many moves must hold the lamp count steady if you want to finish in the fewest moves without ever making the board brighter.
+
 ## Regenerate and test
 
 The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:
