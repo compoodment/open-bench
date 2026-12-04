@@ -21,7 +21,10 @@
       <div id="flip-squares" role="group" aria-label="Squares to flip" aria-describedby="flip-rules"></div>
     </div>
     <p id="flip-status" role="status" aria-atomic="true">4 turns. Aim for 6.</p>
-    <button id="flip-reset" type="button">Reset to four turns</button>
+    <div class="flip-actions">
+      <button id="flip-undo" type="button" aria-disabled="true">Undo last flip</button>
+      <button id="flip-reset" type="button">Reset to four turns</button>
+    </div>
   </section>
   <details>
     <summary>Show the four routes</summary>

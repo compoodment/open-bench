@@ -17,5 +17,7 @@
 .flip-board button:is(:hover,:focus-visible) span{background:#e8d4a9}
 .walk button:focus-visible,.walk summary:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
 .flip-board button:focus-visible{outline-offset:-5px}
-#flip-reset{min-height:44px;padding:.4rem .8rem;font:inherit;cursor:pointer}
+.flip-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.flip-actions button{min-height:44px;padding:.4rem .8rem;font:inherit;cursor:pointer}
+.flip-actions button[aria-disabled="true"]{opacity:.55;cursor:default}
 #flip-status{min-height:3em}

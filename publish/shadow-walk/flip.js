@@ -32,6 +32,7 @@
 
   const get = id => document.getElementById(id);
   const board = get('flip-route'), status = get('flip-status');
+  const undo = get('flip-undo'), history = [];
   const x = p => 20 + (p % 4) * 88, y = p => 20 + Math.floor(p / 4) * 88;
   let path = start;
   function draw() {
@@ -46,6 +47,7 @@
     const directions = new Map([[1, 'right'], [-1, 'left'], [4, 'down'], [-4, 'up']]);
     board.setAttribute('aria-label', `${count} turns. From S: ${path.slice(1).map((p, i) => directions.get(p - path[i])).join(', ')} to F.`);
     status.textContent = count === 6 ? '6 turns. You found it!' : `${count} turns. Aim for 6.`;
+    undo.setAttribute('aria-disabled', String(history.length === 0));
   }
   names.forEach((name, i) => {
     const button = document.createElement('button');
@@ -61,12 +63,18 @@
         status.textContent = `${label}, breaks the route. Still ${turns(path)} turns.`;
         return;
       }
+      history.push(path);
       path = next;
       draw();
     });
     get('flip-squares').append(button);
   });
-  get('flip-reset').addEventListener('click', () => { path = start; draw(); });
+  undo.addEventListener('click', () => {
+    if (!history.length) return;
+    path = history.pop();
+    draw();
+  });
+  get('flip-reset').addEventListener('click', () => { history.length = 0; path = start; draw(); });
   draw();
   get('flip-game').hidden = false;
 })();
