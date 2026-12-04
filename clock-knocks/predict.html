@@ -18,6 +18,13 @@ button { font: inherit; font-weight: bold; cursor: pointer; border: 1px solid #7
 button[data-correct] { color: #10191d; background: #ffd284; }
 button:disabled { cursor: default; }
 #next { background: #93dfcf; color: #10191d; }
+#pattern { margin: 1rem 0; }
+#pattern figcaption { margin-bottom: .45rem; }
+#slots { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .25rem; }
+.slot { display: grid; place-items: center; padding: .2rem; background: #243a40; border-radius: .25rem; font-variant-numeric: tabular-nums; }
+.slot small { color: #c0cbc9; }
+.slot[data-first] { outline: 2px solid #ffd284; outline-offset: -2px; }
+.slot[data-first] strong { color: #ffd284; }
 button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #ffd284; outline-offset: 3px; }
 details { margin-top: 1rem; }
 summary { cursor: pointer; }
@@ -36,6 +43,10 @@ a { color: #93dfcf; }
     <details id="hint"><summary>Show a hint</summary><p id="hint-text"></p></details>
     <p id="feedback" role="status"></p>
     <button id="next" type="button" hidden>Next clock</button>
+    <figure id="pattern" hidden>
+      <figcaption>One repeat, left to right. L = low, H = high, LH = together, · = quiet.</figcaption>
+      <div id="slots" role="img"></div>
+    </figure>
   </section>
   <p>Hear the one-slot delay in <a href="listen.html">Clock Knocks</a> (download that file too if playing offline).</p>
   <noscript>This puzzle needs JavaScript to show the choices and check your answer.</noscript>
@@ -64,7 +75,27 @@ function reply(guess, period, start, round) {
 <script>
 const byId = id => document.getElementById(id);
 const heading = byId('round'), choices = byId('choices'), next = byId('next'), feedback = byId('feedback');
+const pattern = byId('pattern'), slots = byId('slots');
 let index = 0;
+function showPattern(period, start, round) {
+  const taps = [];
+  for (let tap = start; tap < round.loop; tap += period) taps.push(tap);
+  slots.setAttribute('aria-label', `Slots 0 to ${round.loop - 1}. Low: ${round.knocks.join(', ')}. High: ${taps.join(', ')}. ` +
+    (round.meeting === null ? 'No shared slot.' : `First shared slot: ${round.meeting}.`));
+  slots.replaceChildren(...Array.from({length: round.loop}, (_, slot) => {
+    const tile = document.createElement('span');
+    tile.className = 'slot';
+    tile.setAttribute('aria-hidden', 'true');
+    if (slot === round.meeting) tile.dataset.first = '';
+    const number = document.createElement('small');
+    number.textContent = slot;
+    const marks = document.createElement('strong');
+    marks.textContent = ((round.knocks.includes(slot) ? 'L' : '') + (taps.includes(slot) ? 'H' : '')) || '·';
+    tile.replaceChildren(number, marks);
+    return tile;
+  }));
+  pattern.hidden = false;
+}
 function paint(moveFocus) {
   const [period, start] = puzzles[index];
   const round = makeRound(period, start);
@@ -73,6 +104,9 @@ function paint(moveFocus) {
   byId('hint').open = false;
   byId('hint-text').textContent = `The first high taps are ${start} and ${start + period}. After ${round.loop} slots the two patterns repeat, so you only have to check slots 0–${round.loop - 1}.`;
   feedback.textContent = '';
+  pattern.hidden = true;
+  slots.replaceChildren();
+  slots.removeAttribute('aria-label');
   next.hidden = true;
   next.textContent = index + 1 === puzzles.length ? 'Play again' : 'Next clock';
   choices.replaceChildren(...[...round.knocks, null].map(guess => {
@@ -83,6 +117,7 @@ function paint(moveFocus) {
       feedback.textContent = reply(guess, period, start, round);
       if (guess !== round.meeting) return;
       button.dataset.correct = '';
+      showPattern(period, start, round);
       next.hidden = false;
       next.focus();
       for (const choice of choices.children) choice.disabled = true;

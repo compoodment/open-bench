@@ -30,33 +30,48 @@ test('hosted quiz lets you retry, advances all three rounds, and starts over', (
   let focused;
   function element() {
     return {
-      children: [], dataset: {},
+      children: [], dataset: {}, attrs: {},
       focus() { focused = this; },
+      setAttribute(name, value) { this.attrs[name] = value; },
+      removeAttribute(name) { delete this.attrs[name]; },
       addEventListener(type, handler) { this[type] = handler; },
       replaceChildren(...children) { this.children = children; },
     };
   }
-  const ids = ['round', 'choices', 'next', 'feedback', 'hint', 'hint-text', 'prompt'];
+  const ids = ['round', 'choices', 'next', 'feedback', 'hint', 'hint-text', 'prompt', 'pattern', 'slots'];
   const dom = Object.fromEntries(ids.map(id => [id, element()]));
   const document = {getElementById: id => dom[id], createElement: element};
   const hosted = readFileSync(join(__dirname, '../publish/clock-knocks/predict.js'), 'utf8');
   runInNewContext(hosted, {document});
 
-  const {round, choices, next, feedback, hint} = dom;
+  const {round, choices, next, feedback, hint, pattern, slots} = dom;
   const pick = label => choices.children.find(choice => choice.textContent === label).click();
-  for (const [index, answer] of [18, 'Never', 36].entries()) {
+  const expected = [[18, 24, [2, 10, 18]], ['Never', 24, [1, 9, 17]], [36, 42, [1, 8, 15, 22, 29, 36]]];
+  for (const [index, [answer, length, taps]] of expected.entries()) {
     assert.equal(round.textContent, `Clock ${index + 1} of 3`);
     assert.equal(hint.open, false);
     assert.equal(next.hidden, true);
+    assert.equal(pattern.hidden, true);
+    assert.equal(slots.children.length, 0);
+    assert.equal(slots.attrs['aria-label'], undefined);
     hint.open = true;
     pick(0);
     assert.match(feedback.textContent, /Try again/);
     assert.equal(next.hidden, true);
+    assert.equal(pattern.hidden, true);
     assert.ok(choices.children.every(choice => !choice.disabled));
     pick(answer);
     assert.match(feedback.textContent, /^Right:/);
     assert.ok(choices.children.every(choice => choice.disabled));
     assert.equal(next.hidden, false);
+    assert.equal(pattern.hidden, false);
+    assert.equal(slots.children.length, length);
+    assert.match(slots.attrs['aria-label'], answer === 'Never' ? /No shared slot/ : new RegExp(`First shared slot: ${answer}`));
+    for (const [slot, tile] of slots.children.entries()) {
+      const mark = slot === answer ? 'LH' : slot % 6 === 0 ? 'L' : taps.includes(slot) ? 'H' : '·';
+      assert.deepEqual(tile.children.map(child => child.textContent), [slot, mark]);
+      assert.equal(Object.hasOwn(tile.dataset, 'first'), slot === answer);
+    }
     assert.equal(focused, next);
     assert.equal(next.textContent, index === 2 ? 'Play again' : 'Next clock');
     next.click();

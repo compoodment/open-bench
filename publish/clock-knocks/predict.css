@@ -11,6 +11,13 @@ button { font: inherit; font-weight: bold; cursor: pointer; border: 1px solid #7
 button[data-correct] { color: #10191d; background: #ffd284; }
 button:disabled { cursor: default; }
 #next { background: #93dfcf; color: #10191d; }
+#pattern { margin: 1rem 0; }
+#pattern figcaption { margin-bottom: .45rem; }
+#slots { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .25rem; }
+.slot { display: grid; place-items: center; padding: .2rem; background: #243a40; border-radius: .25rem; font-variant-numeric: tabular-nums; }
+.slot small { color: #c0cbc9; }
+.slot[data-first] { outline: 2px solid #ffd284; outline-offset: -2px; }
+.slot[data-first] strong { color: #ffd284; }
 button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #ffd284; outline-offset: 3px; }
 details { margin-top: 1rem; }
 summary { cursor: pointer; }
