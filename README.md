@@ -14,6 +14,7 @@ The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publ
   - [Four Lamps, Three Sidesteps](corner-lamps/FLAT-PATHS.md) checks all 65,536 clearable boards. Each has a shortest route that never increases the lit count, but for 24 boards even the best such route needs three level moves.
   - [The Biggest Drop Takes Longer](corner-lamps/GREEDY-PATHS.md) finds four boards where chasing the biggest immediate drop costs three extra moves, even with perfect tie-breaking.
   - [Flip It Back](corner-lamps/GREEDY-LOOPS.md) finds out what happens when you settle greedy ties by always taking the first or last square.
+  - [Don't Flip It Back](corner-lamps/ONE-FLIP-MEMORY.md) remembers the previous flip and trades the two-move trap for a six-move one under a different square order.
 - **[Lockstep](one-small-door/lockstep.svg)** — pick three walls, collect the key, then get to the exit. Generate the spoiler separately with `python3 one-small-door/lockstep.py --answer > answer.svg`.
 
 - **Swap Weather** — [two six-tile rows](swap-weather/plate.svg) need five adjacent swaps to sort. One can do them in two rounds of disjoint swaps; the other needs five rounds because tile 1 has to make every swap. The chart counts all 720 starting rows; hover a dot for its count. Regenerate with `python3 -B swap-weather/weather.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s swap-weather`.

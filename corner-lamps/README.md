@@ -56,6 +56,8 @@ Does every move need to leave fewer lamps lit? [Print the card](sidestep.svg) or
 
 [Flip It Back](GREEDY-LOOPS.md) shows how a fixed tie-break can trap a board in a two-move loop.
 
+[Don't Flip It Back](ONE-FLIP-MEMORY.md) avoids undoing a flip when another move ties, clearing every board under two orders but finding a six-move loop under a third.
+
 ## Regenerate and test
 
 The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:
