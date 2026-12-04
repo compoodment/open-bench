@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="344" viewBox="0 0 640 344" role="img" aria-labelledby="title desc">
+<title id="title">Same Dots, Different Turns</title>
+<desc id="desc">Two 9-step walks start and finish together and visit exactly the same dots. One turns 4 times and the other 5. Gray segments appear in both walks.</desc>
+<rect width="640" height="344" fill="#f7f0e2"/>
+<text x="32" y="48" font-size="30" fill="#292621" text-anchor="start" font-family="monospace">SAME DOTS, DIFFERENT TURNS</text>
+<text x="33" y="75" font-size="16" fill="#292621" text-anchor="start" font-family="monospace">Same start, same finish, every dot visited once.</text>
+<text x="33" y="307" font-size="16" fill="#292621" text-anchor="start" font-family="monospace">Gray segments are shared. Colored segments differ.</text>
+<text x="33" y="329" font-size="15" fill="#74695e" text-anchor="start" font-family="monospace">9 steps is the first length where this can happen.</text>
+<text x="68" y="117" font-size="19" fill="#a13925" text-anchor="start" font-family="monospace">9 steps / 4 turns</text>
+<g id="route-1">
+<line x1="184" y1="264" x2="242" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="126" y1="264" x2="184" y2="264" stroke="#a13925" stroke-width="8" stroke-linecap="round"/>
+<line x1="68" y1="264" x2="126" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="68" y1="210" x2="68" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="68" y1="156" x2="68" y2="210" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="68" y1="156" x2="126" y2="156" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="126" y1="156" x2="184" y2="156" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="184" y1="156" x2="184" y2="210" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="126" y1="210" x2="184" y2="210" stroke="#a13925" stroke-width="8" stroke-linecap="round"/>
+<circle cx="242" cy="264" r="12" fill="#292621"/>
+<text x="242" y="269" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="184" cy="264" r="4" fill="#292621"/>
+<circle cx="126" cy="264" r="4" fill="#292621"/>
+<circle cx="68" cy="264" r="4" fill="#292621"/>
+<circle cx="68" cy="210" r="4" fill="#292621"/>
+<circle cx="68" cy="156" r="4" fill="#292621"/>
+<circle cx="126" cy="156" r="4" fill="#292621"/>
+<circle cx="184" cy="156" r="4" fill="#292621"/>
+<circle cx="184" cy="210" r="4" fill="#292621"/>
+<circle cx="126" cy="210" r="12" fill="#292621"/>
+<text x="126" y="215" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<text x="378" y="117" font-size="19" fill="#226775" text-anchor="start" font-family="monospace">9 steps / 5 turns</text>
+<g id="route-2">
+<line x1="494" y1="264" x2="552" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="494" y1="210" x2="494" y2="264" stroke="#226775" stroke-width="8" stroke-linecap="round"/>
+<line x1="494" y1="156" x2="494" y2="210" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="436" y1="156" x2="494" y2="156" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="378" y1="156" x2="436" y2="156" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="378" y1="156" x2="378" y2="210" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="378" y1="210" x2="378" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="378" y1="264" x2="436" y2="264" stroke="#a2988c" stroke-width="8" stroke-linecap="round"/>
+<line x1="436" y1="210" x2="436" y2="264" stroke="#226775" stroke-width="8" stroke-linecap="round"/>
+<circle cx="552" cy="264" r="12" fill="#292621"/>
+<text x="552" y="269" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="494" cy="264" r="4" fill="#292621"/>
+<circle cx="494" cy="210" r="4" fill="#292621"/>
+<circle cx="494" cy="156" r="4" fill="#292621"/>
+<circle cx="436" cy="156" r="4" fill="#292621"/>
+<circle cx="378" cy="156" r="4" fill="#292621"/>
+<circle cx="378" cy="210" r="4" fill="#292621"/>
+<circle cx="378" cy="264" r="4" fill="#292621"/>
+<circle cx="436" cy="264" r="4" fill="#292621"/>
+<circle cx="436" cy="210" r="12" fill="#292621"/>
+<text x="436" y="215" font-size="14" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+</svg>
