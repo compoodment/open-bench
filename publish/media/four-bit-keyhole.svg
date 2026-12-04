@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4" role="img" aria-labelledby="title desc">
+<title id="title">Four-Bit Keyhole</title>
+<desc id="desc">A printable paper wheel and notched mask. Spin the wheel to read every four-bit word once through the notch.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#172a32" color="#172a32" font-family="sans-serif" text-anchor="middle">
+<text x="107.950" y="13.000" font-size="6.5" font-weight="800" letter-spacing="1">FOUR-BIT KEYHOLE</text>
+<text x="107.950" y="20.000" font-size="3.5" font-weight="400">A cut-and-turn puzzle in sixteen stops</text>
+<circle id="wheel-cut" cx="107.95" cy="76" r="50" fill="white" stroke="currentColor" stroke-width="0.35"/>
+<path class="tick" d="M 85.323 53.373 L 72.595 40.645" stroke="#71868b" stroke-width="0.3"/>
+<text x="86.283" y="43.573" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(-33.75 86.283 43.573)">0</text>
+<path class="tick" d="M 95.704 46.436 L 88.816 29.806" stroke="#71868b" stroke-width="0.3"/>
+<text x="100.341" y="37.749" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(-11.25 100.341 37.749)">0</text>
+<path class="tick" d="M 107.950 44.000 L 107.950 26.000" stroke="#71868b" stroke-width="0.3"/>
+<text x="115.559" y="37.749" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(11.25 115.559 37.749)">0</text>
+<path class="tick" d="M 120.196 46.436 L 127.084 29.806" stroke="#71868b" stroke-width="0.3"/>
+<text x="129.617" y="43.573" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(33.75 129.617 43.573)">0</text>
+<path class="tick" d="M 130.577 53.373 L 143.305 40.645" stroke="#71868b" stroke-width="0.3"/>
+<text x="140.377" y="54.333" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(56.25 140.377 54.333)">1</text>
+<path class="tick" d="M 137.514 63.754 L 154.144 56.866" stroke="#71868b" stroke-width="0.3"/>
+<text x="146.201" y="68.391" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(78.75 146.201 68.391)">0</text>
+<path class="tick" d="M 139.950 76.000 L 157.950 76.000" stroke="#71868b" stroke-width="0.3"/>
+<text x="146.201" y="83.609" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(101.25 146.201 83.609)">0</text>
+<path class="tick" d="M 137.514 88.246 L 154.144 95.134" stroke="#71868b" stroke-width="0.3"/>
+<text x="140.377" y="97.667" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(123.75 140.377 97.667)">1</text>
+<path class="tick" d="M 130.577 98.627 L 143.305 111.355" stroke="#71868b" stroke-width="0.3"/>
+<text x="129.617" y="108.427" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(146.25 129.617 108.427)">1</text>
+<path class="tick" d="M 120.196 105.564 L 127.084 122.194" stroke="#71868b" stroke-width="0.3"/>
+<text x="115.559" y="114.251" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(168.75 115.559 114.251)">0</text>
+<path class="tick" d="M 107.950 108.000 L 107.950 126.000" stroke="#71868b" stroke-width="0.3"/>
+<text x="100.341" y="114.251" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(191.25 100.341 114.251)">1</text>
+<path class="tick" d="M 95.704 105.564 L 88.816 122.194" stroke="#71868b" stroke-width="0.3"/>
+<text x="86.283" y="108.427" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(213.75 86.283 108.427)">0</text>
+<path class="tick" d="M 85.323 98.627 L 72.595 111.355" stroke="#71868b" stroke-width="0.3"/>
+<text x="75.523" y="97.667" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(236.25 75.523 97.667)">1</text>
+<path class="tick" d="M 78.386 88.246 L 61.756 95.134" stroke="#71868b" stroke-width="0.3"/>
+<text x="69.699" y="83.609" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(258.75 69.699 83.609)">1</text>
+<path class="tick" d="M 75.950 76.000 L 57.950 76.000" stroke="#71868b" stroke-width="0.3"/>
+<text x="69.699" y="68.391" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(281.25 69.699 68.391)">1</text>
+<path class="tick" d="M 78.386 63.754 L 61.756 56.866" stroke="#71868b" stroke-width="0.3"/>
+<text x="75.523" y="54.333" font-size="7.3" font-weight="700" class="bit" dominant-baseline="central" transform="rotate(303.75 75.523 54.333)">1</text>
+<path d="M 106.35000000000001 76 h 3.2 M 107.95 74.4 v 3.2" fill="none" stroke="currentColor" stroke-width="0.25"/>
+<text x="107.950" y="85.000" font-size="3.5" font-weight="700">01 / WHEEL</text>
+<path id="mask-cut" d="M 141.184 154.766 A 47 47 0 1 1 74.716 154.766 L 87.444 167.494 A 29 29 0 0 1 128.456 167.494 Z" fill="white" stroke="currentColor" stroke-width="0.35"/>
+<text x="107.950" y="168.000" font-size="2.9" font-weight="700">READ LEFT TO RIGHT</text>
+<path d="M 94.95 172 h 26 m -2 -1.5 l 2 1.5 -2 1.5" fill="none" stroke="currentColor" stroke-width="0.35"/>
+<path d="M 106.35000000000001 188 h 3.2 M 107.95 186.4 v 3.2" fill="none" stroke="currentColor" stroke-width="0.25"/>
+<text x="107.950" y="199.000" font-size="3.5" font-weight="700">02 / MASK</text>
+<text x="107.950" y="206.000" font-size="3" font-weight="400">Hold me still.</text>
+<text x="107.950" y="248.000" font-size="3.35" font-weight="400">Print on one sheet. Cut out the wheel and the notched mask.</text>
+<text x="107.950" y="254.000" font-size="3.35" font-weight="400">Lay the mask on top, printed sides up; pin the two crosses with a paper fastener.</text>
+<text x="107.950" y="260.000" font-size="3.35" font-weight="400">Align the notch edges with two ticks. Start at 0000; turn the rim one tick at a time.</text>
+<text x="107.950" y="266.000" font-size="3.65" font-weight="700">Can you find all sixteen words before you see a repeat?</text>
+</g>
+</svg>
