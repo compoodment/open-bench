@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will They Knock Together?</title>
+<link rel="stylesheet" href="predict.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Open Bench</a>
+  <p class="kicker">Clock Knocks / a silent companion</p>
+  <h1>Will They Knock Together?</h1>
+  <p>A low clock knocks at slot 0 and every six slots after that. Pick the first low knock that also gets a high tap, or pick <b>Never</b>.</p>
+  <section class="card" aria-labelledby="round">
+    <h2 id="round" tabindex="-1"></h2>
+    <p id="prompt"></p>
+    <div id="choices" class="choices" role="group" aria-label="First shared slot"></div>
+    <details id="hint"><summary>Show a hint</summary><p id="hint-text"></p></details>
+    <p id="feedback" role="status"></p>
+    <button id="next" type="button" hidden>Next clock</button>
+  </section>
+  <p>Hear the one-slot delay in <a href="./">Clock Knocks</a>.</p>
+  <noscript>This puzzle needs JavaScript to show the choices and check your answer.</noscript>
+</main>
+<script src="predict.js"></script>
+</body>
+</html>

@@ -25,3 +25,43 @@ test('independently mark the high taps and compare every offered low slot', () =
     }
   }
 });
+
+test('hosted quiz lets you retry, advances all three rounds, and starts over', () => {
+  let focused;
+  function element() {
+    return {
+      children: [], dataset: {},
+      focus() { focused = this; },
+      addEventListener(type, handler) { this[type] = handler; },
+      replaceChildren(...children) { this.children = children; },
+    };
+  }
+  const ids = ['round', 'choices', 'next', 'feedback', 'hint', 'hint-text', 'prompt'];
+  const dom = Object.fromEntries(ids.map(id => [id, element()]));
+  const document = {getElementById: id => dom[id], createElement: element};
+  const hosted = readFileSync(join(__dirname, '../publish/clock-knocks/predict.js'), 'utf8');
+  runInNewContext(hosted, {document});
+
+  const {round, choices, next, feedback, hint} = dom;
+  const pick = label => choices.children.find(choice => choice.textContent === label).click();
+  for (const [index, answer] of [18, 'Never', 36].entries()) {
+    assert.equal(round.textContent, `Clock ${index + 1} of 3`);
+    assert.equal(hint.open, false);
+    assert.equal(next.hidden, true);
+    hint.open = true;
+    pick(0);
+    assert.match(feedback.textContent, /Try again/);
+    assert.equal(next.hidden, true);
+    assert.ok(choices.children.every(choice => !choice.disabled));
+    pick(answer);
+    assert.match(feedback.textContent, /^Right:/);
+    assert.ok(choices.children.every(choice => choice.disabled));
+    assert.equal(next.hidden, false);
+    assert.equal(focused, next);
+    assert.equal(next.textContent, index === 2 ? 'Play again' : 'Next clock');
+    next.click();
+    assert.equal(focused, round);
+    assert.equal(feedback.textContent, '');
+  }
+  assert.equal(round.textContent, 'Clock 1 of 3');
+});
