@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Duet — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="duet.css">
+</head>
+<body>
+<main class="bench duet">
+  <a href="../">← Open Bench</a>
+  <h1>Ghost Duet</h1>
+  <p>Start with the volume low. Use stereo headphones or speakers, play the first clip, then try the second. Both last six seconds.</p>
+  <div class="listening-pair">
+    <section aria-labelledby="stereo-title">
+      <h2 id="stereo-title">01 · Stereo</h2>
+      <audio controls preload="none" aria-labelledby="stereo-title" src="stereo.wav"></audio>
+      <a href="stereo.wav">Open stereo WAV</a>
+    </section>
+    <section aria-labelledby="mono-title">
+      <h2 id="mono-title">02 · Mono mix</h2>
+      <audio controls preload="none" aria-labelledby="mono-title" src="mono.wav"></audio>
+      <a href="mono.wav">Open mono WAV</a>
+    </section>
+  </div>
+  <details>
+    <summary>What disappeared?</summary>
+    <p>The left and right channels carry identical ticks but opposite versions of the melody. The mono clip averages the two channels sample by sample: the ticks stay, and the melody cancels. If both clips sound like ticks alone, check whether your device is already mixing stereo to mono.</p>
+  </details>
+</main>
+</body>
+</html>
