@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="590" viewBox="0 0 660 590" role="img" aria-labelledby="title desc">
+<title id="title">Beyond the Square</title>
+<desc id="desc">Three pairs of nine-step walks. Each pair visits the same dots in different orders, keeping its endpoints but changing its turn count. Their changed edges form a square, a rectangle, or two squares meeting at a corner.</desc>
+<rect width="660" height="590" fill="#f7f0e2"/>
+<text x="32" y="46" font-size="30" fill="#292621" text-anchor="start" font-family="monospace">BEYOND THE SQUARE</text>
+<text x="32" y="72" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">Same dots and endpoints, different turns: 9 steps.</text>
+<text x="112" y="109" font-size="15" fill="#a13925" text-anchor="middle" font-family="monospace">ROUTE A</text>
+<text x="320" y="109" font-size="15" fill="#226775" text-anchor="middle" font-family="monospace">ROUTE B</text>
+<text x="528" y="109" font-size="15" fill="#292621" text-anchor="middle" font-family="monospace">CHANGED EDGES</text>
+<text x="32" y="138" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">Square   ·   16 pairs   ·   4 vs 5 turns</text>
+<g id="exchange-2-0">
+<line x1="55" y1="162" x2="55" y2="198" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="162" x2="93" y2="162" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="198" x2="55" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="234" x2="93" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="162" x2="131" y2="162" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="198" x2="131" y2="198" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="234" x2="131" y2="234" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="162" x2="131" y2="198" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="234" x2="169" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="169" cy="234" r="9" fill="#292621"/>
+<text x="169" y="238" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="131" cy="234" r="3" fill="#292621"/>
+<circle cx="93" cy="234" r="3" fill="#292621"/>
+<circle cx="55" cy="234" r="3" fill="#292621"/>
+<circle cx="55" cy="198" r="3" fill="#292621"/>
+<circle cx="55" cy="162" r="3" fill="#292621"/>
+<circle cx="93" cy="162" r="3" fill="#292621"/>
+<circle cx="131" cy="162" r="3" fill="#292621"/>
+<circle cx="131" cy="198" r="3" fill="#292621"/>
+<circle cx="93" cy="198" r="9" fill="#292621"/>
+<text x="93" y="202" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-2-1">
+<line x1="263" y1="162" x2="263" y2="198" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="162" x2="301" y2="162" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="198" x2="263" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="234" x2="301" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="162" x2="339" y2="162" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="198" x2="301" y2="234" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="162" x2="339" y2="198" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="198" x2="339" y2="234" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="234" x2="377" y2="234" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="377" cy="234" r="9" fill="#292621"/>
+<text x="377" y="238" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="339" cy="234" r="3" fill="#292621"/>
+<circle cx="339" cy="198" r="3" fill="#292621"/>
+<circle cx="339" cy="162" r="3" fill="#292621"/>
+<circle cx="301" cy="162" r="3" fill="#292621"/>
+<circle cx="263" cy="162" r="3" fill="#292621"/>
+<circle cx="263" cy="198" r="3" fill="#292621"/>
+<circle cx="263" cy="234" r="3" fill="#292621"/>
+<circle cx="301" cy="234" r="3" fill="#292621"/>
+<circle cx="301" cy="198" r="9" fill="#292621"/>
+<text x="301" y="202" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-2-2">
+<line x1="509" y1="198" x2="547" y2="198" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="234" x2="547" y2="234" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="198" x2="509" y2="234" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="547" y1="198" x2="547" y2="234" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="32" y="273" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">Double-wide rectangle   ·   32 pairs   ·   5 vs 6 turns</text>
+<g id="exchange-3-0">
+<line x1="55" y1="297" x2="55" y2="333" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="297" x2="93" y2="297" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="333" x2="55" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="369" x2="93" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="297" x2="93" y2="333" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="333" x2="131" y2="333" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="369" x2="131" y2="369" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="297" x2="131" y2="333" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="369" x2="169" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="169" cy="369" r="9" fill="#292621"/>
+<text x="169" y="373" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="131" cy="369" r="3" fill="#292621"/>
+<circle cx="93" cy="369" r="3" fill="#292621"/>
+<circle cx="55" cy="369" r="3" fill="#292621"/>
+<circle cx="55" cy="333" r="3" fill="#292621"/>
+<circle cx="55" cy="297" r="3" fill="#292621"/>
+<circle cx="93" cy="297" r="3" fill="#292621"/>
+<circle cx="93" cy="333" r="3" fill="#292621"/>
+<circle cx="131" cy="333" r="3" fill="#292621"/>
+<circle cx="131" cy="297" r="9" fill="#292621"/>
+<text x="131" y="301" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-3-1">
+<line x1="263" y1="297" x2="263" y2="333" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="297" x2="301" y2="297" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="333" x2="263" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="369" x2="301" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="297" x2="339" y2="297" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="333" x2="301" y2="369" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="333" x2="339" y2="333" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="333" x2="339" y2="369" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="369" x2="377" y2="369" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="377" cy="369" r="9" fill="#292621"/>
+<text x="377" y="373" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="339" cy="369" r="3" fill="#292621"/>
+<circle cx="339" cy="333" r="3" fill="#292621"/>
+<circle cx="301" cy="333" r="3" fill="#292621"/>
+<circle cx="301" cy="369" r="3" fill="#292621"/>
+<circle cx="263" cy="369" r="3" fill="#292621"/>
+<circle cx="263" cy="333" r="3" fill="#292621"/>
+<circle cx="263" cy="297" r="3" fill="#292621"/>
+<circle cx="301" cy="297" r="3" fill="#292621"/>
+<circle cx="339" cy="297" r="9" fill="#292621"/>
+<text x="339" y="301" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-3-2">
+<line x1="509" y1="297" x2="509" y2="333" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="369" x2="547" y2="369" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="547" y1="297" x2="547" y2="333" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="297" x2="547" y2="297" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="333" x2="509" y2="369" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="547" y1="333" x2="547" y2="369" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="32" y="408" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">Corner-touching squares   ·   16 pairs   ·   4 vs 5 turns</text>
+<g id="exchange-4-0">
+<line x1="55" y1="432" x2="93" y2="432" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="468" x2="55" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="468" x2="93" y2="468" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="55" y1="504" x2="93" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="432" x2="131" y2="432" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="468" x2="131" y2="468" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="93" y1="504" x2="131" y2="504" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="432" x2="131" y2="468" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="131" y1="504" x2="169" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="169" cy="504" r="9" fill="#292621"/>
+<text x="169" y="508" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="131" cy="504" r="3" fill="#292621"/>
+<circle cx="93" cy="504" r="3" fill="#292621"/>
+<circle cx="55" cy="504" r="3" fill="#292621"/>
+<circle cx="55" cy="468" r="3" fill="#292621"/>
+<circle cx="93" cy="468" r="3" fill="#292621"/>
+<circle cx="131" cy="468" r="3" fill="#292621"/>
+<circle cx="131" cy="432" r="3" fill="#292621"/>
+<circle cx="93" cy="432" r="3" fill="#292621"/>
+<circle cx="55" cy="432" r="9" fill="#292621"/>
+<text x="55" y="436" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-4-1">
+<line x1="263" y1="432" x2="263" y2="468" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="468" x2="263" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="263" y1="504" x2="301" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="432" x2="301" y2="468" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="432" x2="339" y2="432" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="468" x2="301" y2="504" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="432" x2="339" y2="468" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="468" x2="339" y2="504" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="339" y1="504" x2="377" y2="504" stroke="#a2988c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="377" cy="504" r="9" fill="#292621"/>
+<text x="377" y="508" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">S</text>
+<circle cx="339" cy="504" r="3" fill="#292621"/>
+<circle cx="339" cy="468" r="3" fill="#292621"/>
+<circle cx="339" cy="432" r="3" fill="#292621"/>
+<circle cx="301" cy="432" r="3" fill="#292621"/>
+<circle cx="301" cy="468" r="3" fill="#292621"/>
+<circle cx="301" cy="504" r="3" fill="#292621"/>
+<circle cx="263" cy="504" r="3" fill="#292621"/>
+<circle cx="263" cy="468" r="3" fill="#292621"/>
+<circle cx="263" cy="432" r="9" fill="#292621"/>
+<text x="263" y="436" font-size="11" fill="#fff" text-anchor="middle" font-family="monospace">F</text>
+</g>
+<g id="exchange-4-2">
+<line x1="471" y1="432" x2="509" y2="432" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="471" y1="468" x2="509" y2="468" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="468" x2="547" y2="468" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="504" x2="547" y2="504" stroke="#a13925" stroke-width="6" stroke-linecap="round"/>
+<line x1="471" y1="432" x2="471" y2="468" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="432" x2="509" y2="468" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="509" y1="468" x2="509" y2="504" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+<line x1="547" y1="468" x2="547" y2="504" stroke="#226775" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="32" y="548" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">64 unordered pairs among 16,268 oriented walks.</text>
+<text x="32" y="573" font-size="15" fill="#292621" text-anchor="start" font-family="monospace">Each pair is alone: no third route through its dots.</text>
+</svg>

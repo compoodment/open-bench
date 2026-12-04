@@ -28,3 +28,16 @@ Nine steps is the minimum under these rules. The search groups walks by finish c
 python3 -B shadow-walk/same_dots.py
 python3 -B shadow-walk/same_dots.py --svg > shadow-walk/same-dots.svg
 ```
+
+## Beyond the Square
+
+![Three kinds of nine-step edge exchanges](exchange.svg)
+
+Only 16 of the 64 pairs differ by a single square. In 32, the changed edges trace the perimeter of a 1 × 2 rectangle; in the other 16, they trace two squares touching at one corner. Those shapes describe the **difference**, not the whole walk. The rectangle replaces three edges per route, and the corner-touching squares replace four.
+
+For each qualifying start, finish, and footprint, the two routes shown by the search are the **only two**. In the rectangle and corner-touching cases, you therefore can't get from one route to the other by a sequence of single-square exchanges while still visiting the same dots exactly once between moves. The tests independently trace every possible route through each qualifying footprint and reconstruct the changed edges from one or two unit-square boundaries. No outside source or media was used.
+
+```sh
+python3 -B shadow-walk/exchange.py
+python3 -B shadow-walk/exchange.py --svg > shadow-walk/exchange.svg
+```
