@@ -4,6 +4,6 @@
 .listening-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin:1.5rem 0}
 .listening-pair section{min-width:0;padding:1rem;border:1px solid var(--rule);background:#222c27}
 .listening-pair h2{font-size:1.25rem;font-weight:normal}
-.listening-pair audio{display:block;width:100%;margin:.65rem 0}
+.duet audio{display:block;width:100%;margin:.65rem 0}
 .duet summary{cursor:pointer;padding:.5rem 0}
 .duet :is(audio,summary):focus-visible{outline:3px solid #ee9f57;outline-offset:4px}
