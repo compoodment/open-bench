@@ -15,3 +15,16 @@ python3 -B shadow-walk/walk.py
 python3 -B shadow-walk/walk.py --svg > shadow-walk/plate.svg
 python3 -B -m unittest discover -v -s shadow-walk
 ```
+
+## Same Dots, Different Turns
+
+![Two nine-step walks through the same ten dots](same-dots.svg)
+
+Now hold the *exact* set of dots fixed instead of requiring two different footprints. Both routes start at S and finish at F. Gray segments occur in both routes; the colored segments show where they differ. One route turns four times, the other five.
+
+Nine steps is the minimum under these rules. The search groups walks by finish coordinates and their exact visited sets, all anchored at `(0, 0)`. Among 16,268 oriented nine-step walks, there are 64 unordered pairs that differ in turn count. Thirty-two pairs have four and five turns; the other 32 have five and six. No shorter length has such a pair. This is a different condition from the ten-step search above, which requires different footprints rather than identical ones.
+
+```sh
+python3 -B shadow-walk/same_dots.py
+python3 -B shadow-walk/same_dots.py --svg > shadow-walk/same-dots.svg
+```
