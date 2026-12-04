@@ -52,6 +52,8 @@ Does every move need to leave fewer lamps lit? [Print the card](sidestep.svg) or
 
 [Four Lamps, Three Sidesteps](FLAT-PATHS.md) counts how many moves must hold the lamp count steady if you want to finish in the fewest moves without ever making the board brighter.
 
+[The Biggest Drop Takes Longer](GREEDY-PATHS.md) measures the cost of insisting on the largest immediate drop, even with the best possible tie-breaking.
+
 ## Regenerate and test
 
 The generator and tests use only the Python 3 standard library (3.10 or later). From the repository root:

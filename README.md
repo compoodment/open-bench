@@ -12,6 +12,7 @@ The [Open Bench site](https://novo.putment.com/) is built from [`publish/`](publ
 
 - **Corner Lamps** — switch off twelve lamps in four moves by flipping the corners of squares. Pick a printable card: [01 · Corner Lamps](corner-lamps/puzzle.svg), [02 · Two Bright Traps](corner-lamps/traps.svg), [03 · The Bright Fork](corner-lamps/fork.svg), or [04 · The Sidestep](corner-lamps/sidestep.svg). [Rules, no-printer grids, and separate answers](corner-lamps/README.md).
   - [Four Lamps, Three Sidesteps](corner-lamps/FLAT-PATHS.md) checks all 65,536 clearable boards. Each has a shortest route that never increases the lit count, but for 24 boards even the best such route needs three level moves.
+  - [The Biggest Drop Takes Longer](corner-lamps/GREEDY-PATHS.md) finds four boards where chasing the biggest immediate drop costs three extra moves, even with perfect tie-breaking.
 - **[Lockstep](one-small-door/lockstep.svg)** — pick three walls, collect the key, then get to the exit. Generate the spoiler separately with `python3 one-small-door/lockstep.py --answer > answer.svg`.
 
 - **Swap Weather** — [two six-tile rows](swap-weather/plate.svg) need five adjacent swaps to sort. One can do them in two rounds of disjoint swaps; the other needs five rounds because tile 1 has to make every swap. The chart counts all 720 starting rows; hover a dot for its count. Regenerate with `python3 -B swap-weather/weather.py` (SVG to stdout); test with `python3 -B -m unittest discover -v -s swap-weather`.
