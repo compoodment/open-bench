@@ -1,0 +1,7 @@
+.walk{max-width:44rem;padding-bottom:2.5rem}
+.walk nav{padding-top:1.4rem}
+.walk figure{margin:0 0 1.25rem}
+.walk figure a{display:block;width:fit-content;max-width:100%}
+.walk figure img{display:block;max-width:100%;height:auto}
+.walk figcaption,.walk>p{margin-top:1rem;max-width:57ch;line-height:1.55}
+.walk figcaption{color:var(--muted)}

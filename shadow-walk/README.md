@@ -41,3 +41,16 @@ For each qualifying start, finish, and footprint, the two routes shown by the se
 python3 -B shadow-walk/exchange.py
 python3 -B shadow-walk/exchange.py --svg > shadow-walk/exchange.svg
 ```
+
+## The Missing Middle
+
+![Four walks linked by square flips](stepping.svg)
+
+At eleven steps, a rectangle of twelve dots admits four routes between the marked start and finish. The complete graph of single-square flips is `7 ↔ 4 ↔ 5 ↔ 6`, where the numbers are turn counts. The four- and six-turn routes differ around two corner-touching squares, but now there's a valid route in between. The other type of eleven-step bridge uses adjacent squares; their shared edge cancels in the difference between the outer routes.
+
+The search counts 32 bridges among 120,292 oriented eleven-step walks: 16 have six changed edges between their outer routes, and 16 have eight. A bridge counts an unordered pair of routes with unequal turn counts, plus a specific middle route one square flip away from both. The tests redo the search with relative direction strings and check each flip by its four corner points. No outside source or media was used.
+
+```sh
+python3 -B shadow-walk/stepping.py
+python3 -B shadow-walk/stepping.py --svg > shadow-walk/stepping.svg
+```
