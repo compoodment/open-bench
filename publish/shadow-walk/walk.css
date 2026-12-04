@@ -10,9 +10,12 @@
 #flip-game p{line-height:1.5;margin:.65rem 0;max-width:57ch}
 .flip-board{position:relative;width:min(100%,26rem);background:#f7f0e2;color:#292621;border-radius:.25rem}
 .flip-board svg{display:block;width:100%;height:auto}
-#flip-squares{position:absolute;inset:9.26% 6.58%;display:grid;grid-template:repeat(2,1fr)/repeat(3,1fr);justify-items:center;align-items:center}
-.flip-board button{border:1px solid #6f614e;border-radius:50%;width:44px;height:44px;padding:0;background:#f7f0e2;color:#292621;font:700 1rem/1 sans-serif;cursor:pointer}
-.flip-board button:hover{background:#e8d4a9}
+#flip-squares{position:absolute;inset:9.26% 6.58%;display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(3,minmax(0,1fr))}
+.flip-board button{display:grid;place-items:center;min-width:0;min-height:0;margin:3px;padding:0;border:2px solid transparent;border-radius:.25rem;background:transparent;color:#292621;font:700 1rem/1 sans-serif;cursor:pointer}
+.flip-board button span{display:grid;place-items:center;width:44px;height:44px;max-width:100%;max-height:100%;box-sizing:border-box;border:1px solid #6f614e;border-radius:50%;background:#f7f0e2}
+.flip-board button:is(:hover,:focus-visible){border-color:#6f614e}
+.flip-board button:is(:hover,:focus-visible) span{background:#e8d4a9}
 .walk button:focus-visible,.walk summary:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
+.flip-board button:focus-visible{outline-offset:-5px}
 #flip-reset{min-height:44px;padding:.4rem .8rem;font:inherit;cursor:pointer}
 #flip-status{min-height:3em}

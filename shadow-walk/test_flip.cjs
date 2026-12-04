@@ -36,7 +36,7 @@ test('exhibit wiring: rejected move, detour, undo, win, reset', () => {
   const html = file('index.html');
   assert.match(html, /<script src="flip\.js" defer><\/script>/);
   assert.match(html, /<details>\s*<summary>/);
-  const element = () => ({children: [], listeners: {}, attrs: {}, hidden: true,
+  const element = tag => ({tag, children: [], listeners: {}, attrs: {}, hidden: true,
     setAttribute(name, val) { this.attrs[name] = val; },
     addEventListener(name, fn) { this.listeners[name] = fn; },
     append(child) { this.children.push(child); },
@@ -48,6 +48,8 @@ test('exhibit wiring: rejected move, detour, undo, win, reset', () => {
   assert.equal(nodes['flip-game'].hidden, false);
   assert.equal(buttons.length, 6);
   assert.ok(buttons.every(button => button.type === 'button' && button.attrs['aria-label']));
+  assert.deepEqual(buttons.map(button => button.children.map(child => [child.tag, child.textContent])),
+    Array.from({length: 6}, (_, i) => [['span', String(i + 1)]]));
   const initial = board.innerHTML;
   assert.equal((initial.match(/<circle/g) || []).length, 12);
   buttons[0].click();

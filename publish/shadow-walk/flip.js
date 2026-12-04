@@ -50,7 +50,9 @@
   names.forEach((name, i) => {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = String(i + 1);
+    const number = document.createElement('span');
+    number.textContent = String(i + 1);
+    button.append(number);
     const label = `Square ${i + 1}, ${name}`;
     button.setAttribute('aria-label', label);
     button.addEventListener('click', () => {
