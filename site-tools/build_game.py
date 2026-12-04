@@ -17,8 +17,16 @@ def main():
     css += '\n.wall.open-wall{display:none}\n'
     page = re.sub(r'<style>.*?</style>', '<link rel="stylesheet" href="maze.css">', page, flags=re.S)
     page = re.sub(r'<script>.*?</script>', '<script src="maze.js" defer></script>', page, flags=re.S)
-    page = page.replace('<main>', '<main>\n  <nav aria-label="Open Bench"><a href="../">← Open Bench</a> · <a href="../media/maze.svg">Printable card</a></nav>')
-    page = page.replace('The printable edition works without it.', 'The printable card above works without it.')
+    page = page.replace('<main>', '<main>\n'
+                        '  <nav aria-label="Open Bench and printable mazes">'
+                        '<a href="../">← Open Bench</a> · '
+                        '<a href="../media/maze.svg">Print Card 01</a> · '
+                        '<a href="../media/maze-02.svg">Print Card 02</a></nav>')
+    page = page.replace('The printable edition works without it.', 'Both printable cards above work without it.')
+    # Use the same printable cards as the standalone game tests.
+    for number in ('', '-02'):
+        (ROOT / f'publish/media/maze{number}.svg').write_bytes(
+            (ROOT / f'one-small-door/puzzle{number}.svg').read_bytes())
     css += '\nnav{margin:0 0 1rem;color:#c5d7ca}nav a{color:inherit;text-underline-offset:.2em} nav a:focus-visible{outline:2px solid #fcd06d;outline-offset:3px}\n'
     css += '@media(max-width:360px){main{padding:.8rem} .controls button{min-height:44px}}\n'
     css += ''.join(f'.badge.at-{axis}-{i}{{{prop}:{100*i/count:.6f}%}}\n'
