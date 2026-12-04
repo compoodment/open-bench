@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" role="img" aria-labelledby="title desc">
+<title id="title">Shadow Type: Two Diagonals</title>
+<desc id="desc">Three cubes leave the H, A, and overhead shadows unchanged. One diagonal projection of their centers reveals two extra pixels. The other reveals three. Purple marks an extra cube behind an original pixel.</desc>
+<rect width="720" height="412" fill="#152328"/>
+<g font-family="monospace" text-anchor="middle">
+<text x="360" y="40" font-size="26" fill="#edeee2">TWO DIAGONALS</text>
+<text x="360" y="65" font-size="13" fill="#edeee2">18 ORIGINAL CUBES + 3 EXTRAS / PROJECT THE CUBE CENTERS</text>
+<path d="M 360 86 V 331" stroke="#486269"/>
+<g id="sum">
+<text x="180" y="106" font-size="15" fill="#edeee2">LOOK ALONG (1, -1, 0)</text>
+<text x="84" y="296" font-size="11" fill="#acbebe">0</text>
+<rect data-u="0" data-z="0" data-kind="original" x="74" y="261" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 0; original: [(0, 0, 0)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="1" data-kind="original" x="74" y="238" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 1; original: [(0, 0, 1)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="2" data-kind="original" x="74" y="215" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 2; original: [(0, 0, 2)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="3" data-kind="original" x="74" y="192" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 3; original: [(0, 0, 3)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="4" data-kind="original" x="74" y="169" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 4; original: [(0, 0, 4)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="5" data-kind="original" x="74" y="146" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 0, z = 5; original: [(0, 0, 5)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="6" data-kind="empty" x="74" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="108" y="296" font-size="11" fill="#acbebe">1</text>
+<rect data-u="1" data-z="0" data-kind="empty" x="98" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="1" data-kind="empty" x="98" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="2" data-kind="empty" x="98" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="3" data-kind="new" x="98" y="192" width="20" height="19" rx="2" fill="#f6ba72">
+<title>x + y = 1, z = 3; original: []; added: [(0, 1, 3)]</title>
+</rect>
+<rect data-u="1" data-z="4" data-kind="empty" x="98" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="5" data-kind="empty" x="98" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="6" data-kind="original" x="98" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 1, z = 6; original: [(0, 1, 6)]; added: []</title>
+</rect>
+<text x="132" y="296" font-size="11" fill="#acbebe">2</text>
+<rect data-u="2" data-z="0" data-kind="empty" x="122" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="1" data-kind="empty" x="122" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="2" data-kind="empty" x="122" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="3" data-kind="original" x="122" y="192" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 2, z = 3; original: [(1, 1, 3)]; added: []</title>
+</rect>
+<rect data-u="2" data-z="4" data-kind="empty" x="122" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="5" data-kind="empty" x="122" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="6" data-kind="empty" x="122" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="156" y="296" font-size="11" fill="#acbebe">3</text>
+<rect data-u="3" data-z="0" data-kind="empty" x="146" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="1" data-kind="empty" x="146" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="2" data-kind="empty" x="146" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="3" data-kind="new" x="146" y="192" width="20" height="19" rx="2" fill="#f6ba72">
+<title>x + y = 3, z = 3; original: []; added: [(0, 3, 3)]</title>
+</rect>
+<rect data-u="3" data-z="4" data-kind="empty" x="146" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="5" data-kind="empty" x="146" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="6" data-kind="original" x="146" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 3, z = 6; original: [(0, 3, 6)]; added: []</title>
+</rect>
+<text x="180" y="296" font-size="11" fill="#acbebe">4</text>
+<rect data-u="4" data-z="0" data-kind="empty" x="170" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="1" data-kind="empty" x="170" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="2" data-kind="empty" x="170" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="3" data-kind="original" x="170" y="192" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 4, z = 3; original: [(2, 2, 3)]; added: []</title>
+</rect>
+<rect data-u="4" data-z="4" data-kind="empty" x="170" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="5" data-kind="empty" x="170" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="6" data-kind="empty" x="170" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="204" y="296" font-size="11" fill="#acbebe">5</text>
+<rect data-u="5" data-z="0" data-kind="empty" x="194" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="1" data-kind="empty" x="194" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="2" data-kind="empty" x="194" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="3" data-kind="empty" x="194" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="4" data-kind="empty" x="194" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="5" data-kind="empty" x="194" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="5" data-z="6" data-kind="empty" x="194" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="228" y="296" font-size="11" fill="#acbebe">6</text>
+<rect data-u="6" data-z="0" data-kind="empty" x="218" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="6" data-z="1" data-kind="empty" x="218" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="6" data-z="2" data-kind="empty" x="218" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="6" data-z="3" data-kind="overlap" x="218" y="192" width="20" height="19" rx="2" fill="#c5b4f7">
+<title>x + y = 6, z = 3; original: [(3, 3, 3)]; added: [(4, 2, 3)]</title>
+</rect>
+<circle cx="228" cy="201.5" r="3" fill="#152328" pointer-events="none"/>
+<rect data-u="6" data-z="4" data-kind="empty" x="218" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="6" data-z="5" data-kind="empty" x="218" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="6" data-z="6" data-kind="original" x="218" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 6, z = 6; original: [(4, 2, 6)]; added: []</title>
+</rect>
+<text x="252" y="296" font-size="11" fill="#acbebe">7</text>
+<rect data-u="7" data-z="0" data-kind="empty" x="242" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="1" data-kind="empty" x="242" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="2" data-kind="empty" x="242" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="3" data-kind="empty" x="242" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="4" data-kind="empty" x="242" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="5" data-kind="empty" x="242" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="7" data-z="6" data-kind="empty" x="242" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="276" y="296" font-size="11" fill="#acbebe">8</text>
+<rect data-u="8" data-z="0" data-kind="original" x="266" y="261" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 0; original: [(4, 4, 0)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="1" data-kind="original" x="266" y="238" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 1; original: [(4, 4, 1)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="2" data-kind="original" x="266" y="215" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 2; original: [(4, 4, 2)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="3" data-kind="original" x="266" y="192" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 3; original: [(4, 4, 3)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="4" data-kind="original" x="266" y="169" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 4; original: [(4, 4, 4)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="5" data-kind="original" x="266" y="146" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x + y = 8, z = 5; original: [(4, 4, 5)]; added: []</title>
+</rect>
+<rect data-u="8" data-z="6" data-kind="empty" x="266" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="180" y="323" font-size="13" fill="#edeee2">x + y AXIS / 2 NEW PIXELS</text>
+</g>
+<g id="difference">
+<text x="540" y="106" font-size="15" fill="#edeee2">LOOK ALONG (1, 1, 0)</text>
+<text x="444" y="296" font-size="11" fill="#acbebe">-4</text>
+<rect data-u="-4" data-z="0" data-kind="empty" x="434" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="1" data-kind="empty" x="434" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="2" data-kind="empty" x="434" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="3" data-kind="empty" x="434" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="4" data-kind="empty" x="434" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="5" data-kind="empty" x="434" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-4" data-z="6" data-kind="empty" x="434" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="468" y="296" font-size="11" fill="#acbebe">-3</text>
+<rect data-u="-3" data-z="0" data-kind="empty" x="458" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-3" data-z="1" data-kind="empty" x="458" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-3" data-z="2" data-kind="empty" x="458" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-3" data-z="3" data-kind="new" x="458" y="192" width="20" height="19" rx="2" fill="#f6ba72">
+<title>x - y = -3, z = 3; original: []; added: [(0, 3, 3)]</title>
+</rect>
+<rect data-u="-3" data-z="4" data-kind="empty" x="458" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-3" data-z="5" data-kind="empty" x="458" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-3" data-z="6" data-kind="original" x="458" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = -3, z = 6; original: [(0, 3, 6)]; added: []</title>
+</rect>
+<text x="492" y="296" font-size="11" fill="#acbebe">-2</text>
+<rect data-u="-2" data-z="0" data-kind="empty" x="482" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="1" data-kind="empty" x="482" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="2" data-kind="empty" x="482" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="3" data-kind="empty" x="482" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="4" data-kind="empty" x="482" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="5" data-kind="empty" x="482" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-2" data-z="6" data-kind="empty" x="482" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="516" y="296" font-size="11" fill="#acbebe">-1</text>
+<rect data-u="-1" data-z="0" data-kind="empty" x="506" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-1" data-z="1" data-kind="empty" x="506" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-1" data-z="2" data-kind="empty" x="506" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-1" data-z="3" data-kind="new" x="506" y="192" width="20" height="19" rx="2" fill="#f6ba72">
+<title>x - y = -1, z = 3; original: []; added: [(0, 1, 3)]</title>
+</rect>
+<rect data-u="-1" data-z="4" data-kind="empty" x="506" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-1" data-z="5" data-kind="empty" x="506" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="-1" data-z="6" data-kind="original" x="506" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = -1, z = 6; original: [(0, 1, 6)]; added: []</title>
+</rect>
+<text x="540" y="296" font-size="11" fill="#acbebe">0</text>
+<rect data-u="0" data-z="0" data-kind="original" x="530" y="261" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 0; original: [(0, 0, 0), (4, 4, 0)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="1" data-kind="original" x="530" y="238" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 1; original: [(0, 0, 1), (4, 4, 1)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="2" data-kind="original" x="530" y="215" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 2; original: [(0, 0, 2), (4, 4, 2)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="3" data-kind="original" x="530" y="192" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 3; original: [(0, 0, 3), (1, 1, 3), (2, 2, 3), (3, 3, 3), (4, 4, 3)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="4" data-kind="original" x="530" y="169" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 4; original: [(0, 0, 4), (4, 4, 4)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="5" data-kind="original" x="530" y="146" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 0, z = 5; original: [(0, 0, 5), (4, 4, 5)]; added: []</title>
+</rect>
+<rect data-u="0" data-z="6" data-kind="empty" x="530" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="564" y="296" font-size="11" fill="#acbebe">1</text>
+<rect data-u="1" data-z="0" data-kind="empty" x="554" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="1" data-kind="empty" x="554" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="2" data-kind="empty" x="554" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="3" data-kind="empty" x="554" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="4" data-kind="empty" x="554" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="5" data-kind="empty" x="554" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="1" data-z="6" data-kind="empty" x="554" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="588" y="296" font-size="11" fill="#acbebe">2</text>
+<rect data-u="2" data-z="0" data-kind="empty" x="578" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="1" data-kind="empty" x="578" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="2" data-kind="empty" x="578" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="3" data-kind="new" x="578" y="192" width="20" height="19" rx="2" fill="#f6ba72">
+<title>x - y = 2, z = 3; original: []; added: [(4, 2, 3)]</title>
+</rect>
+<rect data-u="2" data-z="4" data-kind="empty" x="578" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="5" data-kind="empty" x="578" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="2" data-z="6" data-kind="original" x="578" y="123" width="20" height="19" rx="2" fill="#a0e1cd">
+<title>x - y = 2, z = 6; original: [(4, 2, 6)]; added: []</title>
+</rect>
+<text x="612" y="296" font-size="11" fill="#acbebe">3</text>
+<rect data-u="3" data-z="0" data-kind="empty" x="602" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="1" data-kind="empty" x="602" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="2" data-kind="empty" x="602" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="3" data-kind="empty" x="602" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="4" data-kind="empty" x="602" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="5" data-kind="empty" x="602" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="3" data-z="6" data-kind="empty" x="602" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="636" y="296" font-size="11" fill="#acbebe">4</text>
+<rect data-u="4" data-z="0" data-kind="empty" x="626" y="261" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="1" data-kind="empty" x="626" y="238" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="2" data-kind="empty" x="626" y="215" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="3" data-kind="empty" x="626" y="192" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="4" data-kind="empty" x="626" y="169" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="5" data-kind="empty" x="626" y="146" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<rect data-u="4" data-z="6" data-kind="empty" x="626" y="123" width="20" height="19" rx="2" fill="#23373e">
+</rect>
+<text x="540" y="323" font-size="13" fill="#edeee2">x - y AXIS / 3 NEW PIXELS</text>
+</g>
+<rect x="141" y="342" width="18" height="14" rx="2" fill="#a0e1cd"/>
+<text x="150" y="377" font-size="12" fill="#edeee2">ORIGINAL PIXEL</text>
+<rect x="351" y="342" width="18" height="14" rx="2" fill="#f6ba72"/>
+<text x="360" y="377" font-size="12" fill="#edeee2">NEW PIXEL</text>
+<rect x="561" y="342" width="18" height="14" rx="2" fill="#c5b4f7"/>
+<circle cx="570" cy="349" r="3" fill="#152328"/>
+<text x="570" y="377" font-size="12" fill="#edeee2">EXTRA ON OLD PIXEL</text>
+<text x="360" y="397" font-size="11" fill="#acbebe">HOVER A LIT PIXEL FOR ITS CUBES</text>
+</g></svg>
