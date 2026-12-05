@@ -46,8 +46,23 @@
     <p>Try the portrait’s two tiles: the solo changes add up to −2, but the double flip changes the count by 0. That’s two more loops than expected, not two more than the original quilt. This map counts closed loops only; it doesn’t track border partners.</p>
     <figure>
       <img src="../media/loop-quilt-pair-atlas.svg" loading="lazy" width="656" height="703" alt="A grid of neighboring tile pairs. Thick gold and blue links show where the double flip differs most from the sum of the solo flips.">
-      <figcaption><a href="../media/loop-quilt-pair-atlas.svg">Open the Pair Atlas at full size</a> (point at a link for its tile coordinates and counts).</figcaption>
+      <figcaption><a href="../media/loop-quilt-pair-atlas.svg">Open the Pair Atlas at full size</a> to hover over individual links, or read the counts and examples below.</figcaption>
     </figure>
+    <details>
+      <summary>Read the Pair Atlas without hovering</summary>
+      <p>The blue links can be just as surprising as the gold ones. At rows 1 and 2 of column 3, either flip alone adds a loop, so the solo sum is +2. Together they add none: the quilt still has ten loops.</p>
+      <table>
+        <caption>How far the double flip is from the solo sum</caption>
+        <thead><tr><th scope="col">Actual minus expected</th><th scope="col">Pairs</th><th scope="col">Example tiles (row, column)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">−2</th><td>23</td><td>(1, 3) and (2, 3)</td></tr>
+          <tr><th scope="row">−1</th><td>15</td><td>(1, 1) and (1, 2)</td></tr>
+          <tr><th scope="row">0</th><td>252</td><td>(1, 1) and (2, 1)</td></tr>
+          <tr><th scope="row">+1</th><td>29</td><td>(1, 5) and (1, 6)</td></tr>
+          <tr><th scope="row">+2</th><td>37</td><td>(1, 6) and (2, 6)</td></tr>
+        </tbody>
+      </table>
+    </details>
   </section>
   <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/loop-quilt">Source &amp; more quilt studies ↗</a></footer>
 </main>

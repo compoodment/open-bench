@@ -7,3 +7,8 @@
 .quilt img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
 .quilt figcaption{margin-top:.65rem;font:normal .9rem/1.45 sans-serif}
 .quilt section,.quilt footer{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.quilt details{margin-top:1rem}
+.quilt summary{cursor:pointer}
+.quilt table{margin-top:1rem;border-collapse:collapse;font:normal .9rem/1.45 sans-serif}
+.quilt caption{text-align:left;color:var(--muted);margin-bottom:.4rem}
+.quilt th,.quilt td{padding:.35rem .5rem;border-bottom:1px solid var(--rule);text-align:left}
