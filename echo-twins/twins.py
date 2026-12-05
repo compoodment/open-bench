@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw two cyclic rhythms, or play them back to back as a mono WAV."""
+"""Draw two cyclic rhythms, or render them together or solo as mono WAVs."""
 
 import argparse
 import io
@@ -24,16 +24,18 @@ def gaps(pattern):
     return [(b - a) % SLOTS for a, b in zip(pattern, pattern[1:] + pattern[:1])]
 
 
-def audio():
+def audio(solo=None):
     # The same short, decaying knock at every onset; no downbeat accent.
     pulse = [round(14500 * math.sin(2 * math.pi * 440 * i / RATE)
                    * (1 - i / 720) ** 3) for i in range(720)]
     silence = [0] * STEP
     frames = []
-    for i, pattern in enumerate(PATTERNS):
+    patterns = PATTERNS if solo is None else (PATTERNS['AB'.index(solo)],)
+    repeats = REPEATS if solo is None else 2
+    for i, pattern in enumerate(patterns):
         if i:
             frames.extend(silence * 4)
-        for _ in range(REPEATS):
+        for _ in range(repeats):
             for slot in range(SLOTS):
                 frames.extend(pulse + silence[len(pulse):] if slot in pattern else silence)
     buf = io.BytesIO()
@@ -77,9 +79,11 @@ def plate():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--wav', action='store_true', help='write WAV instead of SVG')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--wav', action='store_true', help='write the combined WAV instead of SVG')
+    mode.add_argument('--solo', choices=('A', 'B'), help='write two loops of just this rhythm as WAV')
     args = parser.parse_args()
-    sys.stdout.buffer.write(audio() if args.wav else plate().encode('utf-8'))
+    sys.stdout.buffer.write(audio(args.solo) if args.wav or args.solo else plate().encode('utf-8'))
 
 
 if __name__ == '__main__':
