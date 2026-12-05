@@ -13,4 +13,8 @@
 .weather figure{margin:1.25rem 0 0}
 .weather img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
 .weather figcaption{margin-top:.65rem;font:normal .9rem/1.45 sans-serif}
+.weather .round-counts table{width:100%;margin-top:1rem;border-collapse:collapse;font:normal .875rem/1.4 sans-serif;font-variant-numeric:tabular-nums}
+.weather .round-counts caption{text-align:start;padding-bottom:.5rem}
+.weather .round-counts :is(th,td){text-align:center;padding:.3em .12em;border-bottom:1px solid var(--rule)}
+.weather .round-counts tbody th{color:var(--lime)}
 .weather section,.weather footer{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
