@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sort six tiles by swapping neighboring pairs, and see why the biggest opening batch can be a trap.">
+<title>Swap Weather — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="weather.css">
+</head>
+<body>
+<main class="bench weather">
+  <nav aria-label="Arcade"><a href="../">← Back to Open Bench</a></nav>
+  <header>
+    <h1>Swap Weather</h1>
+    <p>Sort the tiles from 1 to 6. Swap neighboring tiles only when the bigger one is on the left. In a round you can swap several pairs at once, as long as no tile is used twice.</p>
+  </header>
+  <section aria-labelledby="choice">
+    <h2 id="choice">Which pair goes first?</h2>
+    <p>Start at <code>1 2 4 6 5 3</code>. There are two pairs you could swap, but they share tile 5. Pick one and see the fastest finish from there.</p>
+    <details>
+      <summary>Swap 5 and 3 first</summary>
+      <ol aria-label="Row after each round">
+        <li><code>1 2 4 6 3 5</code></li>
+        <li><code>1 2 4 3 6 5</code></li>
+        <li><code>1 2 3 4 5 6</code></li>
+      </ol>
+      <p><strong>Three rounds.</strong> Tile 3 has to move left three places, so it can’t finish any sooner. In the last round, swap 4 and 3 alongside 6 and 5.</p>
+    </details>
+    <details>
+      <summary>Swap 6 and 5 first</summary>
+      <ol aria-label="Row after each round">
+        <li><code>1 2 4 5 6 3</code></li>
+        <li><code>1 2 4 5 3 6</code></li>
+        <li><code>1 2 4 3 5 6</code></li>
+        <li><code>1 2 3 4 5 6</code></li>
+      </ol>
+      <p><strong>Four rounds.</strong> Tile 3 still has to move three places, and it hasn’t moved at all in round one.</p>
+    </details>
+    <p>Among the 719 unsorted six-tile rows, 176 have a tie for the largest opening batch where choosing one batch over another costs a round, even with the best possible finish.</p>
+  </section>
+  <section aria-labelledby="plate">
+    <h2 id="plate">Five swaps, two speeds</h2>
+    <p>On the plate below, two other rows need five swaps apiece. One can overlap its swaps and finish in two rounds. The other needs five rounds because tile 1 has to make all five swaps itself.</p>
+    <figure>
+      <img src="../media/swap-weather.svg" width="900" height="858" loading="lazy" alt="Two sorting diagrams show how tiles move in each round. Below, a dot chart compares swaps and rounds across all 720 starting rows.">
+      <figcaption><a href="../media/swap-weather.svg">Open the plate at full size</a></figcaption>
+    </figure>
+  </section>
+  <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/swap-weather">Source &amp; more sorting studies ↗</a></footer>
+</main>
+</body>
+</html>
