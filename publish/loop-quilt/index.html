@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two studies of what happens to the threads in a quilt when you flip one or two tiles.">
+<title>Loop Quilt — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="quilt.css">
+</head>
+<body>
+<main class="bench quilt">
+  <nav aria-label="Arcade"><a href="../">← Back to Open Bench</a></nav>
+  <header>
+    <h1>Loop Quilt</h1>
+    <p>Every square holds two arcs. Where two squares meet, their arcs join into threads. Some threads make loops; others reach the border. Flip a square and you change which ends its arcs connect.</p>
+  </header>
+  <section>
+    <h2>Same ends, different partners</h2>
+    <p>Flip the boxed tile at row 10, column 7. A–B and C–D become A–D and B–C. There are ten closed loops before and after: counting loops alone misses the swap.</p>
+    <figure>
+      <img src="../media/loop-quilt.svg" width="1248" height="610" alt="Two quilts side by side. The same four lettered border ends are highlighted and the flipped tile is boxed in each panel.">
+      <figcaption><a href="../media/loop-quilt.svg">Open the endpoint swap at full size</a></figcaption>
+    </figure>
+  </section>
+  <section>
+    <h2>The Loop That Came Back Smaller</h2>
+    <p>Start from the original quilt again, this time with two neighboring tiles boxed. Either flip on its own swallows the gold eight-arc loop into the teal thread. Do both and the count returns to ten, but the new gold loop is only four arcs long and shares none with the original.</p>
+    <figure>
+      <img src="../media/loop-quilt-pair.svg" loading="lazy" width="876" height="671" alt="Four crops show the original, flip A, flip B, and both flips. Gold marks the closed loops in the first and last panels; the teal thread takes a different route in each panel.">
+      <figcaption><a href="../media/loop-quilt-pair.svg">Open the two-flip portrait at full size</a></figcaption>
+    </figure>
+  </section>
+  <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/loop-quilt">Source &amp; more quilt studies ↗</a></footer>
+</main>
+</body>
+</html>
