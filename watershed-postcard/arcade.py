@@ -1,0 +1,78 @@
+"""Generate the three-postcard Arcade exhibit to stdout."""
+
+from html import escape
+from itertools import groupby
+from pathlib import Path
+import subprocess
+import sys
+
+
+CASES = (
+    (13, "Already in the river", "The start is already carrying 205 drops. Three steps later the route ends in a closed sink at row 13, column 25. Seven side branches add 102 drops there."),
+    (36, "Two things happen at once", "On step 4, the route reaches its first stream and its biggest side merge on the same tile, at row 6, column 25. The route reaches the edge on step 9."),
+    (6, "The side branch is the river", "On step 5, branch A brings 159 of the 162 drops joining from the side. The route reaches the edge on step 9."),
+)
+
+
+def layers(line):
+    def layer(char):
+        if char in "@*XO+!&":
+            return "route"
+        if char.isascii() and char.isalpha() and char != "o":
+            return "branch"
+        if char in "~>o":
+            return "water"
+        return ""
+
+    return "".join(
+        f'<span class="{kind}">{text}</span>' if kind else text
+        for kind, chars in groupby(line, layer)
+        for text in (escape("".join(chars)),)
+    )
+
+
+def card(seed, title, caption):
+    source = Path(__file__).with_name("postcard.py")
+    output = subprocess.check_output(
+        [sys.executable, "-B", str(source), str(seed), "--trace", "10", "25", "--stream", "--branches"],
+        text=True,
+    ).splitlines()
+    end = output.index(output[1], 2)
+    art = "\n".join(layers(line) for line in output[1 : end + 1])
+    rain = next(line for line in output if line.startswith("Rain: "))
+    return f'''  <section aria-labelledby="seed-{seed}">
+    <h2 id="seed-{seed}">Seed {seed} · {escape(title)}</h2>
+    <p>{escape(caption)}</p>
+    <div class="map" tabindex="0" role="region" aria-label="Seed {seed} ASCII map">
+      <pre aria-hidden="true">{art}</pre>
+    </div>
+    <p class="rain">{escape(rain)}</p>
+  </section>'''
+
+
+def render():
+    cards = "\n".join(card(*case) for case in CASES)
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watershed Postcard — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="postcard.css">
+</head>
+<body>
+<main class="bench postcards">
+  <a href="../">← Open Bench</a>
+  <h1>Watershed Postcard</h1>
+  <p>Drop rain on three landscapes and follow the same starting tile: row 10, column 25. Water can run off the edge or stop in a hollow. In this toy, hollows never overflow.</p>
+  <p class="key">Look for <b>@</b> at the start, <b>*</b> along the route, <b>O</b> at a closed sink or <b>X</b> at an exit. <b>+</b> marks the first stream tile, <b>!</b> the biggest side merge, and <b>&amp;</b> a tile that’s both. Letters show the land feeding the side branches at that merge.</p>
+{cards}
+</main>
+</body>
+</html>
+'''
+
+
+if __name__ == "__main__":
+    sys.stdout.write(render())

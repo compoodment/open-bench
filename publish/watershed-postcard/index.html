@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watershed Postcard — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="postcard.css">
+</head>
+<body>
+<main class="bench postcards">
+  <a href="../">← Open Bench</a>
+  <h1>Watershed Postcard</h1>
+  <p>Drop rain on three landscapes and follow the same starting tile: row 10, column 25. Water can run off the edge or stop in a hollow. In this toy, hollows never overflow.</p>
+  <p class="key">Look for <b>@</b> at the start, <b>*</b> along the route, <b>O</b> at a closed sink or <b>X</b> at an exit. <b>+</b> marks the first stream tile, <b>!</b> the biggest side merge, and <b>&amp;</b> a tile that’s both. Letters show the land feeding the side branches at that merge.</p>
+  <section aria-labelledby="seed-13">
+    <h2 id="seed-13">Seed 13 · Already in the river</h2>
+    <p>The start is already carrying 205 drops. Three steps later the route ends in a closed sink at row 13, column 25. Seven side branches add 102 drops there.</p>
+    <div class="map" tabindex="0" role="region" aria-label="Seed 13 ASCII map">
+      <pre aria-hidden="true"><span class="route">+</span>-------------------------------------------------<span class="route">+</span>
+|.......,::;;^^^^^^^;::,...,,:;;;::,,.,,::;;;:,,. |
+|,,,,,,,,:::;;;;;;;;::,,. .,,:;;;::,,<span class="water">o</span>,,::;^;::,..|
+|,,,,::::::::::::::::,,.. .,,::;;::,..,,::;^;::,..|
+|::::::::::::::::,,,,,...<span class="water">~</span>..,::;::,,.<span class="water">o</span>,,:;;^;;:,,.|
+|::;;;;;;:::,,,,,,,,.... <span class="water">~</span>..,::;::,,..,,:;;^;;:,,.|
+|;;;;;;;;::,,..........  <span class="water">~</span>..,,:;::,,.<span class="water">o</span>,,:;;^;;::,.|
+|;;^^^^^;;:<span class="water">~~~~~~~~~~~~~~~</span> .,,:<span class="branch">D</span>::,,..,,:;;^^;::,,|
+|;;;;;;;;::,,.........   <span class="water">~</span> ..,<span class="branch">DA</span>:,,,.<span class="water">~</span>.,::;;;:::,,|
+|;;;;;;;::::,,,,,,,,...  <span class="water">~</span> ..<span class="branch">DAA</span>:,,,.<span class="water">~</span>.,,::::::,,,|
+|;:::::::::::::::,,,,... <span class="route">@</span> .<span class="branch">DAAA</span>,,,..<span class="water">~</span>..,,,:,,,,,,|
+|::::,,<span class="water">~</span>,,::::::::::,,.. <span class="route">*</span> <span class="branch">DAAAA</span>,,...<span class="water">~</span>....,,,,,,,,|
+|::,,,,<span class="water">~</span>,,::;;;;;;;;:,,.<span class="branch">f</span><span class="route">*</span><span class="branch">dAAAAA</span>,....<span class="water">~</span>............|
+|:,,<span class="water">~~~o~~</span>::;^^^;;;;::,<span class="branch">Fe</span><span class="route">O</span><span class="branch">aAAAAA</span>..<span class="water">~~~~~~~~~o~~~</span>...|
+|::,,,.<span class="water">~</span>.,,:;;;;;;<span class="branch">CEF</span>,<span class="branch">FEcbgAAAAA</span>...<span class="water">~</span>....<span class="water">~</span>..<span class="water">~</span>..<span class="water">~</span>,,,|
+|;::,,,<span class="water">~</span>,,,::::::::<span class="branch">CEFECBBBGAAAA</span>,,<span class="water">~</span>,,,,,,,,,,,,<span class="water">~</span>,,|
+|;;:::,<span class="water">~</span>,,,,::::::::<span class="branch">CECBBBBBGAAAA</span>,,,,,,,,,::::::::|
+|^;;:::,,,,,,<span class="water">~</span>,,,,,,,<span class="branch">CBBBBBBBGAA</span>,<span class="branch">A</span>,,,,:::::;;:::::|
+|^^;;:::,,,,,<span class="water">~</span>.,,,,,,,<span class="branch">BBBBBBBB</span>..,,<span class="branch">A</span>,::::;;;^;;;;;:|
+|^^^;;:::,,<span class="water">~~o~~~~~~~</span>,,<span class="branch">BBBBBB</span>,,<span class="water">o</span>,,,<span class="branch">A</span>::;;;^^^^^^;;;|
+|^^;;;;:::,,.....,,,,,,,<span class="branch">BBBB</span>,,,.,,::<span class="branch">A</span>;;;;;^^^;;;;;|
+|^;;;;;;::,,,..,,,,,,,::::::,,,,,,:::;;;;;;;;;;;::|
+<span class="route">+</span>-------------------------------------------------<span class="route">+</span></pre>
+    </div>
+    <p class="rain">Rain: 1029 drops | off the map: 250 | trapped: 779 in 8 sinks</p>
+  </section>
+  <section aria-labelledby="seed-36">
+    <h2 id="seed-36">Seed 36 · Two things happen at once</h2>
+    <p>On step 4, the route reaches its first stream and its biggest side merge on the same tile, at row 6, column 25. The route reaches the edge on step 9.</p>
+    <div class="map" tabindex="0" role="region" aria-label="Seed 36 ASCII map">
+      <pre aria-hidden="true"><span class="route">+</span>-------------------------------------------------<span class="route">+</span>
+|,,...       <span class="water">&gt;</span>  ...,....   <span class="route">X</span>   <span class="water">&gt;</span> ..,:::;;;;;;:,,..|
+|,,,........ <span class="water">~</span>....,,,.... <span class="route">*</span>    <span class="water">~</span>..,,,:::;;;;;:,,..|
+|,,,,,,,,....<span class="water">~</span>..,,,,,,...<span class="route">*</span>.......,,,,::::;;;::,,..|
+|,,,,,,,,,,,,<span class="water">~</span>,,,,,,,,,,<span class="water">~</span><span class="route">*</span>....,,,,,,,,::::;;::,,. |
+|,,,::::::::::::::,,,,,<span class="water">~~</span><span class="route">*</span>,,,,,,,,,,,,,:::;;::,.. |
+|,,,::;;;;;;;;::::::,,,,,<span class="route">&amp;</span>,,,:::::,,,<span class="water">~</span>,,:::;::,.. |
+|<span class="water">&gt;</span>,::;;^^^^^^;;;;::::::,<span class="route">*</span><span class="branch">ab</span>::::;:::,,<span class="water">~</span>,,:::;:,,<span class="water">~~&gt;</span>|
+|,,::;;^^^;;;;;;:::::::<span class="route">*</span><span class="branch">AAAB</span>:::;:::,,<span class="water">o</span>,,:::::,,.. |
+|,,::;;;;;;;;;;:::::::::<span class="route">*</span><span class="branch">AAAB</span>:::::,,,,,,,::::,,.. |
+|<span class="water">&gt;</span>:::;;;;;;;;;:::::<span class="water">~</span>::::;<span class="route">@</span><span class="branch">AAA</span>:::::,,,<span class="water">~</span>,,,::::,,..<span class="water">&gt;</span>|
+|<span class="water">&gt;~</span>:::;;;;;::::::::<span class="water">~</span>:::;;;<span class="branch">AA</span>;:::::,,,<span class="water">~</span>,,,::::,,.<span class="water">~</span>.|
+|::<span class="water">~</span>:::;;:::::::::,<span class="water">~</span>::;;;^<span class="branch">A</span>;;::::,,,,<span class="water">~</span>,,,,::,,,<span class="water">~</span>..|
+|:::<span class="water">~~</span>::::<span class="water">~~~~~~~~~o</span>::;;^^^;;;:<span class="water">~~~~~~o~</span>,,,,:,,<span class="water">~</span>,..|
+|:::::::::::::<span class="water">~</span>::::<span class="water">~</span>::;;;^;;;::::,,,,<span class="water">~</span>,,,,,,,,,,,.|
+|::::::::::::<span class="water">~</span>:::::::;;;;;;;;:::::,,,<span class="water">~</span>,,,,,,,,,,,,|
+|::::::::;;;;;;;;;;;;;;;::::::::::,,,<span class="water">~</span>,,,,,,,,,,,,|
+|:::::::;;;;;;;;;;;;;;;::<span class="water">~</span>:::::::::,,,,,,,,,,,,,,:|
+|:::::::;;;;;^^^^^^^;;:::<span class="water">~</span>,::::;:::,,,,,,,,<span class="water">~</span>,,,:::|
+|;;;;;;;;;;^^^^^^^^^^;::,<span class="water">~</span>,,:::;::::,,,,<span class="water">~~~o~</span>,,:::|
+|;;;;:::;;;;^^^^^^^^^;::,<span class="water">~</span>,,,::::::::,,,,,,.,,,:::|
+|;;;:::<span class="water">&gt;</span>:;;;^^^^^^^^;;::,<span class="water">&gt;</span>.,,,,,:::::::,,,,,,,:::;|
+<span class="route">+</span>-------------------------------------------------<span class="route">+</span></pre>
+    </div>
+    <p class="rain">Rain: 1029 drops | off the map: 630 | trapped: 399 in 4 sinks</p>
+  </section>
+  <section aria-labelledby="seed-6">
+    <h2 id="seed-6">Seed 6 · The side branch is the river</h2>
+    <p>On step 5, branch A brings 159 of the 162 drops joining from the side. The route reaches the edge on step 9.</p>
+    <div class="map" tabindex="0" role="region" aria-label="Seed 6 ASCII map">
+      <pre aria-hidden="true"><span class="route">+</span>-------------------------------------------------<span class="route">+</span>
+|;::,..<span class="water">&gt;</span>..,,::;;;^^^^;::,...<span class="route">X</span><span class="water">&gt;</span>       <span class="water">&gt;&gt;&gt;&gt;&gt;</span> ..,::;^|
+|;::,,.<span class="water">~</span>.,,::;;;;;<span class="branch">AAA</span>;::,,.<span class="route">*</span><span class="water">~</span>....    <span class="water">~~~~~</span>...,::;;|
+|;:::,,<span class="water">~</span>,:::;;;;;<span class="branch">AAAAA</span>::,,<span class="route">*</span><span class="water">~</span>,,,,...  <span class="water">~~~~~~</span>..,::;;|
+|;:::::<span class="water">~</span>:::;;;;;<span class="branch">AAAAAAA</span>,,<span class="route">*</span>,,,,,:,,.. <span class="water">~~~~~</span>.<span class="water">~</span>,,:::;|
+|::;;;;;;;;;;^;<span class="branch">AAAAAAAAA</span>,<span class="route">!</span>,,:::;:,,. <span class="water">~~~~~</span>..<span class="water">~</span>,:::;|
+|:;;;;;^^^^^^^<span class="branch">AAAAAAAAAAa</span><span class="route">*</span><span class="branch">b</span>::;;^;:,..<span class="water">~</span>  ....,<span class="water">~</span>:::;|
+|<span class="water">&gt;</span>;;;^^^^^^^^<span class="branch">AAAAAAAAAAA</span>,<span class="route">+</span>:<span class="branch">B</span>;;^^^;:,.<span class="water">~</span>  ...,,,<span class="water">~</span>:::|
+|;;;;^^^^^^^^<span class="branch">AAAAAAAAAA</span>::<span class="route">*</span>::<span class="branch">B</span>;;^;:,,.<span class="water">~</span> ...,,,:::::|
+|;;;;;;^^^^^^<span class="branch">AAAAAAAAA</span>::<span class="route">*</span>::::;;;::,..<span class="water">~</span>...,,,:::::;|
+|;;;;;;;;;;;;^<span class="branch">AAAAAAAAA</span>::<span class="route">@</span>:::::::,,..<span class="water">~</span>..,,,:::::;;|
+|^;;;;;<span class="water">~</span>;;;;;;;<span class="branch">AAAAAAAAA</span>;;;:::,,,,...<span class="water">~</span>.,,,::::;;;;|
+|^^;;;;<span class="water">~</span>:;;;;;;;<span class="branch">AAAAAAAAA</span>;;::,,......<span class="water">~</span>.,,::;;;;;;;|
+|^^;;;:<span class="water">~</span>::<span class="water">~~~~</span>;;<span class="branch">AAAAAAAAA</span>^;::<span class="water">~~o~~~~</span>..,,::;;;;;;;;|
+|^^;;;:<span class="water">~</span>:<span class="water">~</span>:;;;;;;<span class="branch">AAAAAAAA</span>^;:<span class="water">~</span>,.<span class="water">~</span>......,,:::;;;;;::|
+|^^;;::<span class="water">~~</span>::;;;;;<span class="branch">AAAAAAAAA</span>^;::,.<span class="water">~</span>....,,,,:::;::::::|
+|^^;;::<span class="water">~</span>:::;;;;<span class="branch">AAAAAAAAAA</span>^;;:,.<span class="water">~</span>...,,,,:::::::::,,|
+|^^;;::<span class="water">~</span>:::;;^<span class="branch">AAAAAAAAAAA</span>^;;:,.<span class="water">~</span>...,,,::::::::,,,,|
+|^^;;::<span class="water">~</span>,::;;^<span class="branch">AAAAAAAAAAA</span>^;;:,.<span class="water">~</span>..,,,:::::::,,,,..|
+|^^;;:,<span class="water">o</span>,::;;^<span class="branch">AAAAAAA</span>^^^^^;;:,....,,::::::<span class="water">~~~~~~~&gt;</span>|
+|^^;::,,,::;;^^^^^<span class="branch">AA</span>^^^;;;;::,,.,,,,:::::::::,,,,.|
+|^;;::,,,::;;;;^^^^^^;;;;;::::,,,,,,:::::::::::,,,|
+<span class="route">+</span>-------------------------------------------------<span class="route">+</span></pre>
+    </div>
+    <p class="rain">Rain: 1029 drops | off the map: 750 | trapped: 279 in 2 sinks</p>
+  </section>
+</main>
+</body>
+</html>

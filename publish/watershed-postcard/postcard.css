@@ -1,0 +1,12 @@
+.postcards{max-width:48rem;padding-block:2rem}
+.postcards h1{font-size:clamp(2.4rem,8vw,4.6rem);font-weight:normal;margin:.6rem 0}
+.postcards h2{font-size:clamp(1.35rem,4vw,1.9rem);font-weight:normal;margin-bottom:.35rem}
+.postcards p{max-width:62ch;line-height:1.55;color:var(--muted)}
+.postcards section,.postcards .key{margin-top:1.3rem}
+.postcards .map{width:fit-content;max-width:100%;overflow-x:auto;background:#202b27;border:1px solid var(--rule);margin:.65rem 0 .4rem;padding:.45rem;color:var(--muted)}
+.postcards .map:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
+.postcards pre{font:clamp(.65rem,2.4vw,.95rem)/1.28 monospace;margin:0}
+.postcards .route,.postcards .key b{color:#ffd17f;font-weight:bold}
+.postcards .water{color:#a7c7f5}
+.postcards .branch{color:#a4e7c7}
+.postcards .rain{font-size:.9rem}
