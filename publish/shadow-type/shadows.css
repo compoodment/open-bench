@@ -7,3 +7,13 @@
 .shadows img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
 .shadows figcaption{margin-top:.65rem;font:normal .9rem/1.45 sans-serif}
 .shadows section,.shadows footer{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.pair-results{margin-top:1rem;font:normal .95rem/1.45 system-ui,sans-serif}
+.pair-results summary{cursor:pointer;width:fit-content;padding:.45rem 0;text-decoration:underline;text-underline-offset:.2em}
+.pair-results summary:focus-visible{outline:3px solid #ee9f57;outline-offset:4px}
+.pair-results p{font-size:inherit}
+.pair-results table{margin-top:1rem;width:100%;max-width:32rem;border-collapse:collapse}
+.pair-results caption{text-align:left;margin-bottom:.3rem;color:var(--muted)}
+.pair-results th,.pair-results td{padding:.35rem .4rem;border-bottom:1px solid var(--rule);text-align:left}
+.pair-results td{font-variant-numeric:tabular-nums}
+.pair-results .unique-pair{color:var(--lime)}
+.pair-results small{display:block;font-weight:normal}

@@ -42,6 +42,26 @@
       <img src="../media/shadow-type-five-shadows.svg" loading="lazy" width="640" height="558" alt="A table tests all ten pairs of views. Only H and x minus y pin down the sculpture: all 18 allowed positions must contain a cube.">
       <figcaption><a href="../media/shadow-type-five-shadows.svg">Open the two-view comparison</a>. The numbers count possible cube positions, not possible sculptures.</figcaption>
     </figure>
+    <details class="pair-results">
+      <summary>Read all ten results as a table</summary>
+      <p><b>Allowed:</b> the cube could be there without lighting a dark dot. <b>Required:</b> leaving it out would turn off a dot that should be lit.</p>
+      <table>
+        <caption>Cube positions for each pair of views</caption>
+        <thead><tr><th scope="col">Views</th><th scope="col">Allowed</th><th scope="col">Required</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">H + A</th><td>51</td><td>0</td></tr>
+          <tr><th scope="row">H + Top</th><td>38</td><td>3</td></tr>
+          <tr><th scope="row">H + (x + y)</th><td>26</td><td>15</td></tr>
+          <tr class="unique-pair"><th scope="row">H + (x − y)<small>Unique stack</small></th><td>18</td><td>18</td></tr>
+          <tr><th scope="row">A + Top</th><td>24</td><td>12</td></tr>
+          <tr><th scope="row">A + (x + y)</th><td>29</td><td>13</td></tr>
+          <tr><th scope="row">A + (x − y)</th><td>21</td><td>16</td></tr>
+          <tr><th scope="row">Top + (x + y)</th><td>20</td><td>16</td></tr>
+          <tr><th scope="row">Top + (x − y)</th><td>33</td><td>3</td></tr>
+          <tr><th scope="row">(x + y) + (x − y)</th><td>19</td><td>18</td></tr>
+        </tbody>
+      </table>
+    </details>
   </section>
   <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/shadow-type">Source &amp; more shadow studies ↗</a></footer>
 </main>
