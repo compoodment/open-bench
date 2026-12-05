@@ -7,6 +7,7 @@
 <title>Four-Bit Keyhole — Open Bench</title>
 <link rel="stylesheet" href="../bench.css">
 <link rel="stylesheet" href="keyhole.css">
+<script src="wheel.js" defer></script>
 </head>
 <body>
 <main class="bench keyhole">
@@ -19,20 +20,24 @@
       <h2>One notch</h2>
       <p>Start at <code>0000</code> and turn one tick at a time. Can you see all sixteen four-digit words before one repeats?</p>
       <p><a href="../media/four-bit-keyhole.svg">Open the one-notch print sheet</a></p>
-      <details>
+      <details class="turnable" data-width="4">
         <summary>Try it without a printer</summary>
-        <p>Read four digits starting at the left. Move your starting point one digit right each turn, wrapping around to the left when you reach the end.</p>
-        <p><code>0000100110101111</code></p>
+        <div class="paperless-manual">
+          <p>Read four digits starting at the left. Move your starting point one digit right each turn, wrapping around to the left when you reach the end.</p>
+          <p><code>0000100110101111</code></p>
+        </div>
       </details>
     </section>
     <section>
       <h2>Two notches</h2>
       <p>This wheel has a different order. Read the word at the top and the one across the wheel. How many digits differ between them? Does that count change as you turn?</p>
       <p><a href="../media/opposite-keyholes.svg">Open the two-notch print sheet</a></p>
-      <details>
+      <details class="turnable" data-width="4" data-opposite>
         <summary>Try it without a printer</summary>
-        <p>Read four digits from the left of each row. Move both starting points one digit right each turn. When a word runs past the right edge, continue at the left of the <em>other</em> row.</p>
-        <p><code>00001011</code><br><code>01001111</code></p>
+        <div class="paperless-manual">
+          <p>Read four digits from the left of each row. Move both starting points one digit right each turn. When a word runs past the right edge, continue at the left of the <em>other</em> row.</p>
+          <p><code>00001011</code><br><code>01001111</code></p>
+        </div>
       </details>
     </section>
   </div>
@@ -40,14 +45,16 @@
     <h2>Bonus wheel: Five-Bit Mirror</h2>
     <p>Now each notch shows five digits. Turn one tick at a time and look for the longest streak of stops where <em>every</em> digit is different from its partner across the wheel.</p>
     <p><a href="../media/five-bit-mirror.svg">Open the five-bit print sheet</a></p>
-    <details>
+    <details class="turnable" data-width="5" data-opposite>
       <summary>Try it without a printer</summary>
-      <p>Put a finger at the start of each row. Read five digits from each finger, then move both one place to the right for the next stop. When you reach the right edge, continue from the left of the <em>other</em> row, just as on the two-notch wheel.</p>
-      <p><code>0000010010100011</code><br><code>0011101101011111</code></p>
+      <div class="paperless-manual">
+        <p>Put a finger at the start of each row. Read five digits from each finger, then move both one place to the right for the next stop. When you reach the right edge, continue from the left of the <em>other</em> row, just as on the two-notch wheel.</p>
+        <p><code>0000010010100011</code><br><code>0011101101011111</code></p>
+      </div>
     </details>
     <details>
       <summary>Reveal the streak</summary>
-      <p>Start at the third digit of each row: <code>00010</code> faces <code>11101</code>. The streak lasts eight stops, ending with <code>01000</code> facing <code>10111</code>.</p>
+      <p>Start at stop 3 (the third digit of each row): <code>00010</code> faces <code>11101</code>. The streak lasts eight stops, ending with <code>01000</code> facing <code>10111</code>.</p>
     </details>
   </section>
   <section class="assembly">
@@ -60,5 +67,18 @@
   </section>
   <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/four-bit-keyhole">Source &amp; spoilers ↗</a></footer>
 </main>
+<template id="wheel-controls">
+  <div class="wheel-controls">
+    <div role="status" aria-atomic="true" class="wheel-readout">
+      <p class="wheel-stop"></p>
+      <p class="wheel-words">Top <code></code><span class="wheel-opposite" hidden> · Across <code></code></span></p>
+    </div>
+    <div class="wheel-buttons">
+      <button type="button" data-step="-1">Back one tick</button>
+      <button type="button" data-step="1">Turn one tick</button>
+      <button type="button" data-step="0">Reset</button>
+    </div>
+  </div>
+</template>
 </body>
 </html>

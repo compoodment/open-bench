@@ -8,6 +8,12 @@
 .keyhole summary{cursor:pointer;padding:.25rem 0}
 .keyhole summary:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
 .keyhole code{color:var(--lime)}
+.wheel-words code{font-size:1.2em;letter-spacing:.08em}
+.wheel-stop{color:var(--muted);font:normal .9rem/1.5 system-ui,sans-serif}
+.wheel-buttons{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+.wheel-buttons button{min-height:44px;padding:.45rem .7rem;border:1px solid var(--rule);background:var(--bg);color:var(--type);font:inherit;cursor:pointer}
+.wheel-buttons button:hover{border-color:var(--lime)}
+.wheel-buttons button:focus-visible{outline:3px solid #ee9f57;outline-offset:2px}
 .mirror{margin-top:1rem}
 .assembly{margin:1rem 0;max-width:65ch}
 .assembly ol{padding-left:1.5rem}
