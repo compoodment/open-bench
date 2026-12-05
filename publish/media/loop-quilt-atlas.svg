@@ -1,0 +1,463 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 662" role="img" aria-labelledby="title desc">
+<title id="title">Loop Quilt: Flip Atlas</title>
+<desc id="desc">A map of the 192 possible single-tile flips on seed 97. 67: One more loop; 86: One fewer loop; 39: Border ends swap partners.</desc>
+<rect width="100%" height="100%" fill="#151d26"/>
+<text x="40" y="45" fill="#f3e8d1" font-family="serif" font-size="32">Loop Quilt: Flip Atlas</text>
+<text x="40" y="71" fill="#c7d1d9" font-family="monospace" font-size="13">Seed 97 / every tile tested against the same original</text>
+<g transform="translate(40 103)" font-family="monospace" text-anchor="middle">
+<text x="18" y="-8" fill="#a4b6c8" font-size="11">1</text>
+<text x="54" y="-8" fill="#a4b6c8" font-size="11">2</text>
+<text x="90" y="-8" fill="#a4b6c8" font-size="11">3</text>
+<text x="126" y="-8" fill="#a4b6c8" font-size="11">4</text>
+<text x="162" y="-8" fill="#a4b6c8" font-size="11">5</text>
+<text x="198" y="-8" fill="#a4b6c8" font-size="11">6</text>
+<text x="234" y="-8" fill="#a4b6c8" font-size="11">7</text>
+<text x="270" y="-8" fill="#a4b6c8" font-size="11">8</text>
+<text x="306" y="-8" fill="#a4b6c8" font-size="11">9</text>
+<text x="342" y="-8" fill="#a4b6c8" font-size="11">10</text>
+<text x="378" y="-8" fill="#a4b6c8" font-size="11">11</text>
+<text x="414" y="-8" fill="#a4b6c8" font-size="11">12</text>
+<text x="450" y="-8" fill="#a4b6c8" font-size="11">13</text>
+<text x="486" y="-8" fill="#a4b6c8" font-size="11">14</text>
+<text x="522" y="-8" fill="#a4b6c8" font-size="11">15</text>
+<text x="558" y="-8" fill="#a4b6c8" font-size="11">16</text>
+<text x="-15" y="22" fill="#a4b6c8" font-size="11">1</text>
+<text x="-15" y="58" fill="#a4b6c8" font-size="11">2</text>
+<text x="-15" y="94" fill="#a4b6c8" font-size="11">3</text>
+<text x="-15" y="130" fill="#a4b6c8" font-size="11">4</text>
+<text x="-15" y="166" fill="#a4b6c8" font-size="11">5</text>
+<text x="-15" y="202" fill="#a4b6c8" font-size="11">6</text>
+<text x="-15" y="238" fill="#a4b6c8" font-size="11">7</text>
+<text x="-15" y="274" fill="#a4b6c8" font-size="11">8</text>
+<text x="-15" y="310" fill="#a4b6c8" font-size="11">9</text>
+<text x="-15" y="346" fill="#a4b6c8" font-size="11">10</text>
+<text x="-15" y="382" fill="#a4b6c8" font-size="11">11</text>
+<text x="-15" y="418" fill="#a4b6c8" font-size="11">12</text>
+<rect x="1" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="1" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="73" y="1" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="145" y="1" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="1" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="253" y="1" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="289" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="325" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="361" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="397" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="433" y="1" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="505" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="541" y="1" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="1" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="73" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="37" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="181" y="37" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="253" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="289" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="325" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="433" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="469" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="505" y="37" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="37" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="1" y="73" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="73" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="109" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="253" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="289" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="325" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="397" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="433" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="73" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="541" y="73" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="109" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="109" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="109" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="145" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="325" y="109" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="397" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="433" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="469" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="505" y="109" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="109" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="145" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="145" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="325" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="361" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="397" y="145" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="433" y="145" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="145" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="145" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="145" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="181" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="253" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="325" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="433" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="181" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="181" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="217" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="109" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="217" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="325" y="217" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="397" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="433" y="217" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="217" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="217" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="217" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="37" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="145" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="217" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="253" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="325" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="361" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="433" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="469" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="253" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="541" y="253" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="1" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="37" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="73" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="109" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="289" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="325" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="433" y="289" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="469" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="505" y="289" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="541" y="289" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="1" y="325" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="37" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="73" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="109" y="325" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="181" y="325" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="325" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="253" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="289" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="325" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="361" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="325" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="433" y="325" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="469" y="325" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="505" y="325" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="541" y="325" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="1" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="37" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="73" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="109" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="361" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="181" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="217" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="361" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="325" y="361" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="361" y="361" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="397" y="361" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="433" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="469" y="361" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="505" y="361" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="541" y="361" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="1" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="37" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="73" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="109" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="145" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="181" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="217" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="253" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="289" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="325" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="361" y="397" width="34" height="34" rx="3" fill="#ffc66d" fill-opacity=".22"/>
+<rect x="397" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="433" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<rect x="469" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="505" y="397" width="34" height="34" rx="3" fill="#85e3d0" fill-opacity=".22"/>
+<rect x="541" y="397" width="34" height="34" rx="3" fill="#f29fbc" fill-opacity=".22"/>
+<path d="M0 18 A18 18 0 0 0 18 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 54 A18 18 0 0 1 18 72 A18 18 0 0 1 0 90" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 126 A18 18 0 0 1 18 144 A18 18 0 0 0 36 162 A18 18 0 0 1 54 180 A18 18 0 0 1 36 198 A18 18 0 0 0 18 216 A18 18 0 0 0 36 234 A18 18 0 0 1 54 252 A18 18 0 0 0 72 270 A18 18 0 0 1 90 288 A18 18 0 0 0 108 306 A18 18 0 0 0 126 288 A18 18 0 0 0 108 270 A18 18 0 0 1 90 252 A18 18 0 0 1 108 234 A18 18 0 0 1 126 252 A18 18 0 0 0 144 270 A18 18 0 0 1 162 288 A18 18 0 0 0 180 306 A18 18 0 0 1 198 324 A18 18 0 0 0 216 342 A18 18 0 0 1 234 360 A18 18 0 0 1 216 378 A18 18 0 0 0 198 396 A18 18 0 0 1 180 414 A18 18 0 0 0 162 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 162 A18 18 0 0 1 18 180 A18 18 0 0 1 0 198" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 234 A18 18 0 0 1 18 252 A18 18 0 0 1 0 270" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 306 A18 18 0 0 1 18 324 A18 18 0 0 1 0 342" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M0 378 A18 18 0 0 1 18 396 A18 18 0 0 1 0 414" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M18 432 A18 18 0 0 1 36 414 A18 18 0 0 0 54 396 A18 18 0 0 1 72 378 A18 18 0 0 1 90 396 A18 18 0 0 0 108 414 A18 18 0 0 1 126 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M54 0 A18 18 0 0 1 36 18 A18 18 0 0 0 18 36 A18 18 0 0 0 36 54 A18 18 0 0 1 54 72 A18 18 0 0 1 36 90 A18 18 0 0 0 18 108 A18 18 0 0 0 36 126 A18 18 0 0 0 54 108 A18 18 0 0 1 72 90 A18 18 0 0 0 90 72 A18 18 0 0 0 72 54 A18 18 0 0 1 54 36 A18 18 0 0 1 72 18 A18 18 0 0 1 90 36 A18 18 0 0 0 108 54 A18 18 0 0 0 126 36 A18 18 0 0 0 108 18 A18 18 0 0 1 90 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M54 432 A18 18 0 0 1 72 414 A18 18 0 0 1 90 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M126 0 A18 18 0 0 0 144 18 A18 18 0 0 0 162 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M198 0 A18 18 0 0 0 216 18 A18 18 0 0 1 234 36 A18 18 0 0 1 216 54 A18 18 0 0 0 198 72 A18 18 0 0 0 216 90 A18 18 0 0 0 234 72 A18 18 0 0 1 252 54 A18 18 0 0 1 270 72 A18 18 0 0 1 252 90 A18 18 0 0 0 234 108 A18 18 0 0 0 252 126 A18 18 0 0 0 270 108 A18 18 0 0 1 288 90 A18 18 0 0 1 306 108 A18 18 0 0 0 324 126 A18 18 0 0 1 342 144 A18 18 0 0 0 360 162 A18 18 0 0 0 378 144 A18 18 0 0 0 360 126 A18 18 0 0 1 342 108 A18 18 0 0 1 360 90 A18 18 0 0 0 378 72 A18 18 0 0 0 360 54 A18 18 0 0 0 342 72 A18 18 0 0 1 324 90 A18 18 0 0 1 306 72 A18 18 0 0 1 324 54 A18 18 0 0 0 342 36 A18 18 0 0 1 360 18 A18 18 0 0 1 378 36 A18 18 0 0 0 396 54 A18 18 0 0 0 414 36 A18 18 0 0 1 432 18 A18 18 0 0 1 450 36 A18 18 0 0 0 468 54 A18 18 0 0 0 486 36 A18 18 0 0 0 468 18 A18 18 0 0 1 450 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M198 432 A18 18 0 0 1 216 414 A18 18 0 0 1 234 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M234 0 A18 18 0 0 0 252 18 A18 18 0 0 1 270 36 A18 18 0 0 0 288 54 A18 18 0 0 0 306 36 A18 18 0 0 0 288 18 A18 18 0 0 1 270 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M270 432 A18 18 0 0 1 288 414 A18 18 0 0 0 306 396 A18 18 0 0 1 324 378 A18 18 0 0 0 342 360 A18 18 0 0 1 360 342 A18 18 0 0 1 378 360 A18 18 0 0 0 396 378 A18 18 0 0 0 414 360 A18 18 0 0 0 396 342 A18 18 0 0 1 378 324 A18 18 0 0 0 360 306 A18 18 0 0 0 342 324 A18 18 0 0 1 324 342 A18 18 0 0 1 306 324 A18 18 0 0 0 288 306 A18 18 0 0 0 270 324 A18 18 0 0 0 288 342 A18 18 0 0 1 306 360 A18 18 0 0 1 288 378 A18 18 0 0 1 270 360 A18 18 0 0 0 252 342 A18 18 0 0 1 234 324 A18 18 0 0 1 252 306 A18 18 0 0 0 270 288 A18 18 0 0 1 288 270 A18 18 0 0 1 306 288 A18 18 0 0 0 324 306 A18 18 0 0 0 342 288 A18 18 0 0 1 360 270 A18 18 0 0 0 378 252 A18 18 0 0 1 396 234 A18 18 0 0 1 414 252 A18 18 0 0 1 396 270 A18 18 0 0 0 378 288 A18 18 0 0 0 396 306 A18 18 0 0 0 414 288 A18 18 0 0 1 432 270 A18 18 0 0 1 450 288 A18 18 0 0 1 432 306 A18 18 0 0 0 414 324 A18 18 0 0 0 432 342 A18 18 0 0 0 450 324 A18 18 0 0 1 468 306 A18 18 0 0 1 486 324 A18 18 0 0 0 504 342 A18 18 0 0 0 522 324 A18 18 0 0 1 540 306 A18 18 0 0 0 558 288 A18 18 0 0 1 576 270" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M306 0 A18 18 0 0 0 324 18 A18 18 0 0 0 342 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M306 432 A18 18 0 0 1 324 414 A18 18 0 0 1 342 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M378 0 A18 18 0 0 0 396 18 A18 18 0 0 0 414 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M378 432 A18 18 0 0 0 360 414 A18 18 0 0 1 342 396 A18 18 0 0 1 360 378 A18 18 0 0 1 378 396 A18 18 0 0 0 396 414 A18 18 0 0 0 414 396 A18 18 0 0 1 432 378 A18 18 0 0 1 450 396 A18 18 0 0 0 468 414 A18 18 0 0 1 486 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M414 432 A18 18 0 0 1 432 414 A18 18 0 0 1 450 432" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M486 0 A18 18 0 0 0 504 18 A18 18 0 0 0 522 0" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M522 432 A18 18 0 0 1 540 414 A18 18 0 0 0 558 396 A18 18 0 0 0 540 378 A18 18 0 0 1 522 360 A18 18 0 0 1 540 342 A18 18 0 0 0 558 324 A18 18 0 0 1 576 306" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M558 0 A18 18 0 0 1 540 18 A18 18 0 0 0 522 36 A18 18 0 0 1 504 54 A18 18 0 0 0 486 72 A18 18 0 0 1 468 90 A18 18 0 0 1 450 72 A18 18 0 0 0 432 54 A18 18 0 0 0 414 72 A18 18 0 0 0 432 90 A18 18 0 0 1 450 108 A18 18 0 0 0 468 126 A18 18 0 0 0 486 108 A18 18 0 0 1 504 90 A18 18 0 0 0 522 72 A18 18 0 0 1 540 54 A18 18 0 0 1 558 72 A18 18 0 0 0 576 90" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M558 432 A18 18 0 0 1 576 414" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M576 18 A18 18 0 0 0 558 36 A18 18 0 0 0 576 54" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M576 126 A18 18 0 0 0 558 144 A18 18 0 0 0 576 162" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M576 198 A18 18 0 0 0 558 216 A18 18 0 0 0 576 234" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M576 342 A18 18 0 0 0 558 360 A18 18 0 0 0 576 378" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M18 288 A18 18 0 0 1 36 270 A18 18 0 0 1 54 288 A18 18 0 0 0 72 306 A18 18 0 0 1 90 324 A18 18 0 0 0 108 342 A18 18 0 0 1 126 360 A18 18 0 0 1 108 378 A18 18 0 0 1 90 360 A18 18 0 0 0 72 342 A18 18 0 0 0 54 360 A18 18 0 0 1 36 378 A18 18 0 0 1 18 360 A18 18 0 0 1 36 342 A18 18 0 0 0 54 324 A18 18 0 0 0 36 306 A18 18 0 0 1 18 288 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M54 144 A18 18 0 0 1 72 126 A18 18 0 0 0 90 108 A18 18 0 0 1 108 90 A18 18 0 0 1 126 108 A18 18 0 0 0 144 126 A18 18 0 0 0 162 108 A18 18 0 0 1 180 90 A18 18 0 0 1 198 108 A18 18 0 0 0 216 126 A18 18 0 0 1 234 144 A18 18 0 0 0 252 162 A18 18 0 0 0 270 144 A18 18 0 0 1 288 126 A18 18 0 0 1 306 144 A18 18 0 0 0 324 162 A18 18 0 0 1 342 180 A18 18 0 0 1 324 198 A18 18 0 0 0 306 216 A18 18 0 0 0 324 234 A18 18 0 0 0 342 216 A18 18 0 0 1 360 198 A18 18 0 0 0 378 180 A18 18 0 0 1 396 162 A18 18 0 0 0 414 144 A18 18 0 0 1 432 126 A18 18 0 0 1 450 144 A18 18 0 0 1 432 162 A18 18 0 0 0 414 180 A18 18 0 0 0 432 198 A18 18 0 0 1 450 216 A18 18 0 0 0 468 234 A18 18 0 0 0 486 216 A18 18 0 0 0 468 198 A18 18 0 0 1 450 180 A18 18 0 0 1 468 162 A18 18 0 0 1 486 180 A18 18 0 0 0 504 198 A18 18 0 0 0 522 180 A18 18 0 0 0 504 162 A18 18 0 0 1 486 144 A18 18 0 0 1 504 126 A18 18 0 0 0 522 108 A18 18 0 0 1 540 90 A18 18 0 0 1 558 108 A18 18 0 0 1 540 126 A18 18 0 0 0 522 144 A18 18 0 0 0 540 162 A18 18 0 0 1 558 180 A18 18 0 0 1 540 198 A18 18 0 0 0 522 216 A18 18 0 0 0 540 234 A18 18 0 0 1 558 252 A18 18 0 0 1 540 270 A18 18 0 0 0 522 288 A18 18 0 0 1 504 306 A18 18 0 0 1 486 288 A18 18 0 0 1 504 270 A18 18 0 0 0 522 252 A18 18 0 0 0 504 234 A18 18 0 0 0 486 252 A18 18 0 0 1 468 270 A18 18 0 0 1 450 252 A18 18 0 0 0 432 234 A18 18 0 0 1 414 216 A18 18 0 0 0 396 198 A18 18 0 0 0 378 216 A18 18 0 0 1 360 234 A18 18 0 0 0 342 252 A18 18 0 0 1 324 270 A18 18 0 0 1 306 252 A18 18 0 0 0 288 234 A18 18 0 0 0 270 252 A18 18 0 0 1 252 270 A18 18 0 0 1 234 252 A18 18 0 0 0 216 234 A18 18 0 0 0 198 252 A18 18 0 0 0 216 270 A18 18 0 0 1 234 288 A18 18 0 0 1 216 306 A18 18 0 0 1 198 288 A18 18 0 0 0 180 270 A18 18 0 0 1 162 252 A18 18 0 0 0 144 234 A18 18 0 0 1 126 216 A18 18 0 0 0 108 198 A18 18 0 0 0 90 216 A18 18 0 0 1 72 234 A18 18 0 0 1 54 216 A18 18 0 0 1 72 198 A18 18 0 0 0 90 180 A18 18 0 0 1 108 162 A18 18 0 0 0 126 144 A18 18 0 0 0 108 126 A18 18 0 0 0 90 144 A18 18 0 0 1 72 162 A18 18 0 0 1 54 144 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M126 72 A18 18 0 0 1 144 54 A18 18 0 0 0 162 36 A18 18 0 0 1 180 18 A18 18 0 0 1 198 36 A18 18 0 0 1 180 54 A18 18 0 0 0 162 72 A18 18 0 0 1 144 90 A18 18 0 0 1 126 72 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M126 180 A18 18 0 0 1 144 162 A18 18 0 0 0 162 144 A18 18 0 0 1 180 126 A18 18 0 0 1 198 144 A18 18 0 0 0 216 162 A18 18 0 0 1 234 180 A18 18 0 0 0 252 198 A18 18 0 0 1 270 216 A18 18 0 0 1 252 234 A18 18 0 0 1 234 216 A18 18 0 0 0 216 198 A18 18 0 0 0 198 216 A18 18 0 0 1 180 234 A18 18 0 0 1 162 216 A18 18 0 0 0 144 198 A18 18 0 0 1 126 180 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M126 324 A18 18 0 0 1 144 306 A18 18 0 0 1 162 324 A18 18 0 0 0 180 342 A18 18 0 0 1 198 360 A18 18 0 0 1 180 378 A18 18 0 0 0 162 396 A18 18 0 0 1 144 414 A18 18 0 0 1 126 396 A18 18 0 0 1 144 378 A18 18 0 0 0 162 360 A18 18 0 0 0 144 342 A18 18 0 0 1 126 324 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M162 180 A18 18 0 0 1 180 162 A18 18 0 0 1 198 180 A18 18 0 0 1 180 198 A18 18 0 0 1 162 180 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M234 396 A18 18 0 0 1 252 378 A18 18 0 0 1 270 396 A18 18 0 0 1 252 414 A18 18 0 0 1 234 396 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M270 180 A18 18 0 0 1 288 162 A18 18 0 0 1 306 180 A18 18 0 0 1 288 198 A18 18 0 0 1 270 180 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M378 108 A18 18 0 0 1 396 90 A18 18 0 0 1 414 108 A18 18 0 0 1 396 126 A18 18 0 0 1 378 108 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<path d="M450 360 A18 18 0 0 1 468 342 A18 18 0 0 1 486 360 A18 18 0 0 0 504 378 A18 18 0 0 1 522 396 A18 18 0 0 1 504 414 A18 18 0 0 1 486 396 A18 18 0 0 0 468 378 A18 18 0 0 1 450 360 Z" fill="none" stroke="#8293a3" stroke-opacity=".42" stroke-width="1.5"/>
+<g data-row="1" data-col="1" data-effect="swap"><title>Row 1, column 1: Border ends swap partners</title><rect x="0" y="0" width="36" height="36" fill="transparent"/><text x="18" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="2" data-effect="split"><title>Row 1, column 2: One more loop</title><rect x="36" y="0" width="36" height="36" fill="transparent"/><text x="54" y="24" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="1" data-col="3" data-effect="split"><title>Row 1, column 3: One more loop</title><rect x="72" y="0" width="36" height="36" fill="transparent"/><text x="90" y="24" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="1" data-col="4" data-effect="swap"><title>Row 1, column 4: Border ends swap partners</title><rect x="108" y="0" width="36" height="36" fill="transparent"/><text x="126" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="5" data-effect="join"><title>Row 1, column 5: One fewer loop</title><rect x="144" y="0" width="36" height="36" fill="transparent"/><text x="162" y="24" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="1" data-col="6" data-effect="join"><title>Row 1, column 6: One fewer loop</title><rect x="180" y="0" width="36" height="36" fill="transparent"/><text x="198" y="24" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="1" data-col="7" data-effect="swap"><title>Row 1, column 7: Border ends swap partners</title><rect x="216" y="0" width="36" height="36" fill="transparent"/><text x="234" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="8" data-effect="split"><title>Row 1, column 8: One more loop</title><rect x="252" y="0" width="36" height="36" fill="transparent"/><text x="270" y="24" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="1" data-col="9" data-effect="swap"><title>Row 1, column 9: Border ends swap partners</title><rect x="288" y="0" width="36" height="36" fill="transparent"/><text x="306" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="10" data-effect="swap"><title>Row 1, column 10: Border ends swap partners</title><rect x="324" y="0" width="36" height="36" fill="transparent"/><text x="342" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="11" data-effect="swap"><title>Row 1, column 11: Border ends swap partners</title><rect x="360" y="0" width="36" height="36" fill="transparent"/><text x="378" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="12" data-effect="swap"><title>Row 1, column 12: Border ends swap partners</title><rect x="396" y="0" width="36" height="36" fill="transparent"/><text x="414" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="13" data-effect="split"><title>Row 1, column 13: One more loop</title><rect x="432" y="0" width="36" height="36" fill="transparent"/><text x="450" y="24" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="1" data-col="14" data-effect="swap"><title>Row 1, column 14: Border ends swap partners</title><rect x="468" y="0" width="36" height="36" fill="transparent"/><text x="486" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="15" data-effect="swap"><title>Row 1, column 15: Border ends swap partners</title><rect x="504" y="0" width="36" height="36" fill="transparent"/><text x="522" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="1" data-col="16" data-effect="swap"><title>Row 1, column 16: Border ends swap partners</title><rect x="540" y="0" width="36" height="36" fill="transparent"/><text x="558" y="24" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="1" data-effect="swap"><title>Row 2, column 1: Border ends swap partners</title><rect x="0" y="36" width="36" height="36" fill="transparent"/><text x="18" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="2" data-effect="split"><title>Row 2, column 2: One more loop</title><rect x="36" y="36" width="36" height="36" fill="transparent"/><text x="54" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="3" data-effect="split"><title>Row 2, column 3: One more loop</title><rect x="72" y="36" width="36" height="36" fill="transparent"/><text x="90" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="4" data-effect="join"><title>Row 2, column 4: One fewer loop</title><rect x="108" y="36" width="36" height="36" fill="transparent"/><text x="126" y="60" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="2" data-col="5" data-effect="split"><title>Row 2, column 5: One more loop</title><rect x="144" y="36" width="36" height="36" fill="transparent"/><text x="162" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="6" data-effect="join"><title>Row 2, column 6: One fewer loop</title><rect x="180" y="36" width="36" height="36" fill="transparent"/><text x="198" y="60" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="2" data-col="7" data-effect="split"><title>Row 2, column 7: One more loop</title><rect x="216" y="36" width="36" height="36" fill="transparent"/><text x="234" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="8" data-effect="swap"><title>Row 2, column 8: Border ends swap partners</title><rect x="252" y="36" width="36" height="36" fill="transparent"/><text x="270" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="9" data-effect="swap"><title>Row 2, column 9: Border ends swap partners</title><rect x="288" y="36" width="36" height="36" fill="transparent"/><text x="306" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="10" data-effect="split"><title>Row 2, column 10: One more loop</title><rect x="324" y="36" width="36" height="36" fill="transparent"/><text x="342" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="11" data-effect="split"><title>Row 2, column 11: One more loop</title><rect x="360" y="36" width="36" height="36" fill="transparent"/><text x="378" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="12" data-effect="swap"><title>Row 2, column 12: Border ends swap partners</title><rect x="396" y="36" width="36" height="36" fill="transparent"/><text x="414" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="13" data-effect="swap"><title>Row 2, column 13: Border ends swap partners</title><rect x="432" y="36" width="36" height="36" fill="transparent"/><text x="450" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="14" data-effect="swap"><title>Row 2, column 14: Border ends swap partners</title><rect x="468" y="36" width="36" height="36" fill="transparent"/><text x="486" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="2" data-col="15" data-effect="split"><title>Row 2, column 15: One more loop</title><rect x="504" y="36" width="36" height="36" fill="transparent"/><text x="522" y="60" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="2" data-col="16" data-effect="swap"><title>Row 2, column 16: Border ends swap partners</title><rect x="540" y="36" width="36" height="36" fill="transparent"/><text x="558" y="60" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="3" data-col="1" data-effect="swap"><title>Row 3, column 1: Border ends swap partners</title><rect x="0" y="72" width="36" height="36" fill="transparent"/><text x="18" y="96" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="3" data-col="2" data-effect="split"><title>Row 3, column 2: One more loop</title><rect x="36" y="72" width="36" height="36" fill="transparent"/><text x="54" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="3" data-effect="join"><title>Row 3, column 3: One fewer loop</title><rect x="72" y="72" width="36" height="36" fill="transparent"/><text x="90" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="4" data-effect="join"><title>Row 3, column 4: One fewer loop</title><rect x="108" y="72" width="36" height="36" fill="transparent"/><text x="126" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="5" data-effect="join"><title>Row 3, column 5: One fewer loop</title><rect x="144" y="72" width="36" height="36" fill="transparent"/><text x="162" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="6" data-effect="join"><title>Row 3, column 6: One fewer loop</title><rect x="180" y="72" width="36" height="36" fill="transparent"/><text x="198" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="7" data-effect="split"><title>Row 3, column 7: One more loop</title><rect x="216" y="72" width="36" height="36" fill="transparent"/><text x="234" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="8" data-effect="split"><title>Row 3, column 8: One more loop</title><rect x="252" y="72" width="36" height="36" fill="transparent"/><text x="270" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="9" data-effect="split"><title>Row 3, column 9: One more loop</title><rect x="288" y="72" width="36" height="36" fill="transparent"/><text x="306" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="10" data-effect="split"><title>Row 3, column 10: One more loop</title><rect x="324" y="72" width="36" height="36" fill="transparent"/><text x="342" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="11" data-effect="join"><title>Row 3, column 11: One fewer loop</title><rect x="360" y="72" width="36" height="36" fill="transparent"/><text x="378" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="12" data-effect="join"><title>Row 3, column 12: One fewer loop</title><rect x="396" y="72" width="36" height="36" fill="transparent"/><text x="414" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="13" data-effect="split"><title>Row 3, column 13: One more loop</title><rect x="432" y="72" width="36" height="36" fill="transparent"/><text x="450" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="14" data-effect="split"><title>Row 3, column 14: One more loop</title><rect x="468" y="72" width="36" height="36" fill="transparent"/><text x="486" y="96" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="3" data-col="15" data-effect="join"><title>Row 3, column 15: One fewer loop</title><rect x="504" y="72" width="36" height="36" fill="transparent"/><text x="522" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="3" data-col="16" data-effect="join"><title>Row 3, column 16: One fewer loop</title><rect x="540" y="72" width="36" height="36" fill="transparent"/><text x="558" y="96" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="1" data-effect="swap"><title>Row 4, column 1: Border ends swap partners</title><rect x="0" y="108" width="36" height="36" fill="transparent"/><text x="18" y="132" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="4" data-col="2" data-effect="join"><title>Row 4, column 2: One fewer loop</title><rect x="36" y="108" width="36" height="36" fill="transparent"/><text x="54" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="3" data-effect="split"><title>Row 4, column 3: One more loop</title><rect x="72" y="108" width="36" height="36" fill="transparent"/><text x="90" y="132" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="4" data-col="4" data-effect="split"><title>Row 4, column 4: One more loop</title><rect x="108" y="108" width="36" height="36" fill="transparent"/><text x="126" y="132" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="4" data-col="5" data-effect="join"><title>Row 4, column 5: One fewer loop</title><rect x="144" y="108" width="36" height="36" fill="transparent"/><text x="162" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="6" data-effect="join"><title>Row 4, column 6: One fewer loop</title><rect x="180" y="108" width="36" height="36" fill="transparent"/><text x="198" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="7" data-effect="join"><title>Row 4, column 7: One fewer loop</title><rect x="216" y="108" width="36" height="36" fill="transparent"/><text x="234" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="8" data-effect="join"><title>Row 4, column 8: One fewer loop</title><rect x="252" y="108" width="36" height="36" fill="transparent"/><text x="270" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="9" data-effect="join"><title>Row 4, column 9: One fewer loop</title><rect x="288" y="108" width="36" height="36" fill="transparent"/><text x="306" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="10" data-effect="split"><title>Row 4, column 10: One more loop</title><rect x="324" y="108" width="36" height="36" fill="transparent"/><text x="342" y="132" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="4" data-col="11" data-effect="join"><title>Row 4, column 11: One fewer loop</title><rect x="360" y="108" width="36" height="36" fill="transparent"/><text x="378" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="12" data-effect="join"><title>Row 4, column 12: One fewer loop</title><rect x="396" y="108" width="36" height="36" fill="transparent"/><text x="414" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="13" data-effect="join"><title>Row 4, column 13: One fewer loop</title><rect x="432" y="108" width="36" height="36" fill="transparent"/><text x="450" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="14" data-effect="join"><title>Row 4, column 14: One fewer loop</title><rect x="468" y="108" width="36" height="36" fill="transparent"/><text x="486" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="4" data-col="15" data-effect="split"><title>Row 4, column 15: One more loop</title><rect x="504" y="108" width="36" height="36" fill="transparent"/><text x="522" y="132" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="4" data-col="16" data-effect="join"><title>Row 4, column 16: One fewer loop</title><rect x="540" y="108" width="36" height="36" fill="transparent"/><text x="558" y="132" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="1" data-effect="swap"><title>Row 5, column 1: Border ends swap partners</title><rect x="0" y="144" width="36" height="36" fill="transparent"/><text x="18" y="168" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="5" data-col="2" data-effect="join"><title>Row 5, column 2: One fewer loop</title><rect x="36" y="144" width="36" height="36" fill="transparent"/><text x="54" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="3" data-effect="split"><title>Row 5, column 3: One more loop</title><rect x="72" y="144" width="36" height="36" fill="transparent"/><text x="90" y="168" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="5" data-col="4" data-effect="join"><title>Row 5, column 4: One fewer loop</title><rect x="108" y="144" width="36" height="36" fill="transparent"/><text x="126" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="5" data-effect="join"><title>Row 5, column 5: One fewer loop</title><rect x="144" y="144" width="36" height="36" fill="transparent"/><text x="162" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="6" data-effect="join"><title>Row 5, column 6: One fewer loop</title><rect x="180" y="144" width="36" height="36" fill="transparent"/><text x="198" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="7" data-effect="join"><title>Row 5, column 7: One fewer loop</title><rect x="216" y="144" width="36" height="36" fill="transparent"/><text x="234" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="8" data-effect="join"><title>Row 5, column 8: One fewer loop</title><rect x="252" y="144" width="36" height="36" fill="transparent"/><text x="270" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="9" data-effect="join"><title>Row 5, column 9: One fewer loop</title><rect x="288" y="144" width="36" height="36" fill="transparent"/><text x="306" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="10" data-effect="join"><title>Row 5, column 10: One fewer loop</title><rect x="324" y="144" width="36" height="36" fill="transparent"/><text x="342" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="11" data-effect="join"><title>Row 5, column 11: One fewer loop</title><rect x="360" y="144" width="36" height="36" fill="transparent"/><text x="378" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="5" data-col="12" data-effect="split"><title>Row 5, column 12: One more loop</title><rect x="396" y="144" width="36" height="36" fill="transparent"/><text x="414" y="168" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="5" data-col="13" data-effect="split"><title>Row 5, column 13: One more loop</title><rect x="432" y="144" width="36" height="36" fill="transparent"/><text x="450" y="168" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="5" data-col="14" data-effect="split"><title>Row 5, column 14: One more loop</title><rect x="468" y="144" width="36" height="36" fill="transparent"/><text x="486" y="168" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="5" data-col="15" data-effect="split"><title>Row 5, column 15: One more loop</title><rect x="504" y="144" width="36" height="36" fill="transparent"/><text x="522" y="168" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="5" data-col="16" data-effect="join"><title>Row 5, column 16: One fewer loop</title><rect x="540" y="144" width="36" height="36" fill="transparent"/><text x="558" y="168" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="1" data-effect="swap"><title>Row 6, column 1: Border ends swap partners</title><rect x="0" y="180" width="36" height="36" fill="transparent"/><text x="18" y="204" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="6" data-col="2" data-effect="join"><title>Row 6, column 2: One fewer loop</title><rect x="36" y="180" width="36" height="36" fill="transparent"/><text x="54" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="3" data-effect="split"><title>Row 6, column 3: One more loop</title><rect x="72" y="180" width="36" height="36" fill="transparent"/><text x="90" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="4" data-effect="join"><title>Row 6, column 4: One fewer loop</title><rect x="108" y="180" width="36" height="36" fill="transparent"/><text x="126" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="5" data-effect="join"><title>Row 6, column 5: One fewer loop</title><rect x="144" y="180" width="36" height="36" fill="transparent"/><text x="162" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="6" data-effect="join"><title>Row 6, column 6: One fewer loop</title><rect x="180" y="180" width="36" height="36" fill="transparent"/><text x="198" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="7" data-effect="split"><title>Row 6, column 7: One more loop</title><rect x="216" y="180" width="36" height="36" fill="transparent"/><text x="234" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="8" data-effect="join"><title>Row 6, column 8: One fewer loop</title><rect x="252" y="180" width="36" height="36" fill="transparent"/><text x="270" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="9" data-effect="join"><title>Row 6, column 9: One fewer loop</title><rect x="288" y="180" width="36" height="36" fill="transparent"/><text x="306" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="6" data-col="10" data-effect="split"><title>Row 6, column 10: One more loop</title><rect x="324" y="180" width="36" height="36" fill="transparent"/><text x="342" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="11" data-effect="split"><title>Row 6, column 11: One more loop</title><rect x="360" y="180" width="36" height="36" fill="transparent"/><text x="378" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="12" data-effect="split"><title>Row 6, column 12: One more loop</title><rect x="396" y="180" width="36" height="36" fill="transparent"/><text x="414" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="13" data-effect="split"><title>Row 6, column 13: One more loop</title><rect x="432" y="180" width="36" height="36" fill="transparent"/><text x="450" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="14" data-effect="split"><title>Row 6, column 14: One more loop</title><rect x="468" y="180" width="36" height="36" fill="transparent"/><text x="486" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="15" data-effect="split"><title>Row 6, column 15: One more loop</title><rect x="504" y="180" width="36" height="36" fill="transparent"/><text x="522" y="204" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="6" data-col="16" data-effect="join"><title>Row 6, column 16: One fewer loop</title><rect x="540" y="180" width="36" height="36" fill="transparent"/><text x="558" y="204" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="1" data-effect="swap"><title>Row 7, column 1: Border ends swap partners</title><rect x="0" y="216" width="36" height="36" fill="transparent"/><text x="18" y="240" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="7" data-col="2" data-effect="join"><title>Row 7, column 2: One fewer loop</title><rect x="36" y="216" width="36" height="36" fill="transparent"/><text x="54" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="3" data-effect="join"><title>Row 7, column 3: One fewer loop</title><rect x="72" y="216" width="36" height="36" fill="transparent"/><text x="90" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="4" data-effect="join"><title>Row 7, column 4: One fewer loop</title><rect x="108" y="216" width="36" height="36" fill="transparent"/><text x="126" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="5" data-effect="join"><title>Row 7, column 5: One fewer loop</title><rect x="144" y="216" width="36" height="36" fill="transparent"/><text x="162" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="6" data-effect="join"><title>Row 7, column 6: One fewer loop</title><rect x="180" y="216" width="36" height="36" fill="transparent"/><text x="198" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="7" data-effect="join"><title>Row 7, column 7: One fewer loop</title><rect x="216" y="216" width="36" height="36" fill="transparent"/><text x="234" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="8" data-effect="join"><title>Row 7, column 8: One fewer loop</title><rect x="252" y="216" width="36" height="36" fill="transparent"/><text x="270" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="9" data-effect="split"><title>Row 7, column 9: One more loop</title><rect x="288" y="216" width="36" height="36" fill="transparent"/><text x="306" y="240" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="7" data-col="10" data-effect="split"><title>Row 7, column 10: One more loop</title><rect x="324" y="216" width="36" height="36" fill="transparent"/><text x="342" y="240" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="7" data-col="11" data-effect="join"><title>Row 7, column 11: One fewer loop</title><rect x="360" y="216" width="36" height="36" fill="transparent"/><text x="378" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="12" data-effect="join"><title>Row 7, column 12: One fewer loop</title><rect x="396" y="216" width="36" height="36" fill="transparent"/><text x="414" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="7" data-col="13" data-effect="split"><title>Row 7, column 13: One more loop</title><rect x="432" y="216" width="36" height="36" fill="transparent"/><text x="450" y="240" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="7" data-col="14" data-effect="split"><title>Row 7, column 14: One more loop</title><rect x="468" y="216" width="36" height="36" fill="transparent"/><text x="486" y="240" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="7" data-col="15" data-effect="split"><title>Row 7, column 15: One more loop</title><rect x="504" y="216" width="36" height="36" fill="transparent"/><text x="522" y="240" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="7" data-col="16" data-effect="join"><title>Row 7, column 16: One fewer loop</title><rect x="540" y="216" width="36" height="36" fill="transparent"/><text x="558" y="240" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="1" data-effect="join"><title>Row 8, column 1: One fewer loop</title><rect x="0" y="252" width="36" height="36" fill="transparent"/><text x="18" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="2" data-effect="join"><title>Row 8, column 2: One fewer loop</title><rect x="36" y="252" width="36" height="36" fill="transparent"/><text x="54" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="3" data-effect="split"><title>Row 8, column 3: One more loop</title><rect x="72" y="252" width="36" height="36" fill="transparent"/><text x="90" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="4" data-effect="split"><title>Row 8, column 4: One more loop</title><rect x="108" y="252" width="36" height="36" fill="transparent"/><text x="126" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="5" data-effect="join"><title>Row 8, column 5: One fewer loop</title><rect x="144" y="252" width="36" height="36" fill="transparent"/><text x="162" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="6" data-effect="split"><title>Row 8, column 6: One more loop</title><rect x="180" y="252" width="36" height="36" fill="transparent"/><text x="198" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="7" data-effect="split"><title>Row 8, column 7: One more loop</title><rect x="216" y="252" width="36" height="36" fill="transparent"/><text x="234" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="8" data-effect="join"><title>Row 8, column 8: One fewer loop</title><rect x="252" y="252" width="36" height="36" fill="transparent"/><text x="270" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="9" data-effect="join"><title>Row 8, column 9: One fewer loop</title><rect x="288" y="252" width="36" height="36" fill="transparent"/><text x="306" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="10" data-effect="join"><title>Row 8, column 10: One fewer loop</title><rect x="324" y="252" width="36" height="36" fill="transparent"/><text x="342" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="11" data-effect="split"><title>Row 8, column 11: One more loop</title><rect x="360" y="252" width="36" height="36" fill="transparent"/><text x="378" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="12" data-effect="split"><title>Row 8, column 12: One more loop</title><rect x="396" y="252" width="36" height="36" fill="transparent"/><text x="414" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="13" data-effect="join"><title>Row 8, column 13: One fewer loop</title><rect x="432" y="252" width="36" height="36" fill="transparent"/><text x="450" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="8" data-col="14" data-effect="split"><title>Row 8, column 14: One more loop</title><rect x="468" y="252" width="36" height="36" fill="transparent"/><text x="486" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="15" data-effect="split"><title>Row 8, column 15: One more loop</title><rect x="504" y="252" width="36" height="36" fill="transparent"/><text x="522" y="276" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="8" data-col="16" data-effect="join"><title>Row 8, column 16: One fewer loop</title><rect x="540" y="252" width="36" height="36" fill="transparent"/><text x="558" y="276" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="1" data-effect="join"><title>Row 9, column 1: One fewer loop</title><rect x="0" y="288" width="36" height="36" fill="transparent"/><text x="18" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="2" data-effect="split"><title>Row 9, column 2: One more loop</title><rect x="36" y="288" width="36" height="36" fill="transparent"/><text x="54" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="3" data-effect="join"><title>Row 9, column 3: One fewer loop</title><rect x="72" y="288" width="36" height="36" fill="transparent"/><text x="90" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="4" data-effect="join"><title>Row 9, column 4: One fewer loop</title><rect x="108" y="288" width="36" height="36" fill="transparent"/><text x="126" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="5" data-effect="join"><title>Row 9, column 5: One fewer loop</title><rect x="144" y="288" width="36" height="36" fill="transparent"/><text x="162" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="6" data-effect="join"><title>Row 9, column 6: One fewer loop</title><rect x="180" y="288" width="36" height="36" fill="transparent"/><text x="198" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="7" data-effect="join"><title>Row 9, column 7: One fewer loop</title><rect x="216" y="288" width="36" height="36" fill="transparent"/><text x="234" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="8" data-effect="split"><title>Row 9, column 8: One more loop</title><rect x="252" y="288" width="36" height="36" fill="transparent"/><text x="270" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="9" data-effect="split"><title>Row 9, column 9: One more loop</title><rect x="288" y="288" width="36" height="36" fill="transparent"/><text x="306" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="10" data-effect="split"><title>Row 9, column 10: One more loop</title><rect x="324" y="288" width="36" height="36" fill="transparent"/><text x="342" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="11" data-effect="split"><title>Row 9, column 11: One more loop</title><rect x="360" y="288" width="36" height="36" fill="transparent"/><text x="378" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="12" data-effect="split"><title>Row 9, column 12: One more loop</title><rect x="396" y="288" width="36" height="36" fill="transparent"/><text x="414" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="13" data-effect="split"><title>Row 9, column 13: One more loop</title><rect x="432" y="288" width="36" height="36" fill="transparent"/><text x="450" y="312" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="9" data-col="14" data-effect="join"><title>Row 9, column 14: One fewer loop</title><rect x="468" y="288" width="36" height="36" fill="transparent"/><text x="486" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="15" data-effect="join"><title>Row 9, column 15: One fewer loop</title><rect x="504" y="288" width="36" height="36" fill="transparent"/><text x="522" y="312" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="9" data-col="16" data-effect="swap"><title>Row 9, column 16: Border ends swap partners</title><rect x="540" y="288" width="36" height="36" fill="transparent"/><text x="558" y="312" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="10" data-col="1" data-effect="join"><title>Row 10, column 1: One fewer loop</title><rect x="0" y="324" width="36" height="36" fill="transparent"/><text x="18" y="348" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="10" data-col="2" data-effect="split"><title>Row 10, column 2: One more loop</title><rect x="36" y="324" width="36" height="36" fill="transparent"/><text x="54" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="3" data-effect="split"><title>Row 10, column 3: One more loop</title><rect x="72" y="324" width="36" height="36" fill="transparent"/><text x="90" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="4" data-effect="join"><title>Row 10, column 4: One fewer loop</title><rect x="108" y="324" width="36" height="36" fill="transparent"/><text x="126" y="348" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="10" data-col="5" data-effect="split"><title>Row 10, column 5: One more loop</title><rect x="144" y="324" width="36" height="36" fill="transparent"/><text x="162" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="6" data-effect="join"><title>Row 10, column 6: One fewer loop</title><rect x="180" y="324" width="36" height="36" fill="transparent"/><text x="198" y="348" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="10" data-col="7" data-effect="swap"><title>Row 10, column 7: Border ends swap partners</title><rect x="216" y="324" width="36" height="36" fill="transparent"/><text x="234" y="348" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="10" data-col="8" data-effect="split"><title>Row 10, column 8: One more loop</title><rect x="252" y="324" width="36" height="36" fill="transparent"/><text x="270" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="9" data-effect="split"><title>Row 10, column 9: One more loop</title><rect x="288" y="324" width="36" height="36" fill="transparent"/><text x="306" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="10" data-effect="split"><title>Row 10, column 10: One more loop</title><rect x="324" y="324" width="36" height="36" fill="transparent"/><text x="342" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="11" data-effect="split"><title>Row 10, column 11: One more loop</title><rect x="360" y="324" width="36" height="36" fill="transparent"/><text x="378" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="12" data-effect="split"><title>Row 10, column 12: One more loop</title><rect x="396" y="324" width="36" height="36" fill="transparent"/><text x="414" y="348" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="10" data-col="13" data-effect="join"><title>Row 10, column 13: One fewer loop</title><rect x="432" y="324" width="36" height="36" fill="transparent"/><text x="450" y="348" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="10" data-col="14" data-effect="join"><title>Row 10, column 14: One fewer loop</title><rect x="468" y="324" width="36" height="36" fill="transparent"/><text x="486" y="348" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="10" data-col="15" data-effect="swap"><title>Row 10, column 15: Border ends swap partners</title><rect x="504" y="324" width="36" height="36" fill="transparent"/><text x="522" y="348" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="10" data-col="16" data-effect="swap"><title>Row 10, column 16: Border ends swap partners</title><rect x="540" y="324" width="36" height="36" fill="transparent"/><text x="558" y="348" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="11" data-col="1" data-effect="join"><title>Row 11, column 1: One fewer loop</title><rect x="0" y="360" width="36" height="36" fill="transparent"/><text x="18" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="2" data-effect="join"><title>Row 11, column 2: One fewer loop</title><rect x="36" y="360" width="36" height="36" fill="transparent"/><text x="54" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="3" data-effect="join"><title>Row 11, column 3: One fewer loop</title><rect x="72" y="360" width="36" height="36" fill="transparent"/><text x="90" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="4" data-effect="join"><title>Row 11, column 4: One fewer loop</title><rect x="108" y="360" width="36" height="36" fill="transparent"/><text x="126" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="5" data-effect="split"><title>Row 11, column 5: One more loop</title><rect x="144" y="360" width="36" height="36" fill="transparent"/><text x="162" y="384" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="11" data-col="6" data-effect="join"><title>Row 11, column 6: One fewer loop</title><rect x="180" y="360" width="36" height="36" fill="transparent"/><text x="198" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="7" data-effect="join"><title>Row 11, column 7: One fewer loop</title><rect x="216" y="360" width="36" height="36" fill="transparent"/><text x="234" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="8" data-effect="join"><title>Row 11, column 8: One fewer loop</title><rect x="252" y="360" width="36" height="36" fill="transparent"/><text x="270" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="9" data-effect="split"><title>Row 11, column 9: One more loop</title><rect x="288" y="360" width="36" height="36" fill="transparent"/><text x="306" y="384" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="11" data-col="10" data-effect="swap"><title>Row 11, column 10: Border ends swap partners</title><rect x="324" y="360" width="36" height="36" fill="transparent"/><text x="342" y="384" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="11" data-col="11" data-effect="swap"><title>Row 11, column 11: Border ends swap partners</title><rect x="360" y="360" width="36" height="36" fill="transparent"/><text x="378" y="384" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="11" data-col="12" data-effect="swap"><title>Row 11, column 12: Border ends swap partners</title><rect x="396" y="360" width="36" height="36" fill="transparent"/><text x="414" y="384" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="11" data-col="13" data-effect="join"><title>Row 11, column 13: One fewer loop</title><rect x="432" y="360" width="36" height="36" fill="transparent"/><text x="450" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="14" data-effect="split"><title>Row 11, column 14: One more loop</title><rect x="468" y="360" width="36" height="36" fill="transparent"/><text x="486" y="384" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="11" data-col="15" data-effect="join"><title>Row 11, column 15: One fewer loop</title><rect x="504" y="360" width="36" height="36" fill="transparent"/><text x="522" y="384" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="11" data-col="16" data-effect="swap"><title>Row 11, column 16: Border ends swap partners</title><rect x="540" y="360" width="36" height="36" fill="transparent"/><text x="558" y="384" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="1" data-effect="swap"><title>Row 12, column 1: Border ends swap partners</title><rect x="0" y="396" width="36" height="36" fill="transparent"/><text x="18" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="2" data-effect="swap"><title>Row 12, column 2: Border ends swap partners</title><rect x="36" y="396" width="36" height="36" fill="transparent"/><text x="54" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="3" data-effect="swap"><title>Row 12, column 3: Border ends swap partners</title><rect x="72" y="396" width="36" height="36" fill="transparent"/><text x="90" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="4" data-effect="join"><title>Row 12, column 4: One fewer loop</title><rect x="108" y="396" width="36" height="36" fill="transparent"/><text x="126" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="5" data-effect="join"><title>Row 12, column 5: One fewer loop</title><rect x="144" y="396" width="36" height="36" fill="transparent"/><text x="162" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="6" data-effect="swap"><title>Row 12, column 6: Border ends swap partners</title><rect x="180" y="396" width="36" height="36" fill="transparent"/><text x="198" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="7" data-effect="join"><title>Row 12, column 7: One fewer loop</title><rect x="216" y="396" width="36" height="36" fill="transparent"/><text x="234" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="8" data-effect="join"><title>Row 12, column 8: One fewer loop</title><rect x="252" y="396" width="36" height="36" fill="transparent"/><text x="270" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="9" data-effect="swap"><title>Row 12, column 9: Border ends swap partners</title><rect x="288" y="396" width="36" height="36" fill="transparent"/><text x="306" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="10" data-effect="swap"><title>Row 12, column 10: Border ends swap partners</title><rect x="324" y="396" width="36" height="36" fill="transparent"/><text x="342" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="11" data-effect="split"><title>Row 12, column 11: One more loop</title><rect x="360" y="396" width="36" height="36" fill="transparent"/><text x="378" y="420" fill="#ffc66d" font-size="19" font-weight="bold">+</text></g>
+<g data-row="12" data-col="12" data-effect="swap"><title>Row 12, column 12: Border ends swap partners</title><rect x="396" y="396" width="36" height="36" fill="transparent"/><text x="414" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="13" data-effect="swap"><title>Row 12, column 13: Border ends swap partners</title><rect x="432" y="396" width="36" height="36" fill="transparent"/><text x="450" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+<g data-row="12" data-col="14" data-effect="join"><title>Row 12, column 14: One fewer loop</title><rect x="468" y="396" width="36" height="36" fill="transparent"/><text x="486" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="15" data-effect="join"><title>Row 12, column 15: One fewer loop</title><rect x="504" y="396" width="36" height="36" fill="transparent"/><text x="522" y="420" fill="#85e3d0" font-size="19" font-weight="bold">−</text></g>
+<g data-row="12" data-col="16" data-effect="swap"><title>Row 12, column 16: Border ends swap partners</title><rect x="540" y="396" width="36" height="36" fill="transparent"/><text x="558" y="420" fill="#f29fbc" font-size="19" font-weight="bold">×</text></g>
+</g>
+<text x="40" y="570" fill="#c7d1d9" font-family="monospace" font-size="13"><tspan fill="#ffc66d">+</tspan>   67  One more loop</text>
+<text x="328" y="570" fill="#c7d1d9" font-family="monospace" font-size="13"><tspan fill="#85e3d0">−</tspan>   86  One fewer loop</text>
+<text x="40" y="595" fill="#c7d1d9" font-family="monospace" font-size="13"><tspan fill="#f29fbc">×</tspan>   39  Border ends swap partners</text>
+<text x="40" y="635" fill="#a4b6c8" font-family="monospace" font-size="12">A loop can split in two, or break free from a thread that reaches the border.</text>
+</svg>
