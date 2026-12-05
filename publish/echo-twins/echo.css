@@ -1,0 +1,12 @@
+.echo{max-width:49rem;padding-block:2rem}
+.echo h1{font-size:clamp(2.4rem,8vw,4.6rem);font-weight:normal;margin:.6rem 0}
+.echo p{max-width:57ch;line-height:1.55;color:var(--muted)}
+.echo .listen{margin:1.5rem 0;padding:1rem;border:1px solid var(--rule);background:#222c27}
+.echo h2{font-size:1.25rem;font-weight:normal;margin-bottom:.3rem}
+.echo audio{display:block;width:100%;margin:.65rem 0}
+.echo summary{cursor:pointer;padding:.5rem 0}
+.echo details p+p{margin-top:.7rem}
+.echo figure{margin:1rem 0 0}
+.echo figure img{display:block;width:100%;height:auto}
+.echo figcaption{margin-top:.5rem}
+.echo :is(audio,summary):focus-visible{outline:3px solid #ee9f57;outline-offset:4px}

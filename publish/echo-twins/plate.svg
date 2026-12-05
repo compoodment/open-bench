@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" role="img" aria-labelledby="title desc">
+<title id="title">Echo Twins</title>
+<desc id="desc">Two different twelve-slot rhythms have the same number of overlapping hits at every circular delay.</desc>
+<rect width="720" height="500" rx="18" fill="#141c2b"/>
+<text x="32" y="54" fill="#f7ecda" font-size="34" font-family="monospace" text-anchor="start">ECHO TWINS</text>
+<text x="32" y="80" fill="#9cabc0" font-size="15" font-family="monospace" text-anchor="start">Different rhythms, identical circular echo counts.</text>
+<circle cx="185" cy="190" r="78" fill="none" stroke="#394860"/>
+<circle data-rhythm="A" data-slot="0" cx="185.00" cy="112.00" r="9" fill="#f4af65"><title>A: slot 0, hit</title></circle>
+<circle data-rhythm="A" data-slot="1" cx="224.00" cy="122.45" r="9" fill="#f4af65"><title>A: slot 1, hit</title></circle>
+<circle data-rhythm="A" data-slot="2" cx="252.55" cy="151.00" r="4" fill="#9cabc0"><title>A: slot 2, rest</title></circle>
+<circle data-rhythm="A" data-slot="3" cx="263.00" cy="190.00" r="9" fill="#f4af65"><title>A: slot 3, hit</title></circle>
+<circle data-rhythm="A" data-slot="4" cx="252.55" cy="229.00" r="4" fill="#9cabc0"><title>A: slot 4, rest</title></circle>
+<circle data-rhythm="A" data-slot="5" cx="224.00" cy="257.55" r="4" fill="#9cabc0"><title>A: slot 5, rest</title></circle>
+<circle data-rhythm="A" data-slot="6" cx="185.00" cy="268.00" r="4" fill="#9cabc0"><title>A: slot 6, rest</title></circle>
+<circle data-rhythm="A" data-slot="7" cx="146.00" cy="257.55" r="9" fill="#f4af65"><title>A: slot 7, hit</title></circle>
+<circle data-rhythm="A" data-slot="8" cx="117.45" cy="229.00" r="4" fill="#9cabc0"><title>A: slot 8, rest</title></circle>
+<circle data-rhythm="A" data-slot="9" cx="107.00" cy="190.00" r="4" fill="#9cabc0"><title>A: slot 9, rest</title></circle>
+<circle data-rhythm="A" data-slot="10" cx="117.45" cy="151.00" r="4" fill="#9cabc0"><title>A: slot 10, rest</title></circle>
+<circle data-rhythm="A" data-slot="11" cx="146.00" cy="122.45" r="4" fill="#9cabc0"><title>A: slot 11, rest</title></circle>
+<text x="185" y="197" fill="#f4af65" font-size="25" font-family="monospace" text-anchor="middle">A</text>
+<text x="185" y="296" fill="#f4af65" font-size="16" font-family="monospace" text-anchor="middle">gaps: 1 · 2 · 4 · 5</text>
+<circle cx="535" cy="190" r="78" fill="none" stroke="#394860"/>
+<circle data-rhythm="B" data-slot="0" cx="535.00" cy="112.00" r="9" fill="#73d9cf"><title>B: slot 0, hit</title></circle>
+<circle data-rhythm="B" data-slot="1" cx="574.00" cy="122.45" r="9" fill="#73d9cf"><title>B: slot 1, hit</title></circle>
+<circle data-rhythm="B" data-slot="2" cx="602.55" cy="151.00" r="4" fill="#9cabc0"><title>B: slot 2, rest</title></circle>
+<circle data-rhythm="B" data-slot="3" cx="613.00" cy="190.00" r="4" fill="#9cabc0"><title>B: slot 3, rest</title></circle>
+<circle data-rhythm="B" data-slot="4" cx="602.55" cy="229.00" r="9" fill="#73d9cf"><title>B: slot 4, hit</title></circle>
+<circle data-rhythm="B" data-slot="5" cx="574.00" cy="257.55" r="4" fill="#9cabc0"><title>B: slot 5, rest</title></circle>
+<circle data-rhythm="B" data-slot="6" cx="535.00" cy="268.00" r="9" fill="#73d9cf"><title>B: slot 6, hit</title></circle>
+<circle data-rhythm="B" data-slot="7" cx="496.00" cy="257.55" r="4" fill="#9cabc0"><title>B: slot 7, rest</title></circle>
+<circle data-rhythm="B" data-slot="8" cx="467.45" cy="229.00" r="4" fill="#9cabc0"><title>B: slot 8, rest</title></circle>
+<circle data-rhythm="B" data-slot="9" cx="457.00" cy="190.00" r="4" fill="#9cabc0"><title>B: slot 9, rest</title></circle>
+<circle data-rhythm="B" data-slot="10" cx="467.45" cy="151.00" r="4" fill="#9cabc0"><title>B: slot 10, rest</title></circle>
+<circle data-rhythm="B" data-slot="11" cx="496.00" cy="122.45" r="4" fill="#9cabc0"><title>B: slot 11, rest</title></circle>
+<text x="535" y="197" fill="#73d9cf" font-size="25" font-family="monospace" text-anchor="middle">B</text>
+<text x="535" y="296" fill="#73d9cf" font-size="16" font-family="monospace" text-anchor="middle">gaps: 1 · 3 · 2 · 6</text>
+<text x="32" y="340" fill="#f7ecda" font-size="15" font-family="monospace" text-anchor="start">At each delay, how many hits overlap their shifted copy?</text>
+<rect data-delay="0" data-count="4" x="40" y="375" width="35" height="64" rx="3" fill="#a99afa"/>
+<text x="57.5" y="369" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">4</text>
+<text x="57.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">0</text>
+<rect data-delay="1" data-count="1" x="95" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="112.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="112.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<rect data-delay="2" data-count="1" x="150" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="167.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="167.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">2</text>
+<rect data-delay="3" data-count="1" x="205" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="222.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="222.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">3</text>
+<rect data-delay="4" data-count="1" x="260" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="277.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="277.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">4</text>
+<rect data-delay="5" data-count="1" x="315" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="332.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="332.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">5</text>
+<rect data-delay="6" data-count="2" x="370" y="407" width="35" height="32" rx="3" fill="#a99afa"/>
+<text x="387.5" y="401" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">2</text>
+<text x="387.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">6</text>
+<rect data-delay="7" data-count="1" x="425" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="442.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="442.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">7</text>
+<rect data-delay="8" data-count="1" x="480" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="497.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="497.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">8</text>
+<rect data-delay="9" data-count="1" x="535" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="552.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="552.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">9</text>
+<rect data-delay="10" data-count="1" x="590" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="607.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="607.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">10</text>
+<rect data-delay="11" data-count="1" x="645" y="423" width="35" height="16" rx="3" fill="#a99afa"/>
+<text x="662.5" y="417" fill="#f7ecda" font-size="13" font-family="monospace" text-anchor="middle">1</text>
+<text x="662.5" y="461" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="middle">11</text>
+<text x="32" y="484" fill="#9cabc0" font-size="13" font-family="monospace" text-anchor="start">Circular delay in slots · same bars for A and B</text>
+</svg>
