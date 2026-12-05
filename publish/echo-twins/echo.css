@@ -8,5 +8,7 @@
 .echo details p+p{margin-top:.7rem}
 .echo figure{margin:1rem 0 0}
 .echo figure img{display:block;width:100%;height:auto}
+.echo .beat-score pre{width:fit-content;max-width:100%;box-sizing:border-box;overflow-x:auto;margin:.45rem 0;padding:.6rem;border:1px solid var(--rule);background:#222c27;font-size:.95rem;line-height:1.55}
+.echo .score-text{margin-top:.45rem;font-size:.9rem}
 .echo figcaption{margin-top:.5rem}
 .echo :is(audio,summary):focus-visible{outline:3px solid #ee9f57;outline-offset:4px}
