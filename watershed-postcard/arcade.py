@@ -38,8 +38,13 @@ def card(seed, title, caption):
         text=True,
     ).splitlines()
     end = output.index(output[1], 2)
-    art = "\n".join(layers(line) for line in output[1 : end + 1])
+    # Frame corners also use +, but aren't first-stream markers.
+    art = "\n".join([escape(output[1]), *(layers(line) for line in output[2:end]), escape(output[end])])
     rain = next(line for line in output if line.startswith("Rain: "))
+    branches = next(i for i, line in enumerate(output) if line.startswith("Side branches, largest first"))
+    ledger = "\n".join(
+        f'        <li>{escape(" ".join(line.split()))}</li>' for line in output[branches + 1 :]
+    )
     return f'''  <section aria-labelledby="seed-{seed}">
     <h2 id="seed-{seed}">Seed {seed} · {escape(title)}</h2>
     <p>{escape(caption)}</p>
@@ -47,6 +52,13 @@ def card(seed, title, caption):
       <pre aria-hidden="true">{art}</pre>
     </div>
     <p class="rain">{escape(rain)}</p>
+    <details>
+      <summary>Side branches at the biggest merge</summary>
+      <p>Each entry gives the drops added and the last tile before the merge (row, column). That tile uses the lowercase letter on the map.</p>
+      <ul>
+{ledger}
+      </ul>
+    </details>
   </section>'''
 
 
