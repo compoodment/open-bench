@@ -24,6 +24,15 @@
     <p>Try a two-slot shift: A’s copy knocks at 2, 3, 5 and 9, so it lines up at slot 3. B’s copy knocks at 2, 3, 6 and 8, so it lines up at slot 6. Different places, same count: one knock.</p>
     <p>From shift 0 through 11, both counts are: 4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1. Wrap past slot 11 back to slot 0.</p>
   </details>
+  <section aria-labelledby="third-title">
+    <h2 id="third-title">Hunt for the third knock</h2>
+    <p>Now look for <strong>knock, knock, silence, knock</strong>. Start anywhere in either loop, even if your four slots wrap past slot 11. Which rhythm has that pattern: A, B, both, or neither?</p>
+    <details>
+      <summary>Reveal the pattern match</summary>
+      <p>Only A. In both rhythms the only neighboring knocks are at slots 0 and 1, so that’s where the pattern has to start. Both leave slot 2 silent, but only A knocks at slot 3.</p>
+      <p>This is the shortest span that can separate them by counting three knocks: the only shorter pattern is three knocks in a row, and neither rhythm has that.</p>
+    </details>
+  </section>
   <figure>
     <img src="plate.svg" width="720" height="500" alt="The two rhythms on twelve-slot rings above their shared overlap chart. The beat positions and chart counts are in the comparison above.">
     <figcaption><a href="plate.svg">Open the full-size plate</a></figcaption>
