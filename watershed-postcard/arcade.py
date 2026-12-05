@@ -6,6 +6,10 @@ from pathlib import Path
 import subprocess
 import sys
 
+from postcard import route, terrain, trace
+
+
+START = (9, 24)  # Zero-based row, column.
 
 CASES = (
     (13, "Already in the river", "The start is already carrying 205 drops. Three steps later the route ends in a closed sink at row 13, column 25. Seven side branches add 102 drops there."),
@@ -31,10 +35,23 @@ def layers(line):
     )
 
 
+def route_rows(seed):
+    heights = terrain(seed)
+    flow, _, _ = route(heights)
+    prev = None
+    rows = []
+    for step, cell in enumerate(trace(heights, START)):
+        y, x = cell
+        side = '—' if prev is None else str(flow[cell] - flow[prev] - 1)
+        rows.append(f'          <tr><th scope="row">{step}</th><td>({y + 1}, {x + 1})</td><td>{flow[cell]}</td><td>{side}</td></tr>')
+        prev = cell
+    return "\n".join(rows)
+
+
 def card(seed, title, caption):
     source = Path(__file__).with_name("postcard.py")
     output = subprocess.check_output(
-        [sys.executable, "-B", str(source), str(seed), "--trace", "10", "25", "--stream", "--branches"],
+        [sys.executable, "-B", str(source), str(seed), "--trace", *(str(i + 1) for i in START), "--stream", "--branches"],
         text=True,
     ).splitlines()
     end = output.index(output[1], 2)
@@ -58,6 +75,17 @@ def card(seed, title, caption):
       <ul>
 {ledger}
       </ul>
+    </details>
+    <details>
+      <summary>Follow the drop step by step</summary>
+      <p>Step 0 is the start. At each later tile, the total adds one drop of local rain plus any drops from the side. The start has no previous step to compare against.</p>
+      <table class="route-table">
+        <caption>Seed {seed} · Drops along the route</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col">(Row, col)</th><th scope="col">Total</th><th scope="col">From side</th></tr></thead>
+        <tbody>
+{route_rows(seed)}
+        </tbody>
+      </table>
     </details>
   </section>'''
 

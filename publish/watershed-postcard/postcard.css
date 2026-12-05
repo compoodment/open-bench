@@ -10,3 +10,10 @@
 .postcards .water{color:#a7c7f5}
 .postcards .branch{color:#a4e7c7}
 .postcards .rain{font-size:.9rem}
+.postcards details{margin-top:.55rem}
+.postcards summary{cursor:pointer}
+.postcards summary:focus-visible{outline:2px solid #ee9f57;outline-offset:3px}
+.postcards details p{margin-block:.45rem}
+.route-table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+.route-table caption{text-align:left;color:var(--muted);padding-block:.35rem}
+.route-table th,.route-table td{border-bottom:1px solid var(--rule);padding:.25rem clamp(.25rem,2vw,.8rem);text-align:right}
