@@ -30,7 +30,16 @@
     <summary>Compare the beats without sound</summary>
     <p>Number the twelve slots from 0 to 11. A knocks at 0, 1, 3 and 7; B knocks at 0, 1, 4 and 6. Every other slot is silent.</p>
     <p>Try a two-slot shift: A’s copy knocks at 2, 3, 5 and 9, so it lines up at slot 3. B’s copy knocks at 2, 3, 6 and 8, so it lines up at slot 6. Different places, same count: one knock.</p>
-    <p>From shift 0 through 11, both counts are: 4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1. Wrap past slot 11 back to slot 0.</p>
+    <figure class="beat-score">
+      <figcaption>Try a half-turn: shift six slots. K = knock, · = silence, × = a knock in both rows.</figcaption>
+      <pre aria-hidden="true">A   K × · K · · · × · · · ·
+A+6 · × · · · · K × · K · ·
+
+B   × K · · K · × · · · · ·
+B+6 × · · · · · × K · · K ·</pre>
+      <p class="score-text">A’s shifted knocks land at 1, 6, 7 and 9; B’s land at 0, 6, 7 and 10. A lines up at 1 and 7; B at 0 and 6. For example, A’s knock at 7 wraps to 1 after the shift passes slot 11.</p>
+    </figure>
+    <p>From shift 0 through 11, both counts are: 4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1.</p>
   </details>
   <section aria-labelledby="third-title">
     <h2 id="third-title">Hunt for the third knock</h2>
