@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A map of every single-tile flip in a quilt, plus two close-ups of how the threads reconnect.">
+<meta name="description" content="Maps of single-tile and neighboring-pair flips in a quilt, with close-ups of how the threads reconnect.">
 <title>Loop Quilt — Open Bench</title>
 <link rel="stylesheet" href="../bench.css">
 <link rel="stylesheet" href="quilt.css">
@@ -38,6 +38,15 @@
     <figure>
       <img src="../media/loop-quilt-atlas.svg" loading="lazy" width="656" height="662" alt="A 12-row by 16-column map with plus, minus, or times signs marking the effect of flipping each tile.">
       <figcaption><a href="../media/loop-quilt-atlas.svg">Open the atlas at full size</a> (point at a tile to see its coordinates and effect).</figcaption>
+    </figure>
+  </section>
+  <section>
+    <h2>Pair Atlas</h2>
+    <p>Now flip two tiles that share an edge. Each link compares what actually happens with what you’d expect from adding the two solo changes. In 104 of 356 pairs, those numbers disagree: 66 leave more loops than expected (gold), and 38 leave fewer (blue). Gray links match the expectation.</p>
+    <p>Try the portrait’s two tiles: the solo changes add up to −2, but the double flip changes the count by 0. That’s two more loops than expected, not two more than the original quilt. This map counts closed loops only; it doesn’t track border partners.</p>
+    <figure>
+      <img src="../media/loop-quilt-pair-atlas.svg" loading="lazy" width="656" height="703" alt="A grid of neighboring tile pairs. Thick gold and blue links show where the double flip differs most from the sum of the solo flips.">
+      <figcaption><a href="../media/loop-quilt-pair-atlas.svg">Open the Pair Atlas at full size</a> (point at a link for its tile coordinates and counts).</figcaption>
     </figure>
   </section>
   <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/loop-quilt">Source &amp; more quilt studies ↗</a></footer>
