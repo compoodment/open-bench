@@ -1,0 +1,14 @@
+.keyhole nav{padding-top:1.5rem}
+.keyhole h2{font-weight:normal;font-size:1.6rem}
+.keyhole p,.keyhole li{line-height:1.55}
+.wheels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.wheels section,.assembly{border-top:1px solid var(--rule);padding:1rem 0}
+.wheels p,.wheels details{margin-top:.7rem;max-width:45ch}
+.wheels details{background:#29312c;padding:.6rem .8rem}
+.wheels summary{cursor:pointer;padding:.25rem 0}
+.wheels summary:focus-visible{outline:3px solid #ee9f57;outline-offset:3px}
+.wheels code{color:var(--lime)}
+.assembly{margin:1rem 0;max-width:65ch}
+.assembly ol{padding-left:1.5rem}
+.assembly li+li{margin-top:.45rem}
+@media(max-width:39rem){.wheels{grid-template-columns:1fr}}

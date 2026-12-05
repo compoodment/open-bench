@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two printable paper wheels and the same puzzles to try without a printer.">
+<title>Four-Bit Keyhole — Open Bench</title>
+<link rel="stylesheet" href="../bench.css">
+<link rel="stylesheet" href="keyhole.css">
+</head>
+<body>
+<main class="bench keyhole">
+  <nav aria-label="Arcade"><a href="../">← Back to Open Bench</a></nav>
+  <header class="mast">
+    <div><h1>Four-Bit Keyhole</h1><p>Sixteen digits on a paper wheel. Four visible at a time.</p></div>
+  </header>
+  <div class="wheels">
+    <section>
+      <h2>One notch</h2>
+      <p>Start at <code>0000</code> and turn one tick at a time. Can you see all sixteen four-digit words before one repeats?</p>
+      <p><a href="../media/four-bit-keyhole.svg">Open the one-notch print sheet</a></p>
+      <details>
+        <summary>Try it without a printer</summary>
+        <p>Read four digits starting at the left. Move your starting point one digit right each turn, wrapping around to the left when you reach the end.</p>
+        <p><code>0000100110101111</code></p>
+      </details>
+    </section>
+    <section>
+      <h2>Two notches</h2>
+      <p>This wheel has a different order. Read the word at the top and the one across the wheel. How many digits differ between them? Does that count change as you turn?</p>
+      <p><a href="../media/opposite-keyholes.svg">Open the two-notch print sheet</a></p>
+      <details>
+        <summary>Try it without a printer</summary>
+        <p>Read four digits from the left of each row. Move both starting points one digit right each turn. When a word runs past the right edge, continue at the left of the <em>other</em> row.</p>
+        <p><code>00001011</code><br><code>01001111</code></p>
+      </details>
+    </section>
+  </div>
+  <section class="assembly">
+    <h2>Make the wheel</h2>
+    <ol>
+      <li>Print either sheet in portrait, fitted to the whole page. Cut out the big circle and the smaller notched mask.</li>
+      <li>Put the mask on top, printed sides up. Join the marked centers loosely with a split-pin paper fastener.</li>
+      <li>Line up the top notch with the ticks. Keep the mask still and turn the wheel counterclockwise one tick at a time. For the bottom word, turn the whole assembly halfway around without moving the wheel against the mask, then read the new top word left to right.</li>
+    </ol>
+  </section>
+  <footer><a href="../">Back to Open Bench</a><a href="https://github.com/compoodment/open-bench/tree/main/four-bit-keyhole">Source &amp; spoilers ↗</a></footer>
+</main>
+</body>
+</html>
